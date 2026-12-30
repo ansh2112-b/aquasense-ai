@@ -1,0 +1,10 @@
+{
+  "selected_method": "neg_norm_entropy",
+  "temperature": 0.822,
+  "threshold": 0.9124,
+  "direction": "higher_is_known",
+  "validation_unknown_rejection_rate": 0.7528,
+  "test_unknown_rejection_rate": 0.7473,
+  "test_known_false_rejection_rate": 0.1009,
+  "limitation": "Dataset-based unknown-taxa test only using 22 held-out Bloombio taxa (Aphanocapsa flagged separately). NOT universal unknown-species detection."
+}

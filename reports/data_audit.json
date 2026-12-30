@@ -1,0 +1,2892 @@
+{
+  "files": {
+    "2012-2018": {
+      "filename": "lake_erie_habs_field_sampling_results_2012_2018_v2.csv",
+      "size_bytes": 195905,
+      "sha256": "A48F1AAD01D58F627E848594CF8FD8C49B41DC81EABE424269D4F030287C30F1",
+      "encoding": "cp1252",
+      "rows": 1244,
+      "num_columns": 36,
+      "columns": [
+        "Date",
+        "Site",
+        "Station Depth (m)",
+        "Sample Depth (m)",
+        "Sample Depth (category)",
+        "Local Time (Eastern Time Zone)",
+        "Latitude (decimal deg)",
+        "Longitude (decimal deg)",
+        "Wind speed (knots)",
+        "Wave Height (ft)",
+        "Sky",
+        "Secchi Depth (m)",
+        "Sample Temperature (\u00b0C)",
+        "CTD Temperature (\u00b0C)",
+        "CTD Specific Conductivity (\u00b5S/cm)",
+        "CTD Beam Attenuation (m-1)",
+        "CTD Tramission (%)",
+        "CTD Dissolved Oxygen (mg/L)",
+        "CTD Photosynthetically Active Radiation (\u00b5E/m2/s)",
+        "Turbidity (NTU)",
+        "Particulate Microcystin (\u00b5g/L)",
+        "Dissolved Microcystin (\u00b5g/L)",
+        "Extracted Phycocyanin (\u00b5g/L)",
+        "Extracted Chlorophyll a (\u00b5g/L)",
+        "Total Phosphorus (\u00b5g P/L)",
+        "Total Dissolved Phosphorus (\u00b5g P/L)",
+        "Soluble Reactive Phosphorus (\u00b5g P/L)",
+        "Ammonia (\u00b5g N/L)",
+        "Nitrate + Nitrite (mg N/L)",
+        "Urea (\u00b5g N/L)",
+        "Particulate Organic Carbon (mg/L)",
+        "Particulate Organic Nitrogen (mg/L)",
+        "Dissolved Organic Carbon (mg/L)",
+        "Colored Dissolved Organic Material absorbance (m-1) at 400nm",
+        "Total Suspended Solids (mg/L)",
+        "Volatile Suspended Solids (mg/L)"
+      ],
+      "exact_duplicate_rows": 0,
+      "key_duplicate_check_cols": [
+        "Date",
+        "Site",
+        "Sample Depth (m)"
+      ],
+      "key_duplicate_rows": 0,
+      "date_summary": {
+        "column": "Date",
+        "min_date": "2012-05-15",
+        "max_date": "2018-10-09",
+        "invalid_or_missing_dates": 0,
+        "years_present": [
+          2012,
+          2013,
+          2014,
+          2015,
+          2016,
+          2017,
+          2018
+        ],
+        "months_present": [
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11
+        ]
+      },
+      "station_summary": {
+        "column": "Site",
+        "unique_stations": 40,
+        "top_stations": {
+          "WE2": 211,
+          "WE8": 211,
+          "WE13": 191,
+          "WE12": 176,
+          "WE6": 143,
+          "WE4": 136,
+          "WE9": 63,
+          "WE15": 53,
+          "WE14": 15,
+          "WE16": 15,
+          "WE 2012.2": 1,
+          "WE 2012.1": 1,
+          "WE 2012.4": 1,
+          "WE 2012.3": 1,
+          "WE 2012.5": 1
+        },
+        "within_season_gap_days": {
+          "min": 1.0,
+          "median": 7.0,
+          "mean": 8.22,
+          "p90": 13.0,
+          "max_all_gaps": 254.0
+        }
+      },
+      "keyword_matches": {
+        "temperature": [
+          "Sample Temperature (\u00b0C)",
+          "CTD Temperature (\u00b0C)"
+        ],
+        "pH": [],
+        "dissolved_oxygen": [
+          "CTD Dissolved Oxygen (mg/L)"
+        ],
+        "nitrate_nitrite": [
+          "Nitrate + Nitrite (mg N/L)"
+        ],
+        "phosphorus": [
+          "Total Phosphorus (\u00b5g P/L)",
+          "Total Dissolved Phosphorus (\u00b5g P/L)",
+          "Soluble Reactive Phosphorus (\u00b5g P/L)"
+        ],
+        "chlorophyll_a": [
+          "Extracted Chlorophyll a (\u00b5g/L)"
+        ],
+        "phycocyanin": [
+          "Extracted Phycocyanin (\u00b5g/L)"
+        ],
+        "microcystin": [
+          "Particulate Microcystin (\u00b5g/L)",
+          "Dissolved Microcystin (\u00b5g/L)"
+        ],
+        "turbidity": [
+          "Turbidity (NTU)"
+        ],
+        "secchi": [
+          "Secchi Depth (m)"
+        ],
+        "ammonia": [
+          "Ammonia (\u00b5g N/L)"
+        ],
+        "urea": [
+          "Urea (\u00b5g N/L)"
+        ],
+        "date": [
+          "Date"
+        ],
+        "station": [
+          "Site",
+          "Station Depth (m)"
+        ],
+        "depth": [
+          "Station Depth (m)",
+          "Sample Depth (m)",
+          "Sample Depth (category)",
+          "Secchi Depth (m)"
+        ]
+      },
+      "column_profiles": {
+        "Date": {
+          "total_rows": 1244,
+          "missing_or_empty": 0,
+          "missing_pct": 0.0,
+          "numeric_valid_count": 0,
+          "non_numeric_count": 1244,
+          "non_numeric_samples": {
+            "8/10/2015": 20,
+            "9/19/2016": 16,
+            "7/20/2015": 15,
+            "9/25/2017": 15,
+            "9/18/2017": 15,
+            "8/31/2015": 14,
+            "7/27/2015": 14,
+            "8/17/2015": 14
+          }
+        },
+        "Site": {
+          "total_rows": 1244,
+          "missing_or_empty": 0,
+          "missing_pct": 0.0,
+          "numeric_valid_count": 3,
+          "non_numeric_count": 1241,
+          "non_numeric_samples": {
+            "WE2": 211,
+            "WE8": 211,
+            "WE13": 191,
+            "WE12": 176,
+            "WE6": 143,
+            "WE4": 136,
+            "WE9": 63,
+            "WE15": 53
+          },
+          "min": 2017.1,
+          "median": 2017.2,
+          "mean": 2017.2,
+          "max": 2017.3,
+          "negative_count": 0,
+          "zero_count": 0
+        },
+        "Station Depth (m)": {
+          "total_rows": 1244,
+          "missing_or_empty": 371,
+          "missing_pct": 29.82,
+          "numeric_valid_count": 873,
+          "non_numeric_count": 0,
+          "non_numeric_samples": {},
+          "min": 1.9,
+          "median": 5.33,
+          "mean": 5.6439,
+          "max": 10.86,
+          "negative_count": 0,
+          "zero_count": 0
+        },
+        "Sample Depth (m)": {
+          "total_rows": 1244,
+          "missing_or_empty": 17,
+          "missing_pct": 1.37,
+          "numeric_valid_count": 1227,
+          "non_numeric_count": 0,
+          "non_numeric_samples": {},
+          "min": 0.0,
+          "median": 0.75,
+          "mean": 1.9309,
+          "max": 8.7,
+          "negative_count": 0,
+          "zero_count": 24
+        },
+        "Sample Depth (category)": {
+          "total_rows": 1244,
+          "missing_or_empty": 0,
+          "missing_pct": 0.0,
+          "numeric_valid_count": 0,
+          "non_numeric_count": 1244,
+          "non_numeric_samples": {
+            "Surface": 884,
+            "Bottom": 302,
+            "Scum": 39,
+            "Mid-column": 19
+          }
+        },
+        "Local Time (Eastern Time Zone)": {
+          "total_rows": 1244,
+          "missing_or_empty": 363,
+          "missing_pct": 29.18,
+          "numeric_valid_count": 0,
+          "non_numeric_count": 881,
+          "non_numeric_samples": {
+            "11:50": 9,
+            "10:25": 9,
+            "10:55": 9,
+            "12:20": 9,
+            "10:05": 7,
+            "10:17": 7,
+            "13:00": 7,
+            "10:53": 7
+          }
+        },
+        "Latitude (decimal deg)": {
+          "total_rows": 1244,
+          "missing_or_empty": 376,
+          "missing_pct": 30.23,
+          "numeric_valid_count": 868,
+          "non_numeric_count": 0,
+          "non_numeric_samples": {},
+          "min": 41.0127,
+          "median": 41.743,
+          "mean": 41.7489,
+          "max": 42.002,
+          "negative_count": 0,
+          "zero_count": 0
+        },
+        "Longitude (decimal deg)": {
+          "total_rows": 1244,
+          "missing_or_empty": 376,
+          "missing_pct": 30.23,
+          "numeric_valid_count": 868,
+          "non_numeric_count": 0,
+          "non_numeric_samples": {},
+          "min": -83.7084,
+          "median": -83.3284,
+          "mean": -83.272,
+          "max": -82.6983,
+          "negative_count": 868,
+          "zero_count": 0
+        },
+        "Wind speed (knots)": {
+          "total_rows": 1244,
+          "missing_or_empty": 650,
+          "missing_pct": 52.25,
+          "numeric_valid_count": 588,
+          "non_numeric_count": 6,
+          "non_numeric_samples": {
+            "15-Oct": 4,
+            "nd": 1,
+            "10-May": 1
+          },
+          "min": 0.19,
+          "median": 5.645,
+          "mean": 6.5506,
+          "max": 19.05,
+          "negative_count": 0,
+          "zero_count": 0
+        },
+        "Wave Height (ft)": {
+          "total_rows": 1244,
+          "missing_or_empty": 655,
+          "missing_pct": 52.65,
+          "numeric_valid_count": 589,
+          "non_numeric_count": 0,
+          "non_numeric_samples": {},
+          "min": 0.02,
+          "median": 0.75,
+          "mean": 0.8797,
+          "max": 2.97,
+          "negative_count": 0,
+          "zero_count": 0
+        },
+        "Sky": {
+          "total_rows": 1244,
+          "missing_or_empty": 366,
+          "missing_pct": 29.42,
+          "numeric_valid_count": 1,
+          "non_numeric_count": 877,
+          "non_numeric_samples": {
+            "sunny": 402,
+            "cloudy": 181,
+            "mostly sunny": 61,
+            "mostly cloudy": 48,
+            "partly sunny": 39,
+            "partly cloudy": 28,
+            "overcast": 23,
+            "clear": 19
+          },
+          "min": 0.059,
+          "median": 0.059,
+          "mean": 0.059,
+          "max": 0.059,
+          "negative_count": 0,
+          "zero_count": 0
+        },
+        "Secchi Depth (m)": {
+          "total_rows": 1244,
+          "missing_or_empty": 405,
+          "missing_pct": 32.56,
+          "numeric_valid_count": 838,
+          "non_numeric_count": 1,
+          "non_numeric_samples": {
+            ".": 1
+          },
+          "min": 0.0,
+          "median": 0.8,
+          "mean": 1.0984,
+          "max": 5.3,
+          "negative_count": 0,
+          "zero_count": 2
+        },
+        "Sample Temperature (\u00b0C)": {
+          "total_rows": 1244,
+          "missing_or_empty": 1188,
+          "missing_pct": 95.5,
+          "numeric_valid_count": 56,
+          "non_numeric_count": 0,
+          "non_numeric_samples": {},
+          "min": 16.3,
+          "median": 24.2,
+          "mean": 23.8232,
+          "max": 28.3,
+          "negative_count": 0,
+          "zero_count": 0
+        },
+        "CTD Temperature (\u00b0C)": {
+          "total_rows": 1244,
+          "missing_or_empty": 136,
+          "missing_pct": 10.93,
+          "numeric_valid_count": 1108,
+          "non_numeric_count": 0,
+          "non_numeric_samples": {},
+          "min": 2.4,
+          "median": 22.9,
+          "mean": 21.97,
+          "max": 29.7,
+          "negative_count": 0,
+          "zero_count": 0
+        },
+        "CTD Specific Conductivity (\u00b5S/cm)": {
+          "total_rows": 1244,
+          "missing_or_empty": 133,
+          "missing_pct": 10.69,
+          "numeric_valid_count": 1111,
+          "non_numeric_count": 0,
+          "non_numeric_samples": {},
+          "min": 1.5,
+          "median": 274.0,
+          "mean": 289.7749,
+          "max": 855.9,
+          "negative_count": 0,
+          "zero_count": 0
+        },
+        "CTD Beam Attenuation (m-1)": {
+          "total_rows": 1244,
+          "missing_or_empty": 151,
+          "missing_pct": 12.14,
+          "numeric_valid_count": 1092,
+          "non_numeric_count": 1,
+          "non_numeric_samples": {
+            "nd": 1
+          },
+          "min": 0.0,
+          "median": 4.5,
+          "mean": 6.7992,
+          "max": 53.2,
+          "negative_count": 0,
+          "zero_count": 2
+        },
+        "CTD Tramission (%)": {
+          "total_rows": 1244,
+          "missing_or_empty": 151,
+          "missing_pct": 12.14,
+          "numeric_valid_count": 1092,
+          "non_numeric_count": 1,
+          "non_numeric_samples": {
+            "nd": 1
+          },
+          "min": 0.0,
+          "median": 32.6,
+          "mean": 35.1691,
+          "max": 99.6,
+          "negative_count": 0,
+          "zero_count": 25
+        },
+        "CTD Dissolved Oxygen (mg/L)": {
+          "total_rows": 1244,
+          "missing_or_empty": 133,
+          "missing_pct": 10.69,
+          "numeric_valid_count": 1111,
+          "non_numeric_count": 0,
+          "non_numeric_samples": {},
+          "min": 3.79,
+          "median": 7.55,
+          "mean": 7.5157,
+          "max": 13.04,
+          "negative_count": 0,
+          "zero_count": 0
+        },
+        "CTD Photosynthetically Active Radiation (\u00b5E/m2/s)": {
+          "total_rows": 1244,
+          "missing_or_empty": 134,
+          "missing_pct": 10.77,
+          "numeric_valid_count": 1110,
+          "non_numeric_count": 0,
+          "non_numeric_samples": {},
+          "min": 0.0,
+          "median": 147.37,
+          "mean": 324.5663,
+          "max": 1902.0,
+          "negative_count": 0,
+          "zero_count": 142
+        },
+        "Turbidity (NTU)": {
+          "total_rows": 1244,
+          "missing_or_empty": 424,
+          "missing_pct": 34.08,
+          "numeric_valid_count": 820,
+          "non_numeric_count": 0,
+          "non_numeric_samples": {},
+          "min": 0.68,
+          "median": 9.71,
+          "mean": 19.1618,
+          "max": 1148.0,
+          "negative_count": 0,
+          "zero_count": 0
+        },
+        "Particulate Microcystin (\u00b5g/L)": {
+          "total_rows": 1244,
+          "missing_or_empty": 19,
+          "missing_pct": 1.53,
+          "numeric_valid_count": 804,
+          "non_numeric_count": 421,
+          "non_numeric_samples": {
+            "<0.1": 420,
+            "2778.75 \u00b1 294": 1
+          },
+          "min": 0.1,
+          "median": 0.815,
+          "mean": 4.0819,
+          "max": 296.87,
+          "negative_count": 0,
+          "zero_count": 0
+        },
+        "Dissolved Microcystin (\u00b5g/L)": {
+          "total_rows": 1244,
+          "missing_or_empty": 251,
+          "missing_pct": 20.18,
+          "numeric_valid_count": 582,
+          "non_numeric_count": 411,
+          "non_numeric_samples": {
+            "<0.1": 410,
+            "nd": 1
+          },
+          "min": 0.08,
+          "median": 0.19,
+          "mean": 0.2648,
+          "max": 3.4,
+          "negative_count": 0,
+          "zero_count": 0
+        },
+        "Extracted Phycocyanin (\u00b5g/L)": {
+          "total_rows": 1244,
+          "missing_or_empty": 4,
+          "missing_pct": 0.32,
+          "numeric_valid_count": 1206,
+          "non_numeric_count": 34,
+          "non_numeric_samples": {
+            "<0.36": 11,
+            "<0.03": 11,
+            "<0.036": 3,
+            "<0.06": 3,
+            "<0.9": 2,
+            "<0.45": 1,
+            "<1.8": 1,
+            "<0.6": 1
+          },
+          "min": 0.01,
+          "median": 3.465,
+          "mean": 387.0454,
+          "max": 272716.32,
+          "negative_count": 0,
+          "zero_count": 0
+        },
+        "Extracted Chlorophyll a (\u00b5g/L)": {
+          "total_rows": 1244,
+          "missing_or_empty": 5,
+          "missing_pct": 0.4,
+          "numeric_valid_count": 1239,
+          "non_numeric_count": 0,
+          "non_numeric_samples": {},
+          "min": 0.71,
+          "median": 16.18,
+          "mean": 216.1003,
+          "max": 161971.2,
+          "negative_count": 0,
+          "zero_count": 0
+        },
+        "Total Phosphorus (\u00b5g P/L)": {
+          "total_rows": 1244,
+          "missing_or_empty": 371,
+          "missing_pct": 29.82,
+          "numeric_valid_count": 873,
+          "non_numeric_count": 0,
+          "non_numeric_samples": {},
+          "min": 4.0,
+          "median": 48.86,
+          "mean": 75.0861,
+          "max": 2482.24,
+          "negative_count": 0,
+          "zero_count": 0
+        },
+        "Total Dissolved Phosphorus (\u00b5g P/L)": {
+          "total_rows": 1244,
+          "missing_or_empty": 369,
+          "missing_pct": 29.66,
+          "numeric_valid_count": 875,
+          "non_numeric_count": 0,
+          "non_numeric_samples": {},
+          "min": 0.16,
+          "median": 9.07,
+          "mean": 19.1045,
+          "max": 273.58,
+          "negative_count": 0,
+          "zero_count": 0
+        },
+        "Soluble Reactive Phosphorus (\u00b5g P/L)": {
+          "total_rows": 1244,
+          "missing_or_empty": 367,
+          "missing_pct": 29.5,
+          "numeric_valid_count": 822,
+          "non_numeric_count": 55,
+          "non_numeric_samples": {
+            "<0.25": 55
+          },
+          "min": 0.25,
+          "median": 3.345,
+          "mean": 11.4049,
+          "max": 135.36,
+          "negative_count": 0,
+          "zero_count": 0
+        },
+        "Ammonia (\u00b5g N/L)": {
+          "total_rows": 1244,
+          "missing_or_empty": 366,
+          "missing_pct": 29.42,
+          "numeric_valid_count": 832,
+          "non_numeric_count": 46,
+          "non_numeric_samples": {
+            "<0.04": 25,
+            "<0.4": 21
+          },
+          "min": 0.1,
+          "median": 12.725,
+          "mean": 32.9305,
+          "max": 2108.7,
+          "negative_count": 0,
+          "zero_count": 0
+        },
+        "Nitrate + Nitrite (mg N/L)": {
+          "total_rows": 1244,
+          "missing_or_empty": 367,
+          "missing_pct": 29.5,
+          "numeric_valid_count": 834,
+          "non_numeric_count": 43,
+          "non_numeric_samples": {
+            "<0.002": 43
+          },
+          "min": 0.002,
+          "median": 0.3735,
+          "mean": 0.9134,
+          "max": 9.453,
+          "negative_count": 0,
+          "zero_count": 0
+        },
+        "Urea (\u00b5g N/L)": {
+          "total_rows": 1244,
+          "missing_or_empty": 925,
+          "missing_pct": 74.36,
+          "numeric_valid_count": 306,
+          "non_numeric_count": 13,
+          "non_numeric_samples": {
+            "<0.9": 13
+          },
+          "min": 1.09,
+          "median": 8.655,
+          "mean": 12.286,
+          "max": 98.18,
+          "negative_count": 0,
+          "zero_count": 0
+        },
+        "Particulate Organic Carbon (mg/L)": {
+          "total_rows": 1244,
+          "missing_or_empty": 371,
+          "missing_pct": 29.82,
+          "numeric_valid_count": 873,
+          "non_numeric_count": 0,
+          "non_numeric_samples": {},
+          "min": 0.13,
+          "median": 1.3,
+          "mean": 2.5735,
+          "max": 219.34,
+          "negative_count": 0,
+          "zero_count": 0
+        },
+        "Particulate Organic Nitrogen (mg/L)": {
+          "total_rows": 1244,
+          "missing_or_empty": 371,
+          "missing_pct": 29.82,
+          "numeric_valid_count": 873,
+          "non_numeric_count": 0,
+          "non_numeric_samples": {},
+          "min": 0.01,
+          "median": 0.22,
+          "mean": 0.4413,
+          "max": 40.93,
+          "negative_count": 0,
+          "zero_count": 0
+        },
+        "Dissolved Organic Carbon (mg/L)": {
+          "total_rows": 1244,
+          "missing_or_empty": 524,
+          "missing_pct": 42.12,
+          "numeric_valid_count": 720,
+          "non_numeric_count": 0,
+          "non_numeric_samples": {},
+          "min": 1.63,
+          "median": 3.38,
+          "mean": 3.7322,
+          "max": 8.97,
+          "negative_count": 0,
+          "zero_count": 0
+        },
+        "Colored Dissolved Organic Material absorbance (m-1) at 400nm": {
+          "total_rows": 1244,
+          "missing_or_empty": 568,
+          "missing_pct": 45.66,
+          "numeric_valid_count": 676,
+          "non_numeric_count": 0,
+          "non_numeric_samples": {},
+          "min": 0.11,
+          "median": 0.8515,
+          "mean": 1.3743,
+          "max": 12.51,
+          "negative_count": 0,
+          "zero_count": 0
+        },
+        "Total Suspended Solids (mg/L)": {
+          "total_rows": 1244,
+          "missing_or_empty": 383,
+          "missing_pct": 30.79,
+          "numeric_valid_count": 861,
+          "non_numeric_count": 0,
+          "non_numeric_samples": {},
+          "min": 0.45,
+          "median": 10.56,
+          "mean": 17.3596,
+          "max": 540.8,
+          "negative_count": 0,
+          "zero_count": 0
+        },
+        "Volatile Suspended Solids (mg/L)": {
+          "total_rows": 1244,
+          "missing_or_empty": 381,
+          "missing_pct": 30.63,
+          "numeric_valid_count": 863,
+          "non_numeric_count": 0,
+          "non_numeric_samples": {},
+          "min": 0.06,
+          "median": 2.95,
+          "mean": 5.9739,
+          "max": 515.0,
+          "negative_count": 0,
+          "zero_count": 0
+        }
+      }
+    },
+    "2019": {
+      "filename": "lake_erie_habs_field_sampling_results_2019.csv",
+      "size_bytes": 33532,
+      "sha256": "7BBCAB31FE60A313557C025368D38FE567C9D8165162123D39011B8DA6ECC7DF",
+      "encoding": "cp1252",
+      "rows": 219,
+      "num_columns": 33,
+      "columns": [
+        "Date",
+        "Site",
+        "Station Depth (m)",
+        "Sample Depth (m)",
+        "Sample Depth (category)",
+        "Local Time (Eastern Time Zone)",
+        "Latitude (decimal deg)",
+        "Longitude (decimal deg)",
+        "Wind speed (knots)",
+        "Wave Height (ft)",
+        "Sky",
+        "Secchi Depth (m)",
+        "CTD Temperature (\u00b0C)",
+        "CTD Specific Conductivity (\u00b5S/cm)",
+        "CTD Beam Attenuation (m-1)",
+        "CTD Tramission (%)",
+        "CTD Dissolved Oxygen (mg/L)",
+        "CTD Photosynthetically Active Radiation (\u00b5E/m2/s)",
+        "Turbidity (NTU)",
+        "Particulate Microcystin (\u00b5g/L)",
+        "Dissolved Microcystin (\u00b5g/L)",
+        "Extracted Phycocyanin (\u00b5g/L)",
+        "Extracted Chlorophyll a (\u00b5g/L)",
+        "Total Phosphorus (\u00b5g P/L)",
+        "Total Dissolved Phosphorus (\u00b5g P/L)",
+        "Soluble Reactive Phosphorus (\u00b5g P/L)",
+        "Ammonia (\u00b5g N/L)",
+        "Nitrate + Nitrite (mg N/L)",
+        "Particulate Organic Carbon (mg/L)",
+        "Particulate Organic Nitrogen (mg/L)",
+        "Colored Dissolved Organic Material absorbance (m-1) at 400nm",
+        "Total Suspended Solids (mg/L)",
+        "Volatile Suspended Solids (mg/L)"
+      ],
+      "exact_duplicate_rows": 0,
+      "key_duplicate_check_cols": [
+        "Date",
+        "Site",
+        "Sample Depth (m)"
+      ],
+      "key_duplicate_rows": 0,
+      "date_summary": {
+        "column": "Date",
+        "min_date": "2019-04-30",
+        "max_date": "2019-10-07",
+        "invalid_or_missing_dates": 0,
+        "years_present": [
+          2019
+        ],
+        "months_present": [
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10
+        ]
+      },
+      "station_summary": {
+        "column": "Site",
+        "unique_stations": 10,
+        "top_stations": {
+          "WE12": 37,
+          "WE8": 37,
+          "WE2": 36,
+          "WE13": 34,
+          "WE9": 19,
+          "WE6": 19,
+          "WE4": 18,
+          "WE16": 17,
+          "2019.1": 1,
+          "2019.2": 1
+        },
+        "within_season_gap_days": {
+          "min": 6.0,
+          "median": 7.0,
+          "mean": 9.06,
+          "p90": 14.0,
+          "max_all_gaps": 21.0
+        }
+      },
+      "keyword_matches": {
+        "temperature": [
+          "CTD Temperature (\u00b0C)"
+        ],
+        "pH": [],
+        "dissolved_oxygen": [
+          "CTD Dissolved Oxygen (mg/L)"
+        ],
+        "nitrate_nitrite": [
+          "Nitrate + Nitrite (mg N/L)"
+        ],
+        "phosphorus": [
+          "Total Phosphorus (\u00b5g P/L)",
+          "Total Dissolved Phosphorus (\u00b5g P/L)",
+          "Soluble Reactive Phosphorus (\u00b5g P/L)"
+        ],
+        "chlorophyll_a": [
+          "Extracted Chlorophyll a (\u00b5g/L)"
+        ],
+        "phycocyanin": [
+          "Extracted Phycocyanin (\u00b5g/L)"
+        ],
+        "microcystin": [
+          "Particulate Microcystin (\u00b5g/L)",
+          "Dissolved Microcystin (\u00b5g/L)"
+        ],
+        "turbidity": [
+          "Turbidity (NTU)"
+        ],
+        "secchi": [
+          "Secchi Depth (m)"
+        ],
+        "ammonia": [
+          "Ammonia (\u00b5g N/L)"
+        ],
+        "urea": [],
+        "date": [
+          "Date"
+        ],
+        "station": [
+          "Site",
+          "Station Depth (m)"
+        ],
+        "depth": [
+          "Station Depth (m)",
+          "Sample Depth (m)",
+          "Sample Depth (category)",
+          "Secchi Depth (m)"
+        ]
+      },
+      "column_profiles": {
+        "Date": {
+          "total_rows": 219,
+          "missing_or_empty": 0,
+          "missing_pct": 0.0,
+          "numeric_valid_count": 0,
+          "non_numeric_count": 219,
+          "non_numeric_samples": {
+            "8/5/2019": 16,
+            "8/19/2019": 15,
+            "9/3/2019": 13,
+            "5/21/2019": 12,
+            "7/29/2019": 12,
+            "6/3/2019": 12,
+            "7/8/2019": 12,
+            "7/15/2019": 12
+          }
+        },
+        "Site": {
+          "total_rows": 219,
+          "missing_or_empty": 0,
+          "missing_pct": 0.0,
+          "numeric_valid_count": 2,
+          "non_numeric_count": 217,
+          "non_numeric_samples": {
+            "WE12": 37,
+            "WE8": 37,
+            "WE2": 36,
+            "WE13": 34,
+            "WE9": 19,
+            "WE6": 19,
+            "WE4": 18,
+            "WE16": 17
+          },
+          "min": 2019.1,
+          "median": 2019.15,
+          "mean": 2019.15,
+          "max": 2019.2,
+          "negative_count": 0,
+          "zero_count": 0
+        },
+        "Station Depth (m)": {
+          "total_rows": 219,
+          "missing_or_empty": 79,
+          "missing_pct": 36.07,
+          "numeric_valid_count": 140,
+          "non_numeric_count": 0,
+          "non_numeric_samples": {},
+          "min": 2.69,
+          "median": 6.185,
+          "mean": 6.1599,
+          "max": 9.62,
+          "negative_count": 0,
+          "zero_count": 0
+        },
+        "Sample Depth (m)": {
+          "total_rows": 219,
+          "missing_or_empty": 0,
+          "missing_pct": 0.0,
+          "numeric_valid_count": 219,
+          "non_numeric_count": 0,
+          "non_numeric_samples": {},
+          "min": 0.0,
+          "median": 0.75,
+          "mean": 2.4493,
+          "max": 8.7,
+          "negative_count": 0,
+          "zero_count": 8
+        },
+        "Sample Depth (category)": {
+          "total_rows": 219,
+          "missing_or_empty": 0,
+          "missing_pct": 0.0,
+          "numeric_valid_count": 0,
+          "non_numeric_count": 219,
+          "non_numeric_samples": {
+            "Surface": 140,
+            "Bottom": 71,
+            "Scum": 8
+          }
+        },
+        "Local Time (Eastern Time Zone)": {
+          "total_rows": 219,
+          "missing_or_empty": 77,
+          "missing_pct": 35.16,
+          "numeric_valid_count": 0,
+          "non_numeric_count": 142,
+          "non_numeric_samples": {
+            "12:33": 3,
+            "10:55": 2,
+            "11:48": 2,
+            "11:04": 2,
+            "9:54": 2,
+            "9:01": 2,
+            "10:28": 2,
+            "8:26": 2
+          }
+        },
+        "Latitude (decimal deg)": {
+          "total_rows": 219,
+          "missing_or_empty": 82,
+          "missing_pct": 37.44,
+          "numeric_valid_count": 137,
+          "non_numeric_count": 0,
+          "non_numeric_samples": {},
+          "min": 41.6576,
+          "median": 41.7415,
+          "mean": 41.7453,
+          "max": 41.8366,
+          "negative_count": 0,
+          "zero_count": 0
+        },
+        "Longitude (decimal deg)": {
+          "total_rows": 219,
+          "missing_or_empty": 82,
+          "missing_pct": 37.44,
+          "numeric_valid_count": 137,
+          "non_numeric_count": 0,
+          "non_numeric_samples": {},
+          "min": -83.4249,
+          "median": -83.328,
+          "mean": -83.2793,
+          "max": -83.135,
+          "negative_count": 137,
+          "zero_count": 0
+        },
+        "Wind speed (knots)": {
+          "total_rows": 219,
+          "missing_or_empty": 83,
+          "missing_pct": 37.9,
+          "numeric_valid_count": 136,
+          "non_numeric_count": 0,
+          "non_numeric_samples": {},
+          "min": 0.59,
+          "median": 6.655,
+          "mean": 7.4168,
+          "max": 17.34,
+          "negative_count": 0,
+          "zero_count": 0
+        },
+        "Wave Height (ft)": {
+          "total_rows": 219,
+          "missing_or_empty": 91,
+          "missing_pct": 41.55,
+          "numeric_valid_count": 128,
+          "non_numeric_count": 0,
+          "non_numeric_samples": {},
+          "min": 0.11,
+          "median": 0.795,
+          "mean": 0.8773,
+          "max": 2.86,
+          "negative_count": 0,
+          "zero_count": 0
+        },
+        "Sky": {
+          "total_rows": 219,
+          "missing_or_empty": 91,
+          "missing_pct": 41.55,
+          "numeric_valid_count": 0,
+          "non_numeric_count": 128,
+          "non_numeric_samples": {
+            "sunny": 58,
+            "cloudy": 42,
+            "partly sunny": 14,
+            "partly cloudy": 11,
+            "mostly sunny": 2,
+            "mostly cloudy": 1
+          }
+        },
+        "Secchi Depth (m)": {
+          "total_rows": 219,
+          "missing_or_empty": 80,
+          "missing_pct": 36.53,
+          "numeric_valid_count": 138,
+          "non_numeric_count": 1,
+          "non_numeric_samples": {
+            "<0.1": 1
+          },
+          "min": 0.1,
+          "median": 0.75,
+          "mean": 1.0107,
+          "max": 6.5,
+          "negative_count": 0,
+          "zero_count": 0
+        },
+        "CTD Temperature (\u00b0C)": {
+          "total_rows": 219,
+          "missing_or_empty": 8,
+          "missing_pct": 3.65,
+          "numeric_valid_count": 211,
+          "non_numeric_count": 0,
+          "non_numeric_samples": {},
+          "min": 8.9,
+          "median": 22.4,
+          "mean": 22.0384,
+          "max": 28.1,
+          "negative_count": 0,
+          "zero_count": 0
+        },
+        "CTD Specific Conductivity (\u00b5S/cm)": {
+          "total_rows": 219,
+          "missing_or_empty": 8,
+          "missing_pct": 3.65,
+          "numeric_valid_count": 211,
+          "non_numeric_count": 0,
+          "non_numeric_samples": {},
+          "min": 199.9,
+          "median": 290.6,
+          "mean": 301.6057,
+          "max": 475.8,
+          "negative_count": 0,
+          "zero_count": 0
+        },
+        "CTD Beam Attenuation (m-1)": {
+          "total_rows": 219,
+          "missing_or_empty": 8,
+          "missing_pct": 3.65,
+          "numeric_valid_count": 211,
+          "non_numeric_count": 0,
+          "non_numeric_samples": {},
+          "min": 1.1,
+          "median": 5.5,
+          "mean": 8.3611,
+          "max": 46.4,
+          "negative_count": 0,
+          "zero_count": 0
+        },
+        "CTD Tramission (%)": {
+          "total_rows": 219,
+          "missing_or_empty": 8,
+          "missing_pct": 3.65,
+          "numeric_valid_count": 211,
+          "non_numeric_count": 0,
+          "non_numeric_samples": {},
+          "min": 0.0,
+          "median": 25.4,
+          "mean": 28.6237,
+          "max": 75.3,
+          "negative_count": 0,
+          "zero_count": 13
+        },
+        "CTD Dissolved Oxygen (mg/L)": {
+          "total_rows": 219,
+          "missing_or_empty": 8,
+          "missing_pct": 3.65,
+          "numeric_valid_count": 211,
+          "non_numeric_count": 0,
+          "non_numeric_samples": {},
+          "min": 1.1,
+          "median": 6.7,
+          "mean": 7.0398,
+          "max": 11.6,
+          "negative_count": 0,
+          "zero_count": 0
+        },
+        "CTD Photosynthetically Active Radiation (\u00b5E/m2/s)": {
+          "total_rows": 219,
+          "missing_or_empty": 8,
+          "missing_pct": 3.65,
+          "numeric_valid_count": 211,
+          "non_numeric_count": 0,
+          "non_numeric_samples": {},
+          "min": 0.0,
+          "median": 57.48,
+          "mean": 177.5915,
+          "max": 1233.71,
+          "negative_count": 0,
+          "zero_count": 37
+        },
+        "Turbidity (NTU)": {
+          "total_rows": 219,
+          "missing_or_empty": 79,
+          "missing_pct": 36.07,
+          "numeric_valid_count": 140,
+          "non_numeric_count": 0,
+          "non_numeric_samples": {},
+          "min": 0.96,
+          "median": 12.75,
+          "mean": 22.7931,
+          "max": 244.0,
+          "negative_count": 0,
+          "zero_count": 0
+        },
+        "Particulate Microcystin (\u00b5g/L)": {
+          "total_rows": 219,
+          "missing_or_empty": 7,
+          "missing_pct": 3.2,
+          "numeric_valid_count": 104,
+          "non_numeric_count": 108,
+          "non_numeric_samples": {
+            "<0.1": 108
+          },
+          "min": 0.11,
+          "median": 2.96,
+          "mean": 6.8022,
+          "max": 142.26,
+          "negative_count": 0,
+          "zero_count": 0
+        },
+        "Dissolved Microcystin (\u00b5g/L)": {
+          "total_rows": 219,
+          "missing_or_empty": 7,
+          "missing_pct": 3.2,
+          "numeric_valid_count": 68,
+          "non_numeric_count": 144,
+          "non_numeric_samples": {
+            "<0.1": 144
+          },
+          "min": 0.03,
+          "median": 0.315,
+          "mean": 0.7206,
+          "max": 11.82,
+          "negative_count": 0,
+          "zero_count": 0
+        },
+        "Extracted Phycocyanin (\u00b5g/L)": {
+          "total_rows": 219,
+          "missing_or_empty": 15,
+          "missing_pct": 6.85,
+          "numeric_valid_count": 204,
+          "non_numeric_count": 0,
+          "non_numeric_samples": {},
+          "min": 0.07,
+          "median": 3.68,
+          "mean": 25.1591,
+          "max": 492.83,
+          "negative_count": 0,
+          "zero_count": 0
+        },
+        "Extracted Chlorophyll a (\u00b5g/L)": {
+          "total_rows": 219,
+          "missing_or_empty": 4,
+          "missing_pct": 1.83,
+          "numeric_valid_count": 215,
+          "non_numeric_count": 0,
+          "non_numeric_samples": {},
+          "min": 1.09,
+          "median": 22.96,
+          "mean": 65.58,
+          "max": 1839.24,
+          "negative_count": 0,
+          "zero_count": 0
+        },
+        "Total Phosphorus (\u00b5g P/L)": {
+          "total_rows": 219,
+          "missing_or_empty": 79,
+          "missing_pct": 36.07,
+          "numeric_valid_count": 140,
+          "non_numeric_count": 0,
+          "non_numeric_samples": {},
+          "min": 7.91,
+          "median": 55.9,
+          "mean": 83.2582,
+          "max": 380.88,
+          "negative_count": 0,
+          "zero_count": 0
+        },
+        "Total Dissolved Phosphorus (\u00b5g P/L)": {
+          "total_rows": 219,
+          "missing_or_empty": 79,
+          "missing_pct": 36.07,
+          "numeric_valid_count": 140,
+          "non_numeric_count": 0,
+          "non_numeric_samples": {},
+          "min": 0.51,
+          "median": 10.305,
+          "mean": 25.656,
+          "max": 131.29,
+          "negative_count": 0,
+          "zero_count": 0
+        },
+        "Soluble Reactive Phosphorus (\u00b5g P/L)": {
+          "total_rows": 219,
+          "missing_or_empty": 87,
+          "missing_pct": 39.73,
+          "numeric_valid_count": 132,
+          "non_numeric_count": 0,
+          "non_numeric_samples": {},
+          "min": 0.29,
+          "median": 5.855,
+          "mean": 20.182,
+          "max": 128.5,
+          "negative_count": 0,
+          "zero_count": 0
+        },
+        "Ammonia (\u00b5g N/L)": {
+          "total_rows": 219,
+          "missing_or_empty": 87,
+          "missing_pct": 39.73,
+          "numeric_valid_count": 132,
+          "non_numeric_count": 0,
+          "non_numeric_samples": {},
+          "min": 2.06,
+          "median": 20.89,
+          "mean": 35.6454,
+          "max": 297.12,
+          "negative_count": 0,
+          "zero_count": 0
+        },
+        "Nitrate + Nitrite (mg N/L)": {
+          "total_rows": 219,
+          "missing_or_empty": 87,
+          "missing_pct": 39.73,
+          "numeric_valid_count": 127,
+          "non_numeric_count": 5,
+          "non_numeric_samples": {
+            "<0.002": 5
+          },
+          "min": 0.003,
+          "median": 0.546,
+          "mean": 0.9118,
+          "max": 3.911,
+          "negative_count": 0,
+          "zero_count": 0
+        },
+        "Particulate Organic Carbon (mg/L)": {
+          "total_rows": 219,
+          "missing_or_empty": 79,
+          "missing_pct": 36.07,
+          "numeric_valid_count": 140,
+          "non_numeric_count": 0,
+          "non_numeric_samples": {},
+          "min": 0.25,
+          "median": 1.565,
+          "mean": 2.4294,
+          "max": 36.25,
+          "negative_count": 0,
+          "zero_count": 0
+        },
+        "Particulate Organic Nitrogen (mg/L)": {
+          "total_rows": 219,
+          "missing_or_empty": 79,
+          "missing_pct": 36.07,
+          "numeric_valid_count": 140,
+          "non_numeric_count": 0,
+          "non_numeric_samples": {},
+          "min": 0.05,
+          "median": 0.28,
+          "mean": 0.4089,
+          "max": 6.35,
+          "negative_count": 0,
+          "zero_count": 0
+        },
+        "Colored Dissolved Organic Material absorbance (m-1) at 400nm": {
+          "total_rows": 219,
+          "missing_or_empty": 79,
+          "missing_pct": 36.07,
+          "numeric_valid_count": 140,
+          "non_numeric_count": 0,
+          "non_numeric_samples": {},
+          "min": 0.18,
+          "median": 1.59,
+          "mean": 2.0194,
+          "max": 6.04,
+          "negative_count": 0,
+          "zero_count": 0
+        },
+        "Total Suspended Solids (mg/L)": {
+          "total_rows": 219,
+          "missing_or_empty": 80,
+          "missing_pct": 36.53,
+          "numeric_valid_count": 139,
+          "non_numeric_count": 0,
+          "non_numeric_samples": {},
+          "min": 1.22,
+          "median": 12.64,
+          "mean": 22.4339,
+          "max": 206.29,
+          "negative_count": 0,
+          "zero_count": 0
+        },
+        "Volatile Suspended Solids (mg/L)": {
+          "total_rows": 219,
+          "missing_or_empty": 81,
+          "missing_pct": 36.99,
+          "numeric_valid_count": 138,
+          "non_numeric_count": 0,
+          "non_numeric_samples": {},
+          "min": 0.43,
+          "median": 3.72,
+          "mean": 5.6738,
+          "max": 85.23,
+          "negative_count": 0,
+          "zero_count": 0
+        }
+      }
+    },
+    "2020-2021": {
+      "filename": "noaa-glerl-erie-habs-field-sampling-results-2020-2021.csv",
+      "size_bytes": 60608,
+      "sha256": "7EA4A88D4EF028995DF3F7023B86DEA41CF8CD02A5E43A8315583614D9A15258",
+      "encoding": "utf-8-sig",
+      "rows": 413,
+      "num_columns": 33,
+      "columns": [
+        "date",
+        "station_name",
+        "station_depth_m",
+        "sample_depth_m",
+        "sample_depth_category",
+        "time",
+        "lat",
+        "lon",
+        "wind_speed",
+        "wave_height",
+        "sky",
+        "secchi_depth",
+        "ctd_temp",
+        "ctd_specific_conductivity",
+        "ctd_beam_attenuation",
+        "ctd_transmission",
+        "ctd_dissolved_oxygen",
+        "ctd_par",
+        "turbidity",
+        "particulate_microcystin",
+        "dissolved_microcystin",
+        "extracted_phycocyanin",
+        "extracted_chla",
+        "total_p",
+        "total_dissolved_p",
+        "soluble_reactive_p",
+        "ammonia",
+        "nitrate_nitrite",
+        "particulate_organic_c",
+        "particulate_organic_n",
+        "cdom",
+        "tss",
+        "vss"
+      ],
+      "exact_duplicate_rows": 0,
+      "key_duplicate_check_cols": [
+        "date",
+        "station_name",
+        "sample_depth_category"
+      ],
+      "key_duplicate_rows": 0,
+      "date_summary": {
+        "column": "date",
+        "min_date": "2020-06-16",
+        "max_date": "2021-10-27",
+        "invalid_or_missing_dates": 0,
+        "years_present": [
+          2020,
+          2021
+        ],
+        "months_present": [
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10
+        ]
+      },
+      "station_summary": {
+        "column": "station_name",
+        "unique_stations": 9,
+        "top_stations": {
+          "WE2": 74,
+          "WE8": 74,
+          "WE12": 72,
+          "WE13": 58,
+          "WE6": 37,
+          "WE9": 37,
+          "WE4": 31,
+          "WE16": 29,
+          "2020.1": 1
+        },
+        "within_season_gap_days": {
+          "min": 6.0,
+          "median": 7.0,
+          "mean": 8.52,
+          "p90": 14.0,
+          "max_all_gaps": 204.0
+        }
+      },
+      "keyword_matches": {
+        "temperature": [
+          "ctd_temp"
+        ],
+        "pH": [],
+        "dissolved_oxygen": [
+          "ctd_dissolved_oxygen"
+        ],
+        "nitrate_nitrite": [
+          "nitrate_nitrite"
+        ],
+        "phosphorus": [],
+        "chlorophyll_a": [],
+        "phycocyanin": [
+          "extracted_phycocyanin"
+        ],
+        "microcystin": [
+          "particulate_microcystin",
+          "dissolved_microcystin"
+        ],
+        "turbidity": [
+          "turbidity"
+        ],
+        "secchi": [
+          "secchi_depth"
+        ],
+        "ammonia": [
+          "ammonia"
+        ],
+        "urea": [],
+        "date": [
+          "date"
+        ],
+        "station": [
+          "station_name",
+          "station_depth_m"
+        ],
+        "depth": [
+          "station_depth_m",
+          "sample_depth_m",
+          "sample_depth_category",
+          "secchi_depth"
+        ]
+      },
+      "column_profiles": {
+        "date": {
+          "total_rows": 413,
+          "missing_or_empty": 0,
+          "missing_pct": 0.0,
+          "numeric_valid_count": 0,
+          "non_numeric_count": 413,
+          "non_numeric_samples": {
+            "8/17/2020": 14,
+            "8/10/2020": 12,
+            "8/4/2020": 12,
+            "7/28/2020": 12,
+            "8/24/2020": 12,
+            "7/13/2021": 12,
+            "7/19/2021": 12,
+            "7/26/2021": 12
+          }
+        },
+        "station_name": {
+          "total_rows": 413,
+          "missing_or_empty": 0,
+          "missing_pct": 0.0,
+          "numeric_valid_count": 1,
+          "non_numeric_count": 412,
+          "non_numeric_samples": {
+            "WE2": 74,
+            "WE8": 74,
+            "WE12": 72,
+            "WE13": 58,
+            "WE9": 37,
+            "WE6": 37,
+            "WE4": 31,
+            "WE16": 29
+          },
+          "min": 2020.1,
+          "median": 2020.1,
+          "mean": 2020.1,
+          "max": 2020.1,
+          "negative_count": 0,
+          "zero_count": 0
+        },
+        "station_depth_m": {
+          "total_rows": 413,
+          "missing_or_empty": 142,
+          "missing_pct": 34.38,
+          "numeric_valid_count": 271,
+          "non_numeric_count": 0,
+          "non_numeric_samples": {},
+          "min": 2.39,
+          "median": 5.7,
+          "mean": 5.7336,
+          "max": 9.4,
+          "negative_count": 0,
+          "zero_count": 0
+        },
+        "sample_depth_m": {
+          "total_rows": 413,
+          "missing_or_empty": 0,
+          "missing_pct": 0.0,
+          "numeric_valid_count": 413,
+          "non_numeric_count": 0,
+          "non_numeric_samples": {},
+          "min": 0.0,
+          "median": 0.75,
+          "mean": 2.4223,
+          "max": 8.7,
+          "negative_count": 0,
+          "zero_count": 2
+        },
+        "sample_depth_category": {
+          "total_rows": 413,
+          "missing_or_empty": 0,
+          "missing_pct": 0.0,
+          "numeric_valid_count": 0,
+          "non_numeric_count": 413,
+          "non_numeric_samples": {
+            "Surface": 272,
+            "Bottom": 139,
+            "Scum": 2
+          }
+        },
+        "time": {
+          "total_rows": 413,
+          "missing_or_empty": 141,
+          "missing_pct": 34.14,
+          "numeric_valid_count": 0,
+          "non_numeric_count": 272,
+          "non_numeric_samples": {
+            "9:05": 5,
+            "10:27": 5,
+            "9:35": 4,
+            "9:55": 4,
+            "9:50": 4,
+            "8:03": 4,
+            "8:44": 4,
+            "11:05": 4
+          }
+        },
+        "lat": {
+          "total_rows": 413,
+          "missing_or_empty": 142,
+          "missing_pct": 34.38,
+          "numeric_valid_count": 271,
+          "non_numeric_count": 0,
+          "non_numeric_samples": {},
+          "min": 41.6573,
+          "median": 41.718,
+          "mean": 41.7441,
+          "max": 41.8354,
+          "negative_count": 0,
+          "zero_count": 0
+        },
+        "lon": {
+          "total_rows": 413,
+          "missing_or_empty": 142,
+          "missing_pct": 34.38,
+          "numeric_valid_count": 271,
+          "non_numeric_count": 0,
+          "non_numeric_samples": {},
+          "min": -83.425,
+          "median": -83.3303,
+          "mean": -83.289,
+          "max": -83.1338,
+          "negative_count": 271,
+          "zero_count": 0
+        },
+        "wind_speed": {
+          "total_rows": 413,
+          "missing_or_empty": 171,
+          "missing_pct": 41.4,
+          "numeric_valid_count": 242,
+          "non_numeric_count": 0,
+          "non_numeric_samples": {},
+          "min": 0.97,
+          "median": 7.78,
+          "mean": 8.4472,
+          "max": 18.08,
+          "negative_count": 0,
+          "zero_count": 0
+        },
+        "wave_height": {
+          "total_rows": 413,
+          "missing_or_empty": 173,
+          "missing_pct": 41.89,
+          "numeric_valid_count": 240,
+          "non_numeric_count": 0,
+          "non_numeric_samples": {},
+          "min": 0.2,
+          "median": 0.98,
+          "mean": 1.2037,
+          "max": 5.38,
+          "negative_count": 0,
+          "zero_count": 0
+        },
+        "sky": {
+          "total_rows": 413,
+          "missing_or_empty": 141,
+          "missing_pct": 34.14,
+          "numeric_valid_count": 0,
+          "non_numeric_count": 272,
+          "non_numeric_samples": {
+            "sunny": 135,
+            "cloudy": 64,
+            "partly sunny": 16,
+            "overcast": 14,
+            "mostly cloudy": 10,
+            "hazy": 9,
+            "mostly sunny": 7,
+            "clear": 7
+          }
+        },
+        "secchi_depth": {
+          "total_rows": 413,
+          "missing_or_empty": 144,
+          "missing_pct": 34.87,
+          "numeric_valid_count": 269,
+          "non_numeric_count": 0,
+          "non_numeric_samples": {},
+          "min": 0.1,
+          "median": 1.0,
+          "mean": 1.2535,
+          "max": 4.0,
+          "negative_count": 0,
+          "zero_count": 0
+        },
+        "ctd_temp": {
+          "total_rows": 413,
+          "missing_or_empty": 17,
+          "missing_pct": 4.12,
+          "numeric_valid_count": 396,
+          "non_numeric_count": 0,
+          "non_numeric_samples": {},
+          "min": 11.8,
+          "median": 23.7,
+          "mean": 22.5577,
+          "max": 28.2,
+          "negative_count": 0,
+          "zero_count": 0
+        },
+        "ctd_specific_conductivity": {
+          "total_rows": 413,
+          "missing_or_empty": 17,
+          "missing_pct": 4.12,
+          "numeric_valid_count": 396,
+          "non_numeric_count": 0,
+          "non_numeric_samples": {},
+          "min": 207.8,
+          "median": 279.05,
+          "mean": 294.9172,
+          "max": 539.6,
+          "negative_count": 0,
+          "zero_count": 0
+        },
+        "ctd_beam_attenuation": {
+          "total_rows": 413,
+          "missing_or_empty": 192,
+          "missing_pct": 46.49,
+          "numeric_valid_count": 221,
+          "non_numeric_count": 0,
+          "non_numeric_samples": {},
+          "min": 0.8,
+          "median": 3.7,
+          "mean": 5.1281,
+          "max": 55.3,
+          "negative_count": 0,
+          "zero_count": 0
+        },
+        "ctd_transmission": {
+          "total_rows": 413,
+          "missing_or_empty": 192,
+          "missing_pct": 46.49,
+          "numeric_valid_count": 221,
+          "non_numeric_count": 0,
+          "non_numeric_samples": {},
+          "min": 0.0,
+          "median": 39.7,
+          "mean": 37.905,
+          "max": 82.3,
+          "negative_count": 0,
+          "zero_count": 1
+        },
+        "ctd_dissolved_oxygen": {
+          "total_rows": 413,
+          "missing_or_empty": 17,
+          "missing_pct": 4.12,
+          "numeric_valid_count": 396,
+          "non_numeric_count": 0,
+          "non_numeric_samples": {},
+          "min": 3.88,
+          "median": 7.67,
+          "mean": 7.6383,
+          "max": 10.17,
+          "negative_count": 0,
+          "zero_count": 0
+        },
+        "ctd_par": {
+          "total_rows": 413,
+          "missing_or_empty": 191,
+          "missing_pct": 46.25,
+          "numeric_valid_count": 222,
+          "non_numeric_count": 0,
+          "non_numeric_samples": {},
+          "min": 0.0,
+          "median": 139.9,
+          "mean": 255.8689,
+          "max": 1529.8,
+          "negative_count": 0,
+          "zero_count": 18
+        },
+        "turbidity": {
+          "total_rows": 413,
+          "missing_or_empty": 141,
+          "missing_pct": 34.14,
+          "numeric_valid_count": 272,
+          "non_numeric_count": 0,
+          "non_numeric_samples": {},
+          "min": 0.915,
+          "median": 6.405,
+          "mean": 10.3288,
+          "max": 111.0,
+          "negative_count": 0,
+          "zero_count": 0
+        },
+        "particulate_microcystin": {
+          "total_rows": 413,
+          "missing_or_empty": 0,
+          "missing_pct": 0.0,
+          "numeric_valid_count": 251,
+          "non_numeric_count": 162,
+          "non_numeric_samples": {
+            "<0.1": 162
+          },
+          "min": 0.1,
+          "median": 0.54,
+          "mean": 1.0885,
+          "max": 16.76,
+          "negative_count": 0,
+          "zero_count": 0
+        },
+        "dissolved_microcystin": {
+          "total_rows": 413,
+          "missing_or_empty": 1,
+          "missing_pct": 0.24,
+          "numeric_valid_count": 275,
+          "non_numeric_count": 137,
+          "non_numeric_samples": {
+            "<0.1": 137
+          },
+          "min": 0.1,
+          "median": 0.19,
+          "mean": 0.212,
+          "max": 0.72,
+          "negative_count": 0,
+          "zero_count": 0
+        },
+        "extracted_phycocyanin": {
+          "total_rows": 413,
+          "missing_or_empty": 0,
+          "missing_pct": 0.0,
+          "numeric_valid_count": 405,
+          "non_numeric_count": 8,
+          "non_numeric_samples": {
+            "<0.36": 7,
+            "<0.9": 1
+          },
+          "min": 0.02,
+          "median": 4.34,
+          "mean": 22.7622,
+          "max": 3695.6,
+          "negative_count": 0,
+          "zero_count": 0
+        },
+        "extracted_chla": {
+          "total_rows": 413,
+          "missing_or_empty": 0,
+          "missing_pct": 0.0,
+          "numeric_valid_count": 413,
+          "non_numeric_count": 0,
+          "non_numeric_samples": {},
+          "min": 0.68,
+          "median": 14.1,
+          "mean": 23.5175,
+          "max": 1045.1,
+          "negative_count": 0,
+          "zero_count": 0
+        },
+        "total_p": {
+          "total_rows": 413,
+          "missing_or_empty": 151,
+          "missing_pct": 36.56,
+          "numeric_valid_count": 262,
+          "non_numeric_count": 0,
+          "non_numeric_samples": {},
+          "min": 12.02,
+          "median": 38.18,
+          "mean": 55.0368,
+          "max": 345.05,
+          "negative_count": 0,
+          "zero_count": 0
+        },
+        "total_dissolved_p": {
+          "total_rows": 413,
+          "missing_or_empty": 152,
+          "missing_pct": 36.8,
+          "numeric_valid_count": 261,
+          "non_numeric_count": 0,
+          "non_numeric_samples": {},
+          "min": 3.23,
+          "median": 11.68,
+          "mean": 22.5254,
+          "max": 181.85,
+          "negative_count": 0,
+          "zero_count": 0
+        },
+        "soluble_reactive_p": {
+          "total_rows": 413,
+          "missing_or_empty": 153,
+          "missing_pct": 37.05,
+          "numeric_valid_count": 260,
+          "non_numeric_count": 0,
+          "non_numeric_samples": {},
+          "min": 0.77,
+          "median": 5.32,
+          "mean": 14.0737,
+          "max": 145.15,
+          "negative_count": 0,
+          "zero_count": 0
+        },
+        "ammonia": {
+          "total_rows": 413,
+          "missing_or_empty": 153,
+          "missing_pct": 37.05,
+          "numeric_valid_count": 260,
+          "non_numeric_count": 0,
+          "non_numeric_samples": {},
+          "min": 1.37,
+          "median": 10.555,
+          "mean": 25.4583,
+          "max": 296.56,
+          "negative_count": 0,
+          "zero_count": 0
+        },
+        "nitrate_nitrite": {
+          "total_rows": 413,
+          "missing_or_empty": 153,
+          "missing_pct": 37.05,
+          "numeric_valid_count": 243,
+          "non_numeric_count": 17,
+          "non_numeric_samples": {
+            "<0.002": 17
+          },
+          "min": 0.002,
+          "median": 0.29,
+          "mean": 0.7545,
+          "max": 5.887,
+          "negative_count": 0,
+          "zero_count": 0
+        },
+        "particulate_organic_c": {
+          "total_rows": 413,
+          "missing_or_empty": 151,
+          "missing_pct": 36.56,
+          "numeric_valid_count": 262,
+          "non_numeric_count": 0,
+          "non_numeric_samples": {},
+          "min": 0.19,
+          "median": 1.15,
+          "mean": 1.4057,
+          "max": 5.01,
+          "negative_count": 0,
+          "zero_count": 0
+        },
+        "particulate_organic_n": {
+          "total_rows": 413,
+          "missing_or_empty": 151,
+          "missing_pct": 36.56,
+          "numeric_valid_count": 262,
+          "non_numeric_count": 0,
+          "non_numeric_samples": {},
+          "min": 0.02,
+          "median": 0.18,
+          "mean": 0.2236,
+          "max": 0.81,
+          "negative_count": 0,
+          "zero_count": 0
+        },
+        "cdom": {
+          "total_rows": 413,
+          "missing_or_empty": 152,
+          "missing_pct": 36.8,
+          "numeric_valid_count": 261,
+          "non_numeric_count": 0,
+          "non_numeric_samples": {},
+          "min": 0.12,
+          "median": 0.76,
+          "mean": 1.3084,
+          "max": 9.52,
+          "negative_count": 0,
+          "zero_count": 0
+        },
+        "tss": {
+          "total_rows": 413,
+          "missing_or_empty": 152,
+          "missing_pct": 36.8,
+          "numeric_valid_count": 261,
+          "non_numeric_count": 0,
+          "non_numeric_samples": {},
+          "min": 1.62,
+          "median": 7.5,
+          "mean": 11.0745,
+          "max": 84.3,
+          "negative_count": 0,
+          "zero_count": 0
+        },
+        "vss": {
+          "total_rows": 413,
+          "missing_or_empty": 152,
+          "missing_pct": 36.8,
+          "numeric_valid_count": 257,
+          "non_numeric_count": 4,
+          "non_numeric_samples": {
+            "<0.08": 2,
+            "<0.17": 1,
+            "<0.21": 1
+          },
+          "min": 0.07,
+          "median": 2.4,
+          "mean": 3.0881,
+          "max": 10.1,
+          "negative_count": 0,
+          "zero_count": 0
+        }
+      }
+    },
+    "2022": {
+      "filename": "noaa-glerl-erie-habs-field-sampling-results-2022.csv",
+      "size_bytes": 36648,
+      "sha256": "33FB48912984DE18E567B738C93EFEEA756BA2AAAA8C30BD3FE6EE664C79EC42",
+      "encoding": "utf-8-sig",
+      "rows": 233,
+      "num_columns": 34,
+      "columns": [
+        "date",
+        "station_name",
+        "station_depth_m",
+        "sample_depth_m",
+        "sample_depth_category",
+        "time",
+        "lat",
+        "lon",
+        "wind_speed",
+        "sky",
+        "secchi_depth",
+        "ctd_temp",
+        "ctd_specific_conductivity",
+        "ctd_beam_attenuation",
+        "ctd_transmission",
+        "ctd_dissolved_oxygen",
+        "ctd_par",
+        "turbidity",
+        "particulate_microcystin",
+        "dissolved_microcystin",
+        "extracted_phycocyanin",
+        "extracted_chla",
+        "total_cyano_genes",
+        "mcye_genes",
+        "total_p",
+        "total_dissolved_p",
+        "soluble_reactive_p",
+        "ammonia",
+        "nitrate_nitrite",
+        "particulate_organic_c",
+        "particulate_organic_n",
+        "cdom",
+        "tss",
+        "vss"
+      ],
+      "exact_duplicate_rows": 0,
+      "key_duplicate_check_cols": [
+        "date",
+        "station_name",
+        "sample_depth_category"
+      ],
+      "key_duplicate_rows": 0,
+      "date_summary": {
+        "column": "date",
+        "min_date": "2022-04-25",
+        "max_date": "2022-10-24",
+        "invalid_or_missing_dates": 0,
+        "years_present": [
+          2022
+        ],
+        "months_present": [
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10
+        ]
+      },
+      "station_summary": {
+        "column": "station_name",
+        "unique_stations": 9,
+        "top_stations": {
+          "WE2": 41,
+          "WE8": 40,
+          "WE12": 40,
+          "WE13": 32,
+          "WE6": 22,
+          "WE9": 22,
+          "WE4": 20,
+          "WE16": 15,
+          "2022.1": 1
+        },
+        "within_season_gap_days": {
+          "min": 3.0,
+          "median": 8.0,
+          "mean": 10.18,
+          "p90": 15.0,
+          "max_all_gaps": 42.0
+        }
+      },
+      "keyword_matches": {
+        "temperature": [
+          "ctd_temp"
+        ],
+        "pH": [],
+        "dissolved_oxygen": [
+          "ctd_dissolved_oxygen"
+        ],
+        "nitrate_nitrite": [
+          "nitrate_nitrite"
+        ],
+        "phosphorus": [],
+        "chlorophyll_a": [],
+        "phycocyanin": [
+          "extracted_phycocyanin"
+        ],
+        "microcystin": [
+          "particulate_microcystin",
+          "dissolved_microcystin"
+        ],
+        "turbidity": [
+          "turbidity"
+        ],
+        "secchi": [
+          "secchi_depth"
+        ],
+        "ammonia": [
+          "ammonia"
+        ],
+        "urea": [],
+        "date": [
+          "date"
+        ],
+        "station": [
+          "station_name",
+          "station_depth_m"
+        ],
+        "depth": [
+          "station_depth_m",
+          "sample_depth_m",
+          "sample_depth_category",
+          "secchi_depth"
+        ]
+      },
+      "column_profiles": {
+        "date": {
+          "total_rows": 233,
+          "missing_or_empty": 0,
+          "missing_pct": 0.0,
+          "numeric_valid_count": 0,
+          "non_numeric_count": 233,
+          "non_numeric_samples": {
+            "8/23/2022": 16,
+            "7/25/2022": 13,
+            "7/18/2022": 13,
+            "4/25/2022": 12,
+            "9/6/2022": 12,
+            "6/21/2022": 12,
+            "6/6/2022": 12,
+            "7/11/2022": 12
+          }
+        },
+        "station_name": {
+          "total_rows": 233,
+          "missing_or_empty": 0,
+          "missing_pct": 0.0,
+          "numeric_valid_count": 1,
+          "non_numeric_count": 232,
+          "non_numeric_samples": {
+            "WE2": 41,
+            "WE8": 40,
+            "WE12": 40,
+            "WE13": 32,
+            "WE9": 22,
+            "WE6": 22,
+            "WE4": 20,
+            "WE16": 15
+          },
+          "min": 2022.1,
+          "median": 2022.1,
+          "mean": 2022.1,
+          "max": 2022.1,
+          "negative_count": 0,
+          "zero_count": 0
+        },
+        "station_depth_m": {
+          "total_rows": 233,
+          "missing_or_empty": 78,
+          "missing_pct": 33.48,
+          "numeric_valid_count": 155,
+          "non_numeric_count": 0,
+          "non_numeric_samples": {},
+          "min": 2.1,
+          "median": 5.49,
+          "mean": 5.4686,
+          "max": 9.2,
+          "negative_count": 0,
+          "zero_count": 0
+        },
+        "sample_depth_m": {
+          "total_rows": 233,
+          "missing_or_empty": 0,
+          "missing_pct": 0.0,
+          "numeric_valid_count": 233,
+          "non_numeric_count": 0,
+          "non_numeric_samples": {},
+          "min": 0.0,
+          "median": 0.75,
+          "mean": 2.2788,
+          "max": 8.4,
+          "negative_count": 0,
+          "zero_count": 6
+        },
+        "sample_depth_category": {
+          "total_rows": 233,
+          "missing_or_empty": 0,
+          "missing_pct": 0.0,
+          "numeric_valid_count": 0,
+          "non_numeric_count": 233,
+          "non_numeric_samples": {
+            "Surface": 151,
+            "Bottom": 76,
+            "Scum": 6
+          }
+        },
+        "time": {
+          "total_rows": 233,
+          "missing_or_empty": 81,
+          "missing_pct": 34.76,
+          "numeric_valid_count": 0,
+          "non_numeric_count": 152,
+          "non_numeric_samples": {
+            "11:00": 3,
+            "13:02": 2,
+            "9:32": 2,
+            "10:19": 2,
+            "12:50": 2,
+            "12:00": 2,
+            "13:14": 2,
+            "12:49": 2
+          }
+        },
+        "lat": {
+          "total_rows": 233,
+          "missing_or_empty": 82,
+          "missing_pct": 35.19,
+          "numeric_valid_count": 151,
+          "non_numeric_count": 0,
+          "non_numeric_samples": {},
+          "min": 41.6574,
+          "median": 41.7409,
+          "mean": 41.7473,
+          "max": 41.8384,
+          "negative_count": 0,
+          "zero_count": 0
+        },
+        "lon": {
+          "total_rows": 233,
+          "missing_or_empty": 82,
+          "missing_pct": 35.19,
+          "numeric_valid_count": 151,
+          "non_numeric_count": 0,
+          "non_numeric_samples": {},
+          "min": -83.4257,
+          "median": -83.3293,
+          "mean": -83.2736,
+          "max": -81.1358,
+          "negative_count": 151,
+          "zero_count": 0
+        },
+        "wind_speed": {
+          "total_rows": 233,
+          "missing_or_empty": 81,
+          "missing_pct": 34.76,
+          "numeric_valid_count": 152,
+          "non_numeric_count": 0,
+          "non_numeric_samples": {},
+          "min": 0.0,
+          "median": 9.72,
+          "mean": 9.2732,
+          "max": 20.99,
+          "negative_count": 0,
+          "zero_count": 1
+        },
+        "sky": {
+          "total_rows": 233,
+          "missing_or_empty": 83,
+          "missing_pct": 35.62,
+          "numeric_valid_count": 0,
+          "non_numeric_count": 150,
+          "non_numeric_samples": {
+            "clear": 57,
+            "overcast": 46,
+            "mostly clear": 14,
+            "cloudy": 11,
+            "partly cloudy": 6,
+            "mostly sunny": 6,
+            "raining": 3,
+            "rain": 2
+          }
+        },
+        "secchi_depth": {
+          "total_rows": 233,
+          "missing_or_empty": 84,
+          "missing_pct": 36.05,
+          "numeric_valid_count": 149,
+          "non_numeric_count": 0,
+          "non_numeric_samples": {},
+          "min": 0.25,
+          "median": 1.0,
+          "mean": 1.2064,
+          "max": 4.0,
+          "negative_count": 0,
+          "zero_count": 0
+        },
+        "ctd_temp": {
+          "total_rows": 233,
+          "missing_or_empty": 6,
+          "missing_pct": 2.58,
+          "numeric_valid_count": 227,
+          "non_numeric_count": 0,
+          "non_numeric_samples": {},
+          "min": 8.2,
+          "median": 23.2,
+          "mean": 21.0687,
+          "max": 26.2,
+          "negative_count": 0,
+          "zero_count": 0
+        },
+        "ctd_specific_conductivity": {
+          "total_rows": 233,
+          "missing_or_empty": 6,
+          "missing_pct": 2.58,
+          "numeric_valid_count": 227,
+          "non_numeric_count": 0,
+          "non_numeric_samples": {},
+          "min": 221.7,
+          "median": 273.3,
+          "mean": 288.5661,
+          "max": 568.4,
+          "negative_count": 0,
+          "zero_count": 0
+        },
+        "ctd_beam_attenuation": {
+          "total_rows": 233,
+          "missing_or_empty": 9,
+          "missing_pct": 3.86,
+          "numeric_valid_count": 224,
+          "non_numeric_count": 0,
+          "non_numeric_samples": {},
+          "min": 0.7,
+          "median": 4.8,
+          "mean": 5.892,
+          "max": 21.6,
+          "negative_count": 0,
+          "zero_count": 0
+        },
+        "ctd_transmission": {
+          "total_rows": 233,
+          "missing_or_empty": 9,
+          "missing_pct": 3.86,
+          "numeric_valid_count": 224,
+          "non_numeric_count": 0,
+          "non_numeric_samples": {},
+          "min": 0.5,
+          "median": 29.75,
+          "mean": 33.5009,
+          "max": 84.5,
+          "negative_count": 0,
+          "zero_count": 0
+        },
+        "ctd_dissolved_oxygen": {
+          "total_rows": 233,
+          "missing_or_empty": 6,
+          "missing_pct": 2.58,
+          "numeric_valid_count": 227,
+          "non_numeric_count": 0,
+          "non_numeric_samples": {},
+          "min": 4.56,
+          "median": 7.59,
+          "mean": 7.907,
+          "max": 12.47,
+          "negative_count": 0,
+          "zero_count": 0
+        },
+        "ctd_par": {
+          "total_rows": 233,
+          "missing_or_empty": 6,
+          "missing_pct": 2.58,
+          "numeric_valid_count": 227,
+          "non_numeric_count": 0,
+          "non_numeric_samples": {},
+          "min": 0.0,
+          "median": 269.8,
+          "mean": 454.5934,
+          "max": 2086.3,
+          "negative_count": 0,
+          "zero_count": 21
+        },
+        "turbidity": {
+          "total_rows": 233,
+          "missing_or_empty": 82,
+          "missing_pct": 35.19,
+          "numeric_valid_count": 151,
+          "non_numeric_count": 0,
+          "non_numeric_samples": {},
+          "min": 1.19,
+          "median": 9.61,
+          "mean": 12.754,
+          "max": 58.7,
+          "negative_count": 0,
+          "zero_count": 0
+        },
+        "particulate_microcystin": {
+          "total_rows": 233,
+          "missing_or_empty": 1,
+          "missing_pct": 0.43,
+          "numeric_valid_count": 143,
+          "non_numeric_count": 89,
+          "non_numeric_samples": {
+            "<0.1": 89
+          },
+          "min": 0.1,
+          "median": 0.79,
+          "mean": 2.8569,
+          "max": 71.63,
+          "negative_count": 0,
+          "zero_count": 0
+        },
+        "dissolved_microcystin": {
+          "total_rows": 233,
+          "missing_or_empty": 1,
+          "missing_pct": 0.43,
+          "numeric_valid_count": 200,
+          "non_numeric_count": 32,
+          "non_numeric_samples": {
+            "<0.1": 32
+          },
+          "min": 0.1,
+          "median": 0.26,
+          "mean": 0.3461,
+          "max": 4.66,
+          "negative_count": 0,
+          "zero_count": 0
+        },
+        "extracted_phycocyanin": {
+          "total_rows": 233,
+          "missing_or_empty": 10,
+          "missing_pct": 4.29,
+          "numeric_valid_count": 214,
+          "non_numeric_count": 9,
+          "non_numeric_samples": {
+            "bdl": 9
+          },
+          "min": 0.02,
+          "median": 9.925,
+          "mean": 51.3344,
+          "max": 1241.06,
+          "negative_count": 0,
+          "zero_count": 0
+        },
+        "extracted_chla": {
+          "total_rows": 233,
+          "missing_or_empty": 0,
+          "missing_pct": 0.0,
+          "numeric_valid_count": 233,
+          "non_numeric_count": 0,
+          "non_numeric_samples": {},
+          "min": 1.43,
+          "median": 24.77,
+          "mean": 61.4568,
+          "max": 1681.29,
+          "negative_count": 0,
+          "zero_count": 0
+        },
+        "total_cyano_genes": {
+          "total_rows": 233,
+          "missing_or_empty": 112,
+          "missing_pct": 48.07,
+          "numeric_valid_count": 121,
+          "non_numeric_count": 0,
+          "non_numeric_samples": {},
+          "min": 5704.0,
+          "median": 269538.0,
+          "mean": 578564.0992,
+          "max": 5258118.0,
+          "negative_count": 0,
+          "zero_count": 0
+        },
+        "mcye_genes": {
+          "total_rows": 233,
+          "missing_or_empty": 112,
+          "missing_pct": 48.07,
+          "numeric_valid_count": 77,
+          "non_numeric_count": 44,
+          "non_numeric_samples": {
+            "<100": 44
+          },
+          "min": 2.0,
+          "median": 88.0,
+          "mean": 195.8182,
+          "max": 3028.0,
+          "negative_count": 0,
+          "zero_count": 0
+        },
+        "total_p": {
+          "total_rows": 233,
+          "missing_or_empty": 82,
+          "missing_pct": 35.19,
+          "numeric_valid_count": 151,
+          "non_numeric_count": 0,
+          "non_numeric_samples": {},
+          "min": 9.22,
+          "median": 47.1,
+          "mean": 64.3628,
+          "max": 259.15,
+          "negative_count": 0,
+          "zero_count": 0
+        },
+        "total_dissolved_p": {
+          "total_rows": 233,
+          "missing_or_empty": 82,
+          "missing_pct": 35.19,
+          "numeric_valid_count": 151,
+          "non_numeric_count": 0,
+          "non_numeric_samples": {},
+          "min": 3.59,
+          "median": 14.23,
+          "mean": 20.146,
+          "max": 134.56,
+          "negative_count": 0,
+          "zero_count": 0
+        },
+        "soluble_reactive_p": {
+          "total_rows": 233,
+          "missing_or_empty": 87,
+          "missing_pct": 37.34,
+          "numeric_valid_count": 144,
+          "non_numeric_count": 2,
+          "non_numeric_samples": {
+            "<0.25": 2
+          },
+          "min": 0.19,
+          "median": 4.51,
+          "mean": 8.2899,
+          "max": 92.85,
+          "negative_count": 0,
+          "zero_count": 0
+        },
+        "ammonia": {
+          "total_rows": 233,
+          "missing_or_empty": 87,
+          "missing_pct": 37.34,
+          "numeric_valid_count": 145,
+          "non_numeric_count": 1,
+          "non_numeric_samples": {
+            "bdl": 1
+          },
+          "min": 0.27,
+          "median": 10.73,
+          "mean": 22.1498,
+          "max": 177.85,
+          "negative_count": 0,
+          "zero_count": 0
+        },
+        "nitrate_nitrite": {
+          "total_rows": 233,
+          "missing_or_empty": 87,
+          "missing_pct": 37.34,
+          "numeric_valid_count": 131,
+          "non_numeric_count": 15,
+          "non_numeric_samples": {
+            "<0.002": 15
+          },
+          "min": 0.003,
+          "median": 0.252,
+          "mean": 0.6392,
+          "max": 6.073,
+          "negative_count": 0,
+          "zero_count": 0
+        },
+        "particulate_organic_c": {
+          "total_rows": 233,
+          "missing_or_empty": 82,
+          "missing_pct": 35.19,
+          "numeric_valid_count": 151,
+          "non_numeric_count": 0,
+          "non_numeric_samples": {},
+          "min": 0.28,
+          "median": 1.57,
+          "mean": 2.3758,
+          "max": 17.33,
+          "negative_count": 0,
+          "zero_count": 0
+        },
+        "particulate_organic_n": {
+          "total_rows": 233,
+          "missing_or_empty": 82,
+          "missing_pct": 35.19,
+          "numeric_valid_count": 151,
+          "non_numeric_count": 0,
+          "non_numeric_samples": {},
+          "min": 0.03,
+          "median": 0.26,
+          "mean": 0.3999,
+          "max": 3.13,
+          "negative_count": 0,
+          "zero_count": 0
+        },
+        "cdom": {
+          "total_rows": 233,
+          "missing_or_empty": 97,
+          "missing_pct": 41.63,
+          "numeric_valid_count": 136,
+          "non_numeric_count": 0,
+          "non_numeric_samples": {},
+          "min": 0.18,
+          "median": 0.835,
+          "mean": 1.249,
+          "max": 5.81,
+          "negative_count": 0,
+          "zero_count": 0
+        },
+        "tss": {
+          "total_rows": 233,
+          "missing_or_empty": 82,
+          "missing_pct": 35.19,
+          "numeric_valid_count": 151,
+          "non_numeric_count": 0,
+          "non_numeric_samples": {},
+          "min": 1.68,
+          "median": 10.92,
+          "mean": 14.6118,
+          "max": 59.7,
+          "negative_count": 0,
+          "zero_count": 0
+        },
+        "vss": {
+          "total_rows": 233,
+          "missing_or_empty": 109,
+          "missing_pct": 46.78,
+          "numeric_valid_count": 124,
+          "non_numeric_count": 0,
+          "non_numeric_samples": {},
+          "min": 0.52,
+          "median": 3.6,
+          "mean": 5.706,
+          "max": 28.3,
+          "negative_count": 0,
+          "zero_count": 0
+        }
+      }
+    }
+  },
+  "dictionaries": {
+    "noaa-glerl-erie-habs-field-sampling-data-dictionary-2020-2021.csv": [
+      {
+        "date": "station_name",
+        "Date in format MM/DD/YYYY": "Target station name"
+      },
+      {
+        "date": "station_depth_m",
+        "Date in format MM/DD/YYYY": "Station total depth in meters (m)"
+      },
+      {
+        "date": "sample_depth_m",
+        "Date in format MM/DD/YYYY": "Depth of water sample collected in meters (m)"
+      },
+      {
+        "date": "sample_depth_category",
+        "Date in format MM/DD/YYYY": "Category of water sample depth as \"surface\" or \"bottom\""
+      },
+      {
+        "date": "time",
+        "Date in format MM/DD/YYYY": "Local time in format HH:MM Eastern Time zone, when available"
+      },
+      {
+        "date": "lat",
+        "Date in format MM/DD/YYYY": "Latitude in decimal degrees"
+      },
+      {
+        "date": "lon",
+        "Date in format MM/DD/YYYY": "Longitude in decimal degrees"
+      },
+      {
+        "date": "wind_speed",
+        "Date in format MM/DD/YYYY": "Wind speed in knots"
+      },
+      {
+        "date": "wave_height",
+        "Date in format MM/DD/YYYY": "Wave height in feet"
+      },
+      {
+        "date": "sky",
+        "Date in format MM/DD/YYYY": "Description of sky during sampling event."
+      },
+      {
+        "date": "secchi_depth",
+        "Date in format MM/DD/YYYY": "Secchi depth reading in meters (M0"
+      },
+      {
+        "date": "ctd_temp",
+        "Date in format MM/DD/YYYY": "Temperature from CTD in degrees Celsius (\u00b0C)"
+      },
+      {
+        "date": "ctd_specific_conductivity",
+        "Date in format MM/DD/YYYY": "CTD Specific Conductivity in microSiemens per centimeters (\u00b5S/cm)"
+      },
+      {
+        "date": "ctd_beam_attenuation",
+        "Date in format MM/DD/YYYY": "CTD Beam Attenuation in 1/meters (m-1)"
+      },
+      {
+        "date": "ctd_transmission",
+        "Date in format MM/DD/YYYY": "CTD Transmission in percent (%)"
+      },
+      {
+        "date": "ctd_dissolved_oxygen",
+        "Date in format MM/DD/YYYY": "CTD Dissolved Oxygen in milligrams per liter (mg/L)"
+      },
+      {
+        "date": "ctd_par",
+        "Date in format MM/DD/YYYY": "CTD Photosynthetically Active Radiation (PAR) in microEinsteins per square meter per second (\u00b5E/m2/s)"
+      },
+      {
+        "date": "turbidity",
+        "Date in format MM/DD/YYYY": "Turbidity in NTU"
+      },
+      {
+        "date": "particulate_microcystin",
+        "Date in format MM/DD/YYYY": "Particulate Microcystin in micrograms per liter (\u00b5g/L)"
+      },
+      {
+        "date": "dissolved_microcystin",
+        "Date in format MM/DD/YYYY": "Dissolved Microcystin  in micrograms per liter (\u00b5g/L)"
+      },
+      {
+        "date": "extracted_phycocyanin",
+        "Date in format MM/DD/YYYY": "Extracted Phycocyanin  in micrograms per liter (\u00b5g/L)"
+      },
+      {
+        "date": "extracted_chla",
+        "Date in format MM/DD/YYYY": "Extracted Chlorophyll a  in micrograms per liter (\u00b5g/L)"
+      },
+      {
+        "date": "total_p",
+        "Date in format MM/DD/YYYY": "Total Phosphorus in micrograms Phosphorus per liter (\u00b5g P/L)"
+      },
+      {
+        "date": "total_dissolved_p",
+        "Date in format MM/DD/YYYY": "Total Dissolved Phosphorus in micrograms Phosphorus per liter (\u00b5g P/L)"
+      },
+      {
+        "date": "soluble_reactive_p",
+        "Date in format MM/DD/YYYY": "Soluble Reactive Phosphorus in micrograms Phosphorus per liter (\u00b5g P/L)"
+      },
+      {
+        "date": "ammonia",
+        "Date in format MM/DD/YYYY": "Ammonia in micrograms Nitrogen per liter (\u00b5g N/L)"
+      },
+      {
+        "date": "nitrate_nitrite",
+        "Date in format MM/DD/YYYY": "Nitrate + Nitrite in milligrams Nitrogen per liter (mg N/L)"
+      },
+      {
+        "date": "particulate_organic_c",
+        "Date in format MM/DD/YYYY": "Particulate Organic Carbon in milligrams per liter (mg/L)"
+      },
+      {
+        "date": "particulate_organic_n",
+        "Date in format MM/DD/YYYY": "Particulate Organic Nitrogen in milligrams per liter (mg/L)"
+      },
+      {
+        "date": "cdom",
+        "Date in format MM/DD/YYYY": "Colored Dissolved Organic Material absorbance (m-1) at 400nm "
+      },
+      {
+        "date": "tss",
+        "Date in format MM/DD/YYYY": "Total Suspended Solids in milligrams per liter (mg/L)"
+      },
+      {
+        "date": "vss",
+        "Date in format MM/DD/YYYY": "Volatile Suspended Solids in milligrams per liter (mg/L)"
+      }
+    ],
+    "noaa-glerl-erie-habs-field-sampling-data-dictionary-2022.csv": [
+      {
+        "date": "station_name",
+        "Date in format MM/DD/YYYY": "Target station name"
+      },
+      {
+        "date": "station_depth_m",
+        "Date in format MM/DD/YYYY": "Station total depth in meters (m)"
+      },
+      {
+        "date": "sample_depth_m",
+        "Date in format MM/DD/YYYY": "Depth of water sample collected in meters (m)"
+      },
+      {
+        "date": "sample_depth_category",
+        "Date in format MM/DD/YYYY": "Category of water sample depth as \"surface\" or \"bottom\""
+      },
+      {
+        "date": "time",
+        "Date in format MM/DD/YYYY": "Local time in format HH:MM Eastern Time zone, when available"
+      },
+      {
+        "date": "lat",
+        "Date in format MM/DD/YYYY": "Latitude in decimal degrees"
+      },
+      {
+        "date": "lon",
+        "Date in format MM/DD/YYYY": "Longitude in decimal degrees"
+      },
+      {
+        "date": "wind_speed",
+        "Date in format MM/DD/YYYY": "Wind speed in knots"
+      },
+      {
+        "date": "sky",
+        "Date in format MM/DD/YYYY": "Description of sky during sampling event."
+      },
+      {
+        "date": "secchi_depth",
+        "Date in format MM/DD/YYYY": "Secchi depth reading in meters (m)."
+      },
+      {
+        "date": "ctd_temp",
+        "Date in format MM/DD/YYYY": "Temperature from CTD in degrees Celsius (\u00b0C)"
+      },
+      {
+        "date": "ctd_specific_conductivity",
+        "Date in format MM/DD/YYYY": "CTD Specific Conductivity in microSiemens per centimeters (\u00b5S/cm)"
+      },
+      {
+        "date": "ctd_beam_attenuation",
+        "Date in format MM/DD/YYYY": "CTD Beam Attenuation in 1/meters (m-1)"
+      },
+      {
+        "date": "ctd_transmission",
+        "Date in format MM/DD/YYYY": "CTD Transmission in percent (%)"
+      },
+      {
+        "date": "ctd_dissolved_oxygen",
+        "Date in format MM/DD/YYYY": "CTD Dissolved Oxygen in milligrams per liter (mg/L)"
+      },
+      {
+        "date": "ctd_par",
+        "Date in format MM/DD/YYYY": "CTD Photosynthetically Active Radiation (PAR) in microEinsteins per square meter per second (\u00b5E/m2/s)"
+      },
+      {
+        "date": "turbidity",
+        "Date in format MM/DD/YYYY": "Turbidity in NTU"
+      },
+      {
+        "date": "particulate_microcystin",
+        "Date in format MM/DD/YYYY": "Particulate Microcystin in micrograms per liter (\u00b5g/L)"
+      },
+      {
+        "date": "dissolved_microcystin",
+        "Date in format MM/DD/YYYY": "Dissolved Microcystin  in micrograms per liter (\u00b5g/L)"
+      },
+      {
+        "date": "extracted_phycocyanin",
+        "Date in format MM/DD/YYYY": "Extracted Phycocyanin  in micrograms per liter (\u00b5g/L)"
+      },
+      {
+        "date": "extracted_chla",
+        "Date in format MM/DD/YYYY": "Extracted Chlorophyll a  in micrograms per liter (\u00b5g/L)"
+      },
+      {
+        "date": "total_cyano_genes",
+        "Date in format MM/DD/YYYY": "Total cyanobacteria genes in copies per milliliter (copies / mL)"
+      },
+      {
+        "date": "mcye_genes",
+        "Date in format MM/DD/YYYY": "mcyE toxin genes in copies per milliliter (copies / mL)"
+      },
+      {
+        "date": "total_p",
+        "Date in format MM/DD/YYYY": "Total Phosphorus in micrograms Phosphorus per liter (\u00b5g P/L)"
+      },
+      {
+        "date": "total_dissolved_p",
+        "Date in format MM/DD/YYYY": "Total Dissolved Phosphorus in micrograms Phosphorus per liter (\u00b5g P/L)"
+      },
+      {
+        "date": "soluble_reactive_p",
+        "Date in format MM/DD/YYYY": "Soluble Reactive Phosphorus in micrograms Phosphorus per liter (\u00b5g P/L)"
+      },
+      {
+        "date": "ammonia",
+        "Date in format MM/DD/YYYY": "Ammonia in micrograms Nitrogen per liter (\u00b5g N/L)"
+      },
+      {
+        "date": "nitrate_nitrite",
+        "Date in format MM/DD/YYYY": "Nitrate + Nitrite in milligrams Nitrogen per liter (mg N/L)"
+      },
+      {
+        "date": "particulate_organic_c",
+        "Date in format MM/DD/YYYY": "Particulate Organic Carbon in milligrams per liter (mg/L)"
+      },
+      {
+        "date": "particulate_organic_n",
+        "Date in format MM/DD/YYYY": "Particulate Organic Nitrogen in milligrams per liter (mg/L)"
+      },
+      {
+        "date": "cdom",
+        "Date in format MM/DD/YYYY": "Colored Dissolved Organic Material absorbance (m-1) at 400nm "
+      },
+      {
+        "date": "tss",
+        "Date in format MM/DD/YYYY": "Total Suspended Solids in milligrams per liter (mg/L)"
+      },
+      {
+        "date": "vss",
+        "Date in format MM/DD/YYYY": "Volatile Suspended Solids in milligrams per liter (mg/L)"
+      }
+    ]
+  },
+  "keyword_matches": {}
+}

@@ -1,0 +1,212 @@
+{
+  "task": "Rolling One-Step-Ahead Surface Chlorophyll-a Forecasting",
+  "evaluation_design": "Rolling one-step-ahead per station; lag chains reset across gaps > 35 days; origin and target strictly within same chronological split.",
+  "trained_at_utc": "2026-12-29T06:35:16.683115+00:00",
+  "random_seed": 42,
+  "max_gap_days": 35,
+  "forecast_pairs_csv": "backend\\data\\processed\\noaa_lake_erie_forecast_pairs.csv",
+  "excluded_observations": {
+    "missing_origin_chla": 1,
+    "missing_target_chla": 1,
+    "gap_gt_35_days_seasonal": 70,
+    "cross_split_pair": 0,
+    "last_visit_of_station": 35,
+    "excel_date_corrupt_station": 2
+  },
+  "horizon_stats": {
+    "train": {
+      "n_pairs": 809,
+      "min_days": 1,
+      "p25_days": 7.0,
+      "median_days": 7.0,
+      "mean_days": 8.22,
+      "p75_days": 8.0,
+      "max_days": 33
+    },
+    "val": {
+      "n_pairs": 237,
+      "min_days": 6,
+      "p25_days": 7.0,
+      "median_days": 7.0,
+      "mean_days": 8.26,
+      "p75_days": 8.0,
+      "max_days": 21
+    },
+    "test": {
+      "n_pairs": 292,
+      "min_days": 3,
+      "p25_days": 7.0,
+      "median_days": 7.0,
+      "mean_days": 9.56,
+      "p75_days": 13.0,
+      "max_days": 35
+    },
+    "all": {
+      "n_pairs": 1338,
+      "min_days": 1,
+      "p25_days": 7.0,
+      "median_days": 7.0,
+      "mean_days": 8.52,
+      "p75_days": 8.0,
+      "max_days": 35
+    }
+  },
+  "feature_names": [
+    "chla_t",
+    "chla_lag1",
+    "chla_lag2",
+    "chla_diff1",
+    "chla_roll2_mean",
+    "horizon_days",
+    "ctd_temp_t",
+    "ctd_dissolved_oxygen_t",
+    "nitrate_nitrite_t",
+    "soluble_reactive_p_t",
+    "total_p_t",
+    "ammonia_t",
+    "turbidity_t",
+    "secchi_depth_t",
+    "ctd_specific_conductivity_t",
+    "molar_din_srp_ratio_t",
+    "month_sin_t",
+    "month_cos_t"
+  ],
+  "feature_units": {
+    "chla_t": "\u00b5g/L (origin t)",
+    "chla_lag1": "\u00b5g/L (t-1, <=35d gap)",
+    "chla_lag2": "\u00b5g/L (t-2, <=35d gaps)",
+    "chla_diff1": "\u00b5g/L (chla_t - chla_lag1)",
+    "chla_roll2_mean": "\u00b5g/L (mean of t & t-1)",
+    "horizon_days": "days (target_date - origin_date)",
+    "ctd_temp_t": "\u00b0C",
+    "ctd_dissolved_oxygen_t": "mg/L",
+    "nitrate_nitrite_t": "mg N/L",
+    "soluble_reactive_p_t": "\u00b5g P/L",
+    "total_p_t": "\u00b5g P/L",
+    "ammonia_t": "\u00b5g N/L",
+    "turbidity_t": "NTU",
+    "secchi_depth_t": "m",
+    "ctd_specific_conductivity_t": "\u00b5S/cm",
+    "molar_din_srp_ratio_t": "mol N / mol P",
+    "month_sin_t": "unitless [-1, 1]",
+    "month_cos_t": "unitless [-1, 1]"
+  },
+  "selected_model_val": "RandomForest",
+  "saved_ml_artifact": {
+    "artifact_file": "hab_forecaster_best.joblib",
+    "model_name": "RandomForest",
+    "selection_criterion": "Lowest Validation (2019\u20132020) log1p RMSE"
+  },
+  "validation_metrics": {
+    "Persistence": {
+      "sample_count": 237,
+      "ug_L": {
+        "mae": 18.536,
+        "rmse": 51.76,
+        "r2": -0.2559
+      },
+      "log1p": {
+        "mae": 0.6305,
+        "rmse": 0.86,
+        "r2": 0.2235
+      },
+      "derived_next_step_risk": {
+        "macro_f1": 0.6393,
+        "high_risk_recall": 0.6829
+      }
+    },
+    "RandomForest": {
+      "sample_count": 237,
+      "ug_L": {
+        "mae": 14.52,
+        "rmse": 39.172,
+        "r2": 0.2807
+      },
+      "log1p": {
+        "mae": 0.5373,
+        "rmse": 0.7019,
+        "r2": 0.4828
+      },
+      "derived_next_step_risk": {
+        "macro_f1": 0.6371,
+        "high_risk_recall": 0.5122
+      }
+    },
+    "XGBoost": {
+      "sample_count": 237,
+      "ug_L": {
+        "mae": 16.206,
+        "rmse": 41.091,
+        "r2": 0.2085
+      },
+      "log1p": {
+        "mae": 0.5651,
+        "rmse": 0.7142,
+        "r2": 0.4644
+      },
+      "derived_next_step_risk": {
+        "macro_f1": 0.6364,
+        "high_risk_recall": 0.5122
+      }
+    }
+  },
+  "test_metrics_2021_2022": {
+    "Persistence": {
+      "sample_count": 292,
+      "ug_L": {
+        "mae": 20.127,
+        "rmse": 33.222,
+        "r2": 0.2204
+      },
+      "log1p": {
+        "mae": 0.6621,
+        "rmse": 0.8844,
+        "r2": 0.2015
+      },
+      "derived_next_step_risk": {
+        "macro_f1": 0.5863,
+        "high_risk_recall": 0.6
+      }
+    },
+    "RandomForest": {
+      "sample_count": 292,
+      "ug_L": {
+        "mae": 17.052,
+        "rmse": 29.413,
+        "r2": 0.3889
+      },
+      "log1p": {
+        "mae": 0.5886,
+        "rmse": 0.7476,
+        "r2": 0.4294
+      },
+      "derived_next_step_risk": {
+        "macro_f1": 0.5609,
+        "high_risk_recall": 0.3833
+      }
+    },
+    "XGBoost": {
+      "sample_count": 292,
+      "ug_L": {
+        "mae": 17.001,
+        "rmse": 30.068,
+        "r2": 0.3614
+      },
+      "log1p": {
+        "mae": 0.6006,
+        "rmse": 0.7743,
+        "r2": 0.3879
+      },
+      "derived_next_step_risk": {
+        "macro_f1": 0.5917,
+        "high_risk_recall": 0.4833
+      }
+    }
+  },
+  "note_on_outliers": "Training period (2012\u20132018) contains one extreme real Surface reading (6,784 \u00b5g/L at WE8 on 2015-08-10). Models are trained in log1p space to stabilize extreme bloom skewness while evaluation is reported honestly on both log1p and original \u00b5g/L scales with zero test-set filtering.",
+  "limitations": [
+    "Forecasting predicts the next station sampling visit (typical horizon 7 days; max 35 days), not fixed daily intervals.",
+    "Cannot forecast across winter off-season gaps (> 35 days).",
+    "Does not incorporate meteorological forecasts (wind, river discharge, solar radiation), which drive rapid bloom transport/scum events."
+  ]
+}

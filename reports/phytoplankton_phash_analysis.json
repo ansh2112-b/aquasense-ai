@@ -1,0 +1,607 @@
+{
+  "proposed_21_stats": [
+    [
+      "Pediastrum",
+      920,
+      866,
+      1.06,
+      4
+    ],
+    [
+      "Rhizosolenia",
+      863,
+      625,
+      1.38,
+      25
+    ],
+    [
+      "Scenedesmus",
+      711,
+      686,
+      1.04,
+      8
+    ],
+    [
+      "Aulacoseira",
+      657,
+      436,
+      1.51,
+      29
+    ],
+    [
+      "Chaetoceros",
+      519,
+      478,
+      1.09,
+      6
+    ],
+    [
+      "Navicula",
+      489,
+      422,
+      1.16,
+      7
+    ],
+    [
+      "Cosmarium",
+      480,
+      335,
+      1.43,
+      55
+    ],
+    [
+      "Arthrospira platensis",
+      467,
+      222,
+      2.1,
+      35
+    ],
+    [
+      "Staurastrum",
+      446,
+      410,
+      1.09,
+      12
+    ],
+    [
+      "Asterionellopsis glacialis",
+      441,
+      428,
+      1.03,
+      3
+    ],
+    [
+      "Merismopedia",
+      419,
+      394,
+      1.06,
+      5
+    ],
+    [
+      "Guinardia flaccida",
+      402,
+      313,
+      1.28,
+      12
+    ],
+    [
+      "Nitzschia acicularis",
+      314,
+      174,
+      1.8,
+      22
+    ],
+    [
+      "Micrasterias",
+      265,
+      219,
+      1.21,
+      7
+    ],
+    [
+      "Melosira",
+      254,
+      247,
+      1.03,
+      2
+    ],
+    [
+      "Ulnaria ulna",
+      251,
+      33,
+      7.61,
+      57
+    ],
+    [
+      "Anabaena",
+      245,
+      212,
+      1.16,
+      7
+    ],
+    [
+      "Thalassionema nitzschiodes",
+      221,
+      58,
+      3.81,
+      36
+    ],
+    [
+      "Closterium gracile",
+      206,
+      107,
+      1.93,
+      17
+    ],
+    [
+      "Peridinium",
+      192,
+      188,
+      1.02,
+      3
+    ],
+    [
+      "Aphanocapsa",
+      165,
+      3,
+      55.0,
+      96
+    ]
+  ],
+  "res_21": {
+    "tag": "21_classes",
+    "totals": {
+      "train": 6346,
+      "val": 1252,
+      "test": 1329
+    },
+    "leakage": {
+      "phash": 0,
+      "sha256": 0,
+      "source_file": 0
+    },
+    "flagged_classes": [
+      [
+        "Aphanocapsa",
+        67,
+        2,
+        96,
+        1,
+        1,
+        1
+      ]
+    ],
+    "per_class_imgs": {
+      "Anabaena": {
+        "train": 175,
+        "val": 35,
+        "test": 35
+      },
+      "Aphanocapsa": {
+        "train": 67,
+        "val": 2,
+        "test": 96
+      },
+      "Arthrospira platensis": {
+        "train": 334,
+        "val": 67,
+        "test": 66
+      },
+      "Asterionellopsis glacialis": {
+        "train": 315,
+        "val": 63,
+        "test": 63
+      },
+      "Aulacoseira": {
+        "train": 470,
+        "val": 94,
+        "test": 93
+      },
+      "Chaetoceros": {
+        "train": 371,
+        "val": 74,
+        "test": 74
+      },
+      "Closterium gracile": {
+        "train": 147,
+        "val": 30,
+        "test": 29
+      },
+      "Cosmarium": {
+        "train": 343,
+        "val": 69,
+        "test": 68
+      },
+      "Guinardia flaccida": {
+        "train": 287,
+        "val": 58,
+        "test": 57
+      },
+      "Melosira": {
+        "train": 181,
+        "val": 37,
+        "test": 36
+      },
+      "Merismopedia": {
+        "train": 300,
+        "val": 60,
+        "test": 59
+      },
+      "Micrasterias": {
+        "train": 190,
+        "val": 38,
+        "test": 37
+      },
+      "Navicula": {
+        "train": 350,
+        "val": 70,
+        "test": 69
+      },
+      "Nitzschia acicularis": {
+        "train": 225,
+        "val": 45,
+        "test": 44
+      },
+      "Pediastrum": {
+        "train": 657,
+        "val": 132,
+        "test": 131
+      },
+      "Peridinium": {
+        "train": 137,
+        "val": 28,
+        "test": 27
+      },
+      "Rhizosolenia": {
+        "train": 616,
+        "val": 124,
+        "test": 123
+      },
+      "Scenedesmus": {
+        "train": 508,
+        "val": 102,
+        "test": 101
+      },
+      "Staurastrum": {
+        "train": 319,
+        "val": 64,
+        "test": 63
+      },
+      "Thalassionema nitzschiodes": {
+        "train": 160,
+        "val": 31,
+        "test": 30
+      },
+      "Ulnaria ulna": {
+        "train": 194,
+        "val": 29,
+        "test": 28
+      }
+    },
+    "per_class_grps": {
+      "Anabaena": {
+        "train": 151,
+        "val": 30,
+        "test": 31
+      },
+      "Aphanocapsa": {
+        "train": 1,
+        "val": 1,
+        "test": 1
+      },
+      "Arthrospira platensis": {
+        "train": 163,
+        "val": 27,
+        "test": 32
+      },
+      "Asterionellopsis glacialis": {
+        "train": 305,
+        "val": 61,
+        "test": 62
+      },
+      "Aulacoseira": {
+        "train": 316,
+        "val": 58,
+        "test": 62
+      },
+      "Chaetoceros": {
+        "train": 341,
+        "val": 68,
+        "test": 69
+      },
+      "Closterium gracile": {
+        "train": 76,
+        "val": 15,
+        "test": 16
+      },
+      "Cosmarium": {
+        "train": 225,
+        "val": 54,
+        "test": 56
+      },
+      "Guinardia flaccida": {
+        "train": 222,
+        "val": 45,
+        "test": 46
+      },
+      "Melosira": {
+        "train": 176,
+        "val": 36,
+        "test": 35
+      },
+      "Merismopedia": {
+        "train": 283,
+        "val": 55,
+        "test": 56
+      },
+      "Micrasterias": {
+        "train": 158,
+        "val": 30,
+        "test": 31
+      },
+      "Navicula": {
+        "train": 302,
+        "val": 60,
+        "test": 60
+      },
+      "Nitzschia acicularis": {
+        "train": 124,
+        "val": 25,
+        "test": 25
+      },
+      "Pediastrum": {
+        "train": 618,
+        "val": 124,
+        "test": 124
+      },
+      "Peridinium": {
+        "train": 134,
+        "val": 27,
+        "test": 27
+      },
+      "Rhizosolenia": {
+        "train": 445,
+        "val": 90,
+        "test": 90
+      },
+      "Scenedesmus": {
+        "train": 492,
+        "val": 95,
+        "test": 99
+      },
+      "Staurastrum": {
+        "train": 292,
+        "val": 59,
+        "test": 59
+      },
+      "Thalassionema nitzschiodes": {
+        "train": 37,
+        "val": 10,
+        "test": 11
+      },
+      "Ulnaria ulna": {
+        "train": 21,
+        "val": 4,
+        "test": 8
+      }
+    }
+  },
+  "res_20": {
+    "tag": "20_classes",
+    "totals": {
+      "train": 6269,
+      "val": 1246,
+      "test": 1247
+    },
+    "leakage": {
+      "phash": 0,
+      "sha256": 0,
+      "source_file": 0
+    },
+    "flagged_classes": [],
+    "per_class_imgs": {
+      "Anabaena": {
+        "train": 175,
+        "val": 35,
+        "test": 35
+      },
+      "Arthrospira platensis": {
+        "train": 333,
+        "val": 67,
+        "test": 67
+      },
+      "Asterionellopsis glacialis": {
+        "train": 315,
+        "val": 63,
+        "test": 63
+      },
+      "Aulacoseira": {
+        "train": 469,
+        "val": 94,
+        "test": 94
+      },
+      "Chaetoceros": {
+        "train": 371,
+        "val": 74,
+        "test": 74
+      },
+      "Closterium gracile": {
+        "train": 146,
+        "val": 30,
+        "test": 30
+      },
+      "Cosmarium": {
+        "train": 342,
+        "val": 69,
+        "test": 69
+      },
+      "Guinardia flaccida": {
+        "train": 286,
+        "val": 58,
+        "test": 58
+      },
+      "Melosira": {
+        "train": 182,
+        "val": 36,
+        "test": 36
+      },
+      "Merismopedia": {
+        "train": 299,
+        "val": 60,
+        "test": 60
+      },
+      "Micrasterias": {
+        "train": 189,
+        "val": 38,
+        "test": 38
+      },
+      "Navicula": {
+        "train": 349,
+        "val": 70,
+        "test": 70
+      },
+      "Nitzschia acicularis": {
+        "train": 224,
+        "val": 45,
+        "test": 45
+      },
+      "Pediastrum": {
+        "train": 657,
+        "val": 131,
+        "test": 132
+      },
+      "Peridinium": {
+        "train": 137,
+        "val": 27,
+        "test": 28
+      },
+      "Rhizosolenia": {
+        "train": 617,
+        "val": 123,
+        "test": 123
+      },
+      "Scenedesmus": {
+        "train": 507,
+        "val": 102,
+        "test": 102
+      },
+      "Staurastrum": {
+        "train": 318,
+        "val": 64,
+        "test": 64
+      },
+      "Thalassionema nitzschiodes": {
+        "train": 159,
+        "val": 31,
+        "test": 31
+      },
+      "Ulnaria ulna": {
+        "train": 194,
+        "val": 29,
+        "test": 28
+      }
+    },
+    "per_class_grps": {
+      "Anabaena": {
+        "train": 152,
+        "val": 30,
+        "test": 30
+      },
+      "Arthrospira platensis": {
+        "train": 160,
+        "val": 29,
+        "test": 33
+      },
+      "Asterionellopsis glacialis": {
+        "train": 306,
+        "val": 61,
+        "test": 61
+      },
+      "Aulacoseira": {
+        "train": 315,
+        "val": 63,
+        "test": 58
+      },
+      "Chaetoceros": {
+        "train": 343,
+        "val": 67,
+        "test": 68
+      },
+      "Closterium gracile": {
+        "train": 75,
+        "val": 16,
+        "test": 16
+      },
+      "Cosmarium": {
+        "train": 230,
+        "val": 50,
+        "test": 55
+      },
+      "Guinardia flaccida": {
+        "train": 223,
+        "val": 45,
+        "test": 45
+      },
+      "Melosira": {
+        "train": 177,
+        "val": 35,
+        "test": 35
+      },
+      "Merismopedia": {
+        "train": 282,
+        "val": 56,
+        "test": 56
+      },
+      "Micrasterias": {
+        "train": 157,
+        "val": 32,
+        "test": 30
+      },
+      "Navicula": {
+        "train": 302,
+        "val": 60,
+        "test": 60
+      },
+      "Nitzschia acicularis": {
+        "train": 124,
+        "val": 25,
+        "test": 25
+      },
+      "Pediastrum": {
+        "train": 619,
+        "val": 123,
+        "test": 124
+      },
+      "Peridinium": {
+        "train": 136,
+        "val": 26,
+        "test": 26
+      },
+      "Rhizosolenia": {
+        "train": 446,
+        "val": 89,
+        "test": 90
+      },
+      "Scenedesmus": {
+        "train": 493,
+        "val": 98,
+        "test": 95
+      },
+      "Staurastrum": {
+        "train": 290,
+        "val": 60,
+        "test": 60
+      },
+      "Thalassionema nitzschiodes": {
+        "train": 44,
+        "val": 10,
+        "test": 4
+      },
+      "Ulnaria ulna": {
+        "train": 22,
+        "val": 4,
+        "test": 7
+      }
+    }
+  }
+}

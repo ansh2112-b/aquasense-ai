@@ -1,0 +1,11 @@
+{
+  "target_size": [
+    224,
+    224
+  ],
+  "channels": 3,
+  "color_mode": "RGB",
+  "aspect_ratio_strategy": "pad_to_square_white_border_then_bicubic_resize",
+  "pixel_range_before_model_preprocess": "[0, 255]",
+  "preprocessing_embedded_in_keras": true
+}

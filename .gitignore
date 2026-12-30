@@ -1,0 +1,70 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+.venv/
+venv/
+env/
+
+# Environment variables
+.env
+backend/.env
+frontend/.env.local
+
+# Database & runtime uploads
+backend/data/*.db
+backend/data/*.sqlite
+backend/data/*.sqlite3
+backend/uploads/*
+!backend/uploads/.gitkeep
+!backend/data/.gitkeep
+
+# Large ML artifacts & raw datasets
+backend/artifacts/*.keras
+backend/artifacts/*.h5
+backend/artifacts/*.joblib
+backend/artifacts/*.pkl
+!backend/artifacts/.gitkeep
+raw_data/
+backend/data/raw/bloombio_classification/
+*.parquet
+*.zip
+*.tar.gz
+
+# Node / Frontend
+frontend/node_modules/
+frontend/dist/
+frontend/.vite/
+npm-debug.log*
+
+# Jupyter
+.ipynb_checkpoints/
+notebooks/.gitkeep
+
+# IDE / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+# Exclude original datasets
+/backend/data/raw/**
+
+# Exclude processed datasets
+/backend/data/processed/**
+
+# Keep frozen manifests needed for Colab reproduction
+!/backend/data/processed/colab_frozen_manifests.zip
+
+# Exclude local database
+/backend/data/*.db
+/backend/data/*.db-*
+
+# Exclude uploaded user files
+/backend/uploads/**
+!/backend/uploads/.gitkeep
+
+# Ensure trained ML models are included
+!/backend/artifacts/*.keras
+!/backend/artifacts/*.joblib

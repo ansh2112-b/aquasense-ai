@@ -1,0 +1,958 @@
+{
+  "total_rows_all_depths": 2109,
+  "depth_category_counts": {
+    "Surface": 1447,
+    "Scum": 55,
+    "Bottom": 588,
+    "Mid-Column": 19
+  },
+  "date_range": {
+    "min": "2012-05-15",
+    "max": "2022-10-24"
+  },
+  "zero_date_leakage_across_splits": true,
+  "surface_rows_total": 1447,
+  "surface_rows_with_valid_chla_label": 1446,
+  "surface_rows_missing_chla_label": 1,
+  "split_class_counts_surface": {
+    "train": {
+      "Low": 358,
+      "Moderate": 368,
+      "High": 157
+    },
+    "val": {
+      "Low": 95,
+      "Moderate": 117,
+      "High": 41
+    },
+    "test": {
+      "Low": 119,
+      "Moderate": 130,
+      "High": 61
+    }
+  },
+  "censored_summary_all_depths": {
+    "wind_speed": {
+      "bdl_documented_dl": 0,
+      "bdl_undocumented_dl": 0,
+      "value_plus_minus": 0,
+      "unparsed_text": 5,
+      "missing": 985,
+      "numeric": 1118,
+      "documented_dl_values": []
+    },
+    "secchi_depth": {
+      "bdl_documented_dl": 1,
+      "bdl_undocumented_dl": 0,
+      "value_plus_minus": 0,
+      "unparsed_text": 0,
+      "missing": 713,
+      "numeric": 1394,
+      "documented_dl_values": [
+        0.1
+      ]
+    },
+    "ctd_temp": {
+      "bdl_documented_dl": 0,
+      "bdl_undocumented_dl": 0,
+      "value_plus_minus": 0,
+      "unparsed_text": 0,
+      "missing": 167,
+      "numeric": 1942,
+      "documented_dl_values": []
+    },
+    "ctd_specific_conductivity": {
+      "bdl_documented_dl": 0,
+      "bdl_undocumented_dl": 0,
+      "value_plus_minus": 0,
+      "unparsed_text": 0,
+      "missing": 164,
+      "numeric": 1945,
+      "documented_dl_values": []
+    },
+    "ctd_beam_attenuation": {
+      "bdl_documented_dl": 0,
+      "bdl_undocumented_dl": 0,
+      "value_plus_minus": 0,
+      "unparsed_text": 0,
+      "missing": 360,
+      "numeric": 1748,
+      "documented_dl_values": []
+    },
+    "ctd_transmission": {
+      "bdl_documented_dl": 0,
+      "bdl_undocumented_dl": 0,
+      "value_plus_minus": 0,
+      "unparsed_text": 0,
+      "missing": 360,
+      "numeric": 1748,
+      "documented_dl_values": []
+    },
+    "ctd_dissolved_oxygen": {
+      "bdl_documented_dl": 0,
+      "bdl_undocumented_dl": 0,
+      "value_plus_minus": 0,
+      "unparsed_text": 0,
+      "missing": 164,
+      "numeric": 1945,
+      "documented_dl_values": []
+    },
+    "turbidity": {
+      "bdl_documented_dl": 0,
+      "bdl_undocumented_dl": 0,
+      "value_plus_minus": 0,
+      "unparsed_text": 0,
+      "missing": 726,
+      "numeric": 1383,
+      "documented_dl_values": []
+    },
+    "particulate_microcystin": {
+      "bdl_documented_dl": 779,
+      "bdl_undocumented_dl": 0,
+      "value_plus_minus": 1,
+      "unparsed_text": 0,
+      "missing": 27,
+      "numeric": 1302,
+      "documented_dl_values": [
+        0.1
+      ]
+    },
+    "dissolved_microcystin": {
+      "bdl_documented_dl": 723,
+      "bdl_undocumented_dl": 0,
+      "value_plus_minus": 0,
+      "unparsed_text": 0,
+      "missing": 260,
+      "numeric": 1125,
+      "documented_dl_values": [
+        0.1
+      ]
+    },
+    "extracted_phycocyanin": {
+      "bdl_documented_dl": 42,
+      "bdl_undocumented_dl": 9,
+      "value_plus_minus": 0,
+      "unparsed_text": 0,
+      "missing": 29,
+      "numeric": 2029,
+      "documented_dl_values": [
+        0.03,
+        0.036,
+        0.06,
+        0.36,
+        0.45,
+        0.6,
+        0.9,
+        1.8,
+        40.0
+      ]
+    },
+    "extracted_chla": {
+      "bdl_documented_dl": 0,
+      "bdl_undocumented_dl": 0,
+      "value_plus_minus": 0,
+      "unparsed_text": 0,
+      "missing": 9,
+      "numeric": 2100,
+      "documented_dl_values": []
+    },
+    "total_p": {
+      "bdl_documented_dl": 0,
+      "bdl_undocumented_dl": 0,
+      "value_plus_minus": 0,
+      "unparsed_text": 0,
+      "missing": 683,
+      "numeric": 1426,
+      "documented_dl_values": []
+    },
+    "total_dissolved_p": {
+      "bdl_documented_dl": 0,
+      "bdl_undocumented_dl": 0,
+      "value_plus_minus": 0,
+      "unparsed_text": 0,
+      "missing": 682,
+      "numeric": 1427,
+      "documented_dl_values": []
+    },
+    "soluble_reactive_p": {
+      "bdl_documented_dl": 57,
+      "bdl_undocumented_dl": 0,
+      "value_plus_minus": 0,
+      "unparsed_text": 0,
+      "missing": 694,
+      "numeric": 1358,
+      "documented_dl_values": [
+        0.25
+      ]
+    },
+    "ammonia": {
+      "bdl_documented_dl": 46,
+      "bdl_undocumented_dl": 1,
+      "value_plus_minus": 0,
+      "unparsed_text": 0,
+      "missing": 693,
+      "numeric": 1369,
+      "documented_dl_values": [
+        0.04,
+        0.4
+      ]
+    },
+    "nitrate_nitrite": {
+      "bdl_documented_dl": 80,
+      "bdl_undocumented_dl": 0,
+      "value_plus_minus": 0,
+      "unparsed_text": 0,
+      "missing": 694,
+      "numeric": 1335,
+      "documented_dl_values": [
+        0.002
+      ]
+    },
+    "urea": {
+      "bdl_documented_dl": 13,
+      "bdl_undocumented_dl": 0,
+      "value_plus_minus": 0,
+      "unparsed_text": 0,
+      "missing": 1790,
+      "numeric": 306,
+      "documented_dl_values": [
+        0.9
+      ]
+    },
+    "vss": {
+      "bdl_documented_dl": 4,
+      "bdl_undocumented_dl": 0,
+      "value_plus_minus": 0,
+      "unparsed_text": 0,
+      "missing": 723,
+      "numeric": 1382,
+      "documented_dl_values": [
+        0.08,
+        0.17,
+        0.21
+      ]
+    },
+    "mcye_genes": {
+      "bdl_documented_dl": 44,
+      "bdl_undocumented_dl": 0,
+      "value_plus_minus": 0,
+      "unparsed_text": 0,
+      "missing": 1988,
+      "numeric": 77,
+      "documented_dl_values": [
+        100.0
+      ]
+    }
+  },
+  "surface_feature_availability_by_split": {
+    "train": {
+      "ctd_temp": {
+        "n_rows": 884,
+        "n_valid": 794,
+        "n_missing": 90,
+        "missing_pct": 10.18,
+        "n_bdl": 0,
+        "bdl_pct": 0.0
+      },
+      "ctd_dissolved_oxygen": {
+        "n_rows": 884,
+        "n_valid": 797,
+        "n_missing": 87,
+        "missing_pct": 9.84,
+        "n_bdl": 0,
+        "bdl_pct": 0.0
+      },
+      "nitrate_nitrite": {
+        "n_rows": 884,
+        "n_valid": 876,
+        "n_missing": 8,
+        "missing_pct": 0.9,
+        "n_bdl": 43,
+        "bdl_pct": 4.86
+      },
+      "soluble_reactive_p": {
+        "n_rows": 884,
+        "n_valid": 877,
+        "n_missing": 7,
+        "missing_pct": 0.79,
+        "n_bdl": 55,
+        "bdl_pct": 6.22
+      },
+      "total_p": {
+        "n_rows": 884,
+        "n_valid": 873,
+        "n_missing": 11,
+        "missing_pct": 1.24,
+        "n_bdl": 0,
+        "bdl_pct": 0.0
+      },
+      "total_dissolved_p": {
+        "n_rows": 884,
+        "n_valid": 875,
+        "n_missing": 9,
+        "missing_pct": 1.02,
+        "n_bdl": 0,
+        "bdl_pct": 0.0
+      },
+      "ammonia": {
+        "n_rows": 884,
+        "n_valid": 878,
+        "n_missing": 6,
+        "missing_pct": 0.68,
+        "n_bdl": 46,
+        "bdl_pct": 5.2
+      },
+      "ctd_specific_conductivity": {
+        "n_rows": 884,
+        "n_valid": 797,
+        "n_missing": 87,
+        "missing_pct": 9.84,
+        "n_bdl": 0,
+        "bdl_pct": 0.0
+      },
+      "turbidity": {
+        "n_rows": 884,
+        "n_valid": 820,
+        "n_missing": 64,
+        "missing_pct": 7.24,
+        "n_bdl": 0,
+        "bdl_pct": 0.0
+      },
+      "secchi_depth": {
+        "n_rows": 884,
+        "n_valid": 836,
+        "n_missing": 48,
+        "missing_pct": 5.43,
+        "n_bdl": 0,
+        "bdl_pct": 0.0
+      },
+      "molar_din_srp_ratio": {
+        "n_rows": 884,
+        "n_valid": 875,
+        "n_missing": 9,
+        "missing_pct": 1.02,
+        "n_bdl": 0,
+        "bdl_pct": 0.0
+      },
+      "molar_nox_srp_ratio": {
+        "n_rows": 884,
+        "n_valid": 875,
+        "n_missing": 9,
+        "missing_pct": 1.02,
+        "n_bdl": 0,
+        "bdl_pct": 0.0
+      },
+      "month_sin": {
+        "n_rows": 884,
+        "n_valid": 884,
+        "n_missing": 0,
+        "missing_pct": 0.0,
+        "n_bdl": 0,
+        "bdl_pct": 0.0
+      },
+      "month_cos": {
+        "n_rows": 884,
+        "n_valid": 884,
+        "n_missing": 0,
+        "missing_pct": 0.0,
+        "n_bdl": 0,
+        "bdl_pct": 0.0
+      },
+      "extracted_chla": {
+        "n_rows": 884,
+        "n_valid": 883,
+        "n_missing": 1,
+        "missing_pct": 0.11,
+        "n_bdl": 0,
+        "bdl_pct": 0.0
+      },
+      "extracted_phycocyanin": {
+        "n_rows": 884,
+        "n_valid": 884,
+        "n_missing": 0,
+        "missing_pct": 0.0,
+        "n_bdl": 20,
+        "bdl_pct": 2.26
+      },
+      "particulate_microcystin": {
+        "n_rows": 884,
+        "n_valid": 866,
+        "n_missing": 18,
+        "missing_pct": 2.04,
+        "n_bdl": 289,
+        "bdl_pct": 32.69
+      },
+      "dissolved_microcystin": {
+        "n_rows": 884,
+        "n_valid": 635,
+        "n_missing": 249,
+        "missing_pct": 28.17,
+        "n_bdl": 259,
+        "bdl_pct": 29.3
+      }
+    },
+    "val": {
+      "ctd_temp": {
+        "n_rows": 253,
+        "n_valid": 253,
+        "n_missing": 0,
+        "missing_pct": 0.0,
+        "n_bdl": 0,
+        "bdl_pct": 0.0
+      },
+      "ctd_dissolved_oxygen": {
+        "n_rows": 253,
+        "n_valid": 253,
+        "n_missing": 0,
+        "missing_pct": 0.0,
+        "n_bdl": 0,
+        "bdl_pct": 0.0
+      },
+      "nitrate_nitrite": {
+        "n_rows": 253,
+        "n_valid": 233,
+        "n_missing": 20,
+        "missing_pct": 7.91,
+        "n_bdl": 21,
+        "bdl_pct": 8.3
+      },
+      "soluble_reactive_p": {
+        "n_rows": 253,
+        "n_valid": 233,
+        "n_missing": 20,
+        "missing_pct": 7.91,
+        "n_bdl": 0,
+        "bdl_pct": 0.0
+      },
+      "total_p": {
+        "n_rows": 253,
+        "n_valid": 243,
+        "n_missing": 10,
+        "missing_pct": 3.95,
+        "n_bdl": 0,
+        "bdl_pct": 0.0
+      },
+      "total_dissolved_p": {
+        "n_rows": 253,
+        "n_valid": 242,
+        "n_missing": 11,
+        "missing_pct": 4.35,
+        "n_bdl": 0,
+        "bdl_pct": 0.0
+      },
+      "ammonia": {
+        "n_rows": 253,
+        "n_valid": 233,
+        "n_missing": 20,
+        "missing_pct": 7.91,
+        "n_bdl": 0,
+        "bdl_pct": 0.0
+      },
+      "ctd_specific_conductivity": {
+        "n_rows": 253,
+        "n_valid": 253,
+        "n_missing": 0,
+        "missing_pct": 0.0,
+        "n_bdl": 0,
+        "bdl_pct": 0.0
+      },
+      "turbidity": {
+        "n_rows": 253,
+        "n_valid": 253,
+        "n_missing": 0,
+        "missing_pct": 0.0,
+        "n_bdl": 0,
+        "bdl_pct": 0.0
+      },
+      "secchi_depth": {
+        "n_rows": 253,
+        "n_valid": 252,
+        "n_missing": 1,
+        "missing_pct": 0.4,
+        "n_bdl": 1,
+        "bdl_pct": 0.4
+      },
+      "molar_din_srp_ratio": {
+        "n_rows": 253,
+        "n_valid": 233,
+        "n_missing": 20,
+        "missing_pct": 7.91,
+        "n_bdl": 0,
+        "bdl_pct": 0.0
+      },
+      "molar_nox_srp_ratio": {
+        "n_rows": 253,
+        "n_valid": 233,
+        "n_missing": 20,
+        "missing_pct": 7.91,
+        "n_bdl": 0,
+        "bdl_pct": 0.0
+      },
+      "month_sin": {
+        "n_rows": 253,
+        "n_valid": 253,
+        "n_missing": 0,
+        "missing_pct": 0.0,
+        "n_bdl": 0,
+        "bdl_pct": 0.0
+      },
+      "month_cos": {
+        "n_rows": 253,
+        "n_valid": 253,
+        "n_missing": 0,
+        "missing_pct": 0.0,
+        "n_bdl": 0,
+        "bdl_pct": 0.0
+      },
+      "extracted_chla": {
+        "n_rows": 253,
+        "n_valid": 253,
+        "n_missing": 0,
+        "missing_pct": 0.0,
+        "n_bdl": 0,
+        "bdl_pct": 0.0
+      },
+      "extracted_phycocyanin": {
+        "n_rows": 253,
+        "n_valid": 245,
+        "n_missing": 8,
+        "missing_pct": 3.16,
+        "n_bdl": 0,
+        "bdl_pct": 0.0
+      },
+      "particulate_microcystin": {
+        "n_rows": 253,
+        "n_valid": 249,
+        "n_missing": 4,
+        "missing_pct": 1.58,
+        "n_bdl": 95,
+        "bdl_pct": 37.55
+      },
+      "dissolved_microcystin": {
+        "n_rows": 253,
+        "n_valid": 249,
+        "n_missing": 4,
+        "missing_pct": 1.58,
+        "n_bdl": 122,
+        "bdl_pct": 48.22
+      }
+    },
+    "test": {
+      "ctd_temp": {
+        "n_rows": 310,
+        "n_valid": 300,
+        "n_missing": 10,
+        "missing_pct": 3.23,
+        "n_bdl": 0,
+        "bdl_pct": 0.0
+      },
+      "ctd_dissolved_oxygen": {
+        "n_rows": 310,
+        "n_valid": 300,
+        "n_missing": 10,
+        "missing_pct": 3.23,
+        "n_bdl": 0,
+        "bdl_pct": 0.0
+      },
+      "nitrate_nitrite": {
+        "n_rows": 310,
+        "n_valid": 305,
+        "n_missing": 5,
+        "missing_pct": 1.61,
+        "n_bdl": 16,
+        "bdl_pct": 5.16
+      },
+      "soluble_reactive_p": {
+        "n_rows": 310,
+        "n_valid": 305,
+        "n_missing": 5,
+        "missing_pct": 1.61,
+        "n_bdl": 2,
+        "bdl_pct": 0.65
+      },
+      "total_p": {
+        "n_rows": 310,
+        "n_valid": 310,
+        "n_missing": 0,
+        "missing_pct": 0.0,
+        "n_bdl": 0,
+        "bdl_pct": 0.0
+      },
+      "total_dissolved_p": {
+        "n_rows": 310,
+        "n_valid": 310,
+        "n_missing": 0,
+        "missing_pct": 0.0,
+        "n_bdl": 0,
+        "bdl_pct": 0.0
+      },
+      "ammonia": {
+        "n_rows": 310,
+        "n_valid": 304,
+        "n_missing": 6,
+        "missing_pct": 1.94,
+        "n_bdl": 1,
+        "bdl_pct": 0.32
+      },
+      "ctd_specific_conductivity": {
+        "n_rows": 310,
+        "n_valid": 300,
+        "n_missing": 10,
+        "missing_pct": 3.23,
+        "n_bdl": 0,
+        "bdl_pct": 0.0
+      },
+      "turbidity": {
+        "n_rows": 310,
+        "n_valid": 310,
+        "n_missing": 0,
+        "missing_pct": 0.0,
+        "n_bdl": 0,
+        "bdl_pct": 0.0
+      },
+      "secchi_depth": {
+        "n_rows": 310,
+        "n_valid": 305,
+        "n_missing": 5,
+        "missing_pct": 1.61,
+        "n_bdl": 0,
+        "bdl_pct": 0.0
+      },
+      "molar_din_srp_ratio": {
+        "n_rows": 310,
+        "n_valid": 304,
+        "n_missing": 6,
+        "missing_pct": 1.94,
+        "n_bdl": 0,
+        "bdl_pct": 0.0
+      },
+      "molar_nox_srp_ratio": {
+        "n_rows": 310,
+        "n_valid": 305,
+        "n_missing": 5,
+        "missing_pct": 1.61,
+        "n_bdl": 0,
+        "bdl_pct": 0.0
+      },
+      "month_sin": {
+        "n_rows": 310,
+        "n_valid": 310,
+        "n_missing": 0,
+        "missing_pct": 0.0,
+        "n_bdl": 0,
+        "bdl_pct": 0.0
+      },
+      "month_cos": {
+        "n_rows": 310,
+        "n_valid": 310,
+        "n_missing": 0,
+        "missing_pct": 0.0,
+        "n_bdl": 0,
+        "bdl_pct": 0.0
+      },
+      "extracted_chla": {
+        "n_rows": 310,
+        "n_valid": 310,
+        "n_missing": 0,
+        "missing_pct": 0.0,
+        "n_bdl": 0,
+        "bdl_pct": 0.0
+      },
+      "extracted_phycocyanin": {
+        "n_rows": 310,
+        "n_valid": 297,
+        "n_missing": 13,
+        "missing_pct": 4.19,
+        "n_bdl": 10,
+        "bdl_pct": 3.23
+      },
+      "particulate_microcystin": {
+        "n_rows": 310,
+        "n_valid": 309,
+        "n_missing": 1,
+        "missing_pct": 0.32,
+        "n_bdl": 135,
+        "bdl_pct": 43.55
+      },
+      "dissolved_microcystin": {
+        "n_rows": 310,
+        "n_valid": 310,
+        "n_missing": 0,
+        "missing_pct": 0.0,
+        "n_bdl": 86,
+        "bdl_pct": 27.74
+      }
+    },
+    "all": {
+      "ctd_temp": {
+        "n_rows": 1447,
+        "n_valid": 1347,
+        "n_missing": 100,
+        "missing_pct": 6.91,
+        "n_bdl": 0,
+        "bdl_pct": 0.0
+      },
+      "ctd_dissolved_oxygen": {
+        "n_rows": 1447,
+        "n_valid": 1350,
+        "n_missing": 97,
+        "missing_pct": 6.7,
+        "n_bdl": 0,
+        "bdl_pct": 0.0
+      },
+      "nitrate_nitrite": {
+        "n_rows": 1447,
+        "n_valid": 1414,
+        "n_missing": 33,
+        "missing_pct": 2.28,
+        "n_bdl": 80,
+        "bdl_pct": 5.53
+      },
+      "soluble_reactive_p": {
+        "n_rows": 1447,
+        "n_valid": 1415,
+        "n_missing": 32,
+        "missing_pct": 2.21,
+        "n_bdl": 57,
+        "bdl_pct": 3.94
+      },
+      "total_p": {
+        "n_rows": 1447,
+        "n_valid": 1426,
+        "n_missing": 21,
+        "missing_pct": 1.45,
+        "n_bdl": 0,
+        "bdl_pct": 0.0
+      },
+      "total_dissolved_p": {
+        "n_rows": 1447,
+        "n_valid": 1427,
+        "n_missing": 20,
+        "missing_pct": 1.38,
+        "n_bdl": 0,
+        "bdl_pct": 0.0
+      },
+      "ammonia": {
+        "n_rows": 1447,
+        "n_valid": 1415,
+        "n_missing": 32,
+        "missing_pct": 2.21,
+        "n_bdl": 47,
+        "bdl_pct": 3.25
+      },
+      "ctd_specific_conductivity": {
+        "n_rows": 1447,
+        "n_valid": 1350,
+        "n_missing": 97,
+        "missing_pct": 6.7,
+        "n_bdl": 0,
+        "bdl_pct": 0.0
+      },
+      "turbidity": {
+        "n_rows": 1447,
+        "n_valid": 1383,
+        "n_missing": 64,
+        "missing_pct": 4.42,
+        "n_bdl": 0,
+        "bdl_pct": 0.0
+      },
+      "secchi_depth": {
+        "n_rows": 1447,
+        "n_valid": 1393,
+        "n_missing": 54,
+        "missing_pct": 3.73,
+        "n_bdl": 1,
+        "bdl_pct": 0.07
+      },
+      "molar_din_srp_ratio": {
+        "n_rows": 1447,
+        "n_valid": 1412,
+        "n_missing": 35,
+        "missing_pct": 2.42,
+        "n_bdl": 0,
+        "bdl_pct": 0.0
+      },
+      "molar_nox_srp_ratio": {
+        "n_rows": 1447,
+        "n_valid": 1413,
+        "n_missing": 34,
+        "missing_pct": 2.35,
+        "n_bdl": 0,
+        "bdl_pct": 0.0
+      },
+      "month_sin": {
+        "n_rows": 1447,
+        "n_valid": 1447,
+        "n_missing": 0,
+        "missing_pct": 0.0,
+        "n_bdl": 0,
+        "bdl_pct": 0.0
+      },
+      "month_cos": {
+        "n_rows": 1447,
+        "n_valid": 1447,
+        "n_missing": 0,
+        "missing_pct": 0.0,
+        "n_bdl": 0,
+        "bdl_pct": 0.0
+      },
+      "extracted_chla": {
+        "n_rows": 1447,
+        "n_valid": 1446,
+        "n_missing": 1,
+        "missing_pct": 0.07,
+        "n_bdl": 0,
+        "bdl_pct": 0.0
+      },
+      "extracted_phycocyanin": {
+        "n_rows": 1447,
+        "n_valid": 1426,
+        "n_missing": 21,
+        "missing_pct": 1.45,
+        "n_bdl": 30,
+        "bdl_pct": 2.07
+      },
+      "particulate_microcystin": {
+        "n_rows": 1447,
+        "n_valid": 1424,
+        "n_missing": 23,
+        "missing_pct": 1.59,
+        "n_bdl": 519,
+        "bdl_pct": 35.87
+      },
+      "dissolved_microcystin": {
+        "n_rows": 1447,
+        "n_valid": 1194,
+        "n_missing": 253,
+        "missing_pct": 17.48,
+        "n_bdl": 467,
+        "bdl_pct": 32.27
+      }
+    }
+  },
+  "special_records": {
+    "plus_minus_values": [
+      {
+        "column": "particulate_microcystin",
+        "date": "2015-08-10",
+        "station": "WE8",
+        "depth_cat": "Scum",
+        "raw_value": "2778.75 \u00b1 294",
+        "parsed_central": 2778.75,
+        "parsed_uncertainty": 294.0
+      }
+    ],
+    "unparsed_values": [],
+    "surface_missing_chla": [
+      {
+        "date": "2013-09-03",
+        "station": "WE8",
+        "source_file": "lake_erie_habs_field_sampling_results_2012_2018_v2.csv",
+        "extracted_chla_raw": null,
+        "ctd_temp": 22.2,
+        "nitrate_nitrite": 0.449,
+        "soluble_reactive_p": 0.125,
+        "extracted_phycocyanin": 46.34,
+        "particulate_microcystin": 5.51
+      }
+    ],
+    "station_excel_date_rows": [
+      {
+        "date": "2014-08-04",
+        "station_raw": "1-Aug",
+        "depth_cat": "Surface",
+        "extracted_chla": 51.2,
+        "source_file": "lake_erie_habs_field_sampling_results_2012_2018_v2.csv",
+        "note": "Likely Excel auto-date conversion of numeric station label (e.g., '8-1' -> '1-Aug'). Preserved raw and flagged."
+      },
+      {
+        "date": "2014-08-04",
+        "station_raw": "2-Aug",
+        "depth_cat": "Surface",
+        "extracted_chla": 69.44,
+        "source_file": "lake_erie_habs_field_sampling_results_2012_2018_v2.csv",
+        "note": "Likely Excel auto-date conversion of numeric station label (e.g., '8-1' -> '1-Aug'). Preserved raw and flagged."
+      }
+    ],
+    "wind_excel_date_rows": [
+      {
+        "column": "wind_speed",
+        "date": "2016-10-11",
+        "station": "WE2",
+        "raw_value": "15-Oct"
+      },
+      {
+        "column": "wind_speed",
+        "date": "2016-10-11",
+        "station": "WE8",
+        "raw_value": "10-May"
+      },
+      {
+        "column": "wind_speed",
+        "date": "2016-10-11",
+        "station": "WE12",
+        "raw_value": "15-Oct"
+      },
+      {
+        "column": "wind_speed",
+        "date": "2016-10-11",
+        "station": "WE15",
+        "raw_value": "15-Oct"
+      },
+      {
+        "column": "wind_speed",
+        "date": "2018-05-21",
+        "station": "WE8",
+        "raw_value": "15-Oct"
+      }
+    ],
+    "coord_anomaly_rows": [
+      {
+        "date": "2022-08-23",
+        "station": "WE13",
+        "depth_cat": "Surface",
+        "lat": 41.7432,
+        "lon_raw": -81.1358,
+        "source_file": "noaa-glerl-erie-habs-field-sampling-results-2022.csv",
+        "action": "Set cleaned lon to NaN and flagged coord_anomaly_flag=True (raw preserved in lon_raw)."
+      }
+    ]
+  },
+  "thresholds_ug_L": {
+    "Low": "< 12.0",
+    "Moderate": "12.0 to < 50.0",
+    "High": ">= 50.0",
+    "note": "Project-defined chlorophyll-a biomass proxy categories, NOT exact WHO recreational alert levels or proof of toxicity."
+  },
+  "molar_np_formula": {
+    "molar_din_srp_ratio": "((nitrate_nitrite_mg_N_L * 1000 + ammonia_ug_N_L) / 14.0067) / (soluble_reactive_p_ug_P_L / 30.97376)",
+    "molar_nox_srp_ratio": "((nitrate_nitrite_mg_N_L * 1000) / 14.0067) / (soluble_reactive_p_ug_P_L / 30.97376)",
+    "guard": "Computed only when all numerator/denominator terms are non-null and soluble_reactive_p > 0.",
+    "verified_examples": [
+      {
+        "date": "2012-05-15",
+        "station": "WE2",
+        "nitrate_nitrite_mg_N_L": 0.459,
+        "ammonia_ug_N_L": 10.22,
+        "soluble_reactive_p_ug_P_L": 3.23,
+        "molar_din_srp_ratio": 321.2418
+      },
+      {
+        "date": "2012-05-15",
+        "station": "WE4",
+        "nitrate_nitrite_mg_N_L": 0.325,
+        "ammonia_ug_N_L": 28.79,
+        "soluble_reactive_p_ug_P_L": 2.02,
+        "molar_din_srp_ratio": 387.3043
+      },
+      {
+        "date": "2012-05-15",
+        "station": "WE6",
+        "nitrate_nitrite_mg_N_L": 0.515,
+        "ammonia_ug_N_L": 35.7,
+        "soluble_reactive_p_ug_P_L": 2.97,
+        "molar_din_srp_ratio": 410.031
+      }
+    ]
+  }
+}

@@ -1,0 +1,309 @@
+{
+  "depth_comparison_chla": {
+    "Surface": {
+      "n": 1447,
+      "chla_valid": 1446,
+      "chla_median": 16.69,
+      "chla_p95": 101.44,
+      "chla_max": 6784.0
+    },
+    "Scum": {
+      "n": 55,
+      "chla_valid": 53,
+      "chla_median": 631.67,
+      "chla_p95": 9076.21,
+      "chla_max": 161971.2
+    },
+    "Bottom": {
+      "n": 588,
+      "chla_valid": 582,
+      "chla_median": 13.64,
+      "chla_max": 969.6
+    },
+    "Mid-Column": {
+      "n": 19,
+      "chla_valid": 19,
+      "chla_median": 24.2,
+      "chla_max": 56.96
+    }
+  },
+  "surface_descriptive_stats": {
+    "ctd_temp": {
+      "count": 1347.0,
+      "mean": 22.0049,
+      "std": 3.914,
+      "min": 2.4,
+      "5%": 13.83,
+      "25%": 20.2,
+      "50%": 23.1,
+      "75%": 24.7,
+      "95%": 26.4,
+      "max": 29.7
+    },
+    "ctd_dissolved_oxygen": {
+      "count": 1350.0,
+      "mean": 7.6752,
+      "std": 1.1544,
+      "min": 4.2,
+      "5%": 5.819,
+      "25%": 6.99,
+      "50%": 7.64,
+      "75%": 8.3075,
+      "95%": 9.5755,
+      "max": 13.04
+    },
+    "nitrate_nitrite": {
+      "count": 1414.0,
+      "mean": 0.8096,
+      "std": 1.2534,
+      "min": 0.001,
+      "5%": 0.001,
+      "25%": 0.0942,
+      "50%": 0.3215,
+      "75%": 0.91,
+      "95%": 3.5832,
+      "max": 9.453
+    },
+    "soluble_reactive_p": {
+      "count": 1415.0,
+      "mean": 11.9427,
+      "std": 20.1419,
+      "min": 0.125,
+      "5%": 0.307,
+      "25%": 1.81,
+      "50%": 4.16,
+      "75%": 12.42,
+      "95%": 57.882,
+      "max": 145.15
+    },
+    "total_p": {
+      "count": 1426.0,
+      "mean": 71.0692,
+      "std": 107.8902,
+      "min": 4.0,
+      "5%": 13.36,
+      "25%": 26.665,
+      "50%": 47.405,
+      "75%": 80.7625,
+      "95%": 186.29,
+      "max": 2482.24
+    },
+    "ammonia": {
+      "count": 1415.0,
+      "mean": 29.6388,
+      "std": 70.9208,
+      "min": 0.02,
+      "5%": 0.628,
+      "25%": 4.22,
+      "50%": 11.68,
+      "75%": 35.205,
+      "95%": 110.966,
+      "max": 2108.7
+    },
+    "ctd_specific_conductivity": {
+      "count": 1350.0,
+      "mean": 296.8295,
+      "std": 68.0237,
+      "min": 1.5,
+      "5%": 226.135,
+      "25%": 251.625,
+      "50%": 279.25,
+      "75%": 327.85,
+      "95%": 430.05,
+      "max": 855.9
+    },
+    "turbidity": {
+      "count": 1383.0,
+      "mean": 17.0925,
+      "std": 44.1949,
+      "min": 0.68,
+      "5%": 1.58,
+      "25%": 4.37,
+      "50%": 9.0,
+      "75%": 18.2,
+      "95%": 50.03,
+      "max": 1148.0
+    },
+    "secchi_depth": {
+      "count": 1393.0,
+      "mean": 1.1317,
+      "std": 0.8456,
+      "min": 0.0,
+      "5%": 0.2,
+      "25%": 0.5,
+      "50%": 1.0,
+      "75%": 1.5,
+      "95%": 2.7,
+      "max": 6.5
+    },
+    "molar_din_srp_ratio": {
+      "count": 1412.0,
+      "mean": 645.9978,
+      "std": 1733.5171,
+      "min": 0.1986,
+      "5%": 3.8546,
+      "25%": 41.3999,
+      "50%": 156.1151,
+      "75%": 492.3029,
+      "95%": 3084.5649,
+      "max": 29227.5429
+    },
+    "extracted_chla": {
+      "count": 1446.0,
+      "mean": 35.3624,
+      "std": 182.6962,
+      "min": 0.71,
+      "5%": 2.5975,
+      "25%": 7.0725,
+      "50%": 16.69,
+      "75%": 38.3375,
+      "95%": 101.44,
+      "max": 6784.0
+    },
+    "extracted_phycocyanin": {
+      "count": 1426.0,
+      "mean": 29.6705,
+      "std": 242.2471,
+      "min": 0.01,
+      "5%": 0.0825,
+      "25%": 0.65,
+      "50%": 4.2,
+      "75%": 16.9025,
+      "95%": 89.88,
+      "max": 8227.92
+    },
+    "particulate_microcystin": {
+      "count": 1424.0,
+      "mean": 1.8814,
+      "std": 11.5781,
+      "min": 0.05,
+      "5%": 0.05,
+      "25%": 0.05,
+      "50%": 0.26,
+      "75%": 1.2025,
+      "95%": 6.9165,
+      "max": 296.87
+    },
+    "dissolved_microcystin": {
+      "count": 1194.0,
+      "mean": 0.1898,
+      "std": 0.3017,
+      "min": 0.03,
+      "5%": 0.05,
+      "25%": 0.05,
+      "50%": 0.14,
+      "75%": 0.24,
+      "95%": 0.5135,
+      "max": 8.19
+    },
+    "molar_nox_srp_ratio": {
+      "count": 1413.0,
+      "mean": 628.4246,
+      "std": 1717.7177,
+      "min": 0.1208,
+      "5%": 1.2198,
+      "25%": 35.1054,
+      "50%": 144.2964,
+      "75%": 467.9095,
+      "95%": 3062.0215,
+      "max": 29189.8614
+    }
+  },
+  "spearman_corr_with_chla": {
+    "extracted_phycocyanin": 0.8138,
+    "particulate_microcystin": 0.6603,
+    "turbidity": 0.5104,
+    "total_p": 0.4735,
+    "ammonia": -0.4537,
+    "secchi_depth": -0.4433,
+    "ctd_temp": 0.3042,
+    "nitrate_nitrite": -0.2158,
+    "ctd_specific_conductivity": 0.1888,
+    "molar_din_srp_ratio": -0.1584,
+    "soluble_reactive_p": -0.1048,
+    "ctd_dissolved_oxygen": 0.0335
+  },
+  "microcystin_validation_by_proxy_tier": {
+    "Low": {
+      "n_total": 552,
+      "n_gt_1_ug_L": 22,
+      "pct_gt_1_ug_L": 4.0
+    },
+    "Moderate": {
+      "n_total": 612,
+      "n_gt_1_ug_L": 192,
+      "pct_gt_1_ug_L": 31.4
+    },
+    "High": {
+      "n_total": 259,
+      "n_gt_1_ug_L": 180,
+      "pct_gt_1_ug_L": 69.5
+    }
+  },
+  "station_and_gap_summary": {
+    "core_stations_ge_40_rows": {
+      "WE2": {
+        "train": 134,
+        "val": 34,
+        "test": 41
+      },
+      "WE8": {
+        "train": 132,
+        "val": 34,
+        "test": 41
+      },
+      "WE6": {
+        "train": 132,
+        "val": 33,
+        "test": 41
+      },
+      "WE4": {
+        "train": 131,
+        "val": 29,
+        "test": 40
+      },
+      "WE12": {
+        "train": 98,
+        "val": 34,
+        "test": 40
+      },
+      "WE13": {
+        "train": 94,
+        "val": 28,
+        "test": 34
+      },
+      "WE9": {
+        "train": 59,
+        "val": 33,
+        "test": 40
+      },
+      "WE16": {
+        "train": 15,
+        "val": 28,
+        "test": 33
+      },
+      "WE15": {
+        "train": 48,
+        "val": 0,
+        "test": 0
+      }
+    },
+    "within_season_gap_days_le_35": {
+      "count": 1340,
+      "median": 7.0,
+      "mean": 8.52,
+      "pct_5_to_9_days": 81.04,
+      "pct_10_to_21_days": 14.55,
+      "count_over_35_days_seasonal_breaks": 70
+    }
+  },
+  "figures_saved": [
+    "01_missingness_by_split.png",
+    "02_feature_distributions.png",
+    "03_correlation_heatmap.png",
+    "04_seasonal_and_yearly_trends.png",
+    "05_chla_vs_key_drivers.png",
+    "06_proxy_risk_vs_microcystin.png",
+    "07_sampling_gaps_and_stations.png"
+  ]
+}

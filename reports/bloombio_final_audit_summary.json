@@ -1,0 +1,1108 @@
+{
+  "dataset_repo": "bloombio/phytoplankton-microscopy",
+  "revision_sha": "37d4c9ae30ba698c8edca4825409daa23586bd4b",
+  "doi": "10.57967/hf/9967",
+  "licence": "CC BY 4.0",
+  "clustering_method": "Non-transitive deterministic leader clustering (pHash Hamming distance <= 4 to cluster seed; sorted by label, source_file, sha256)",
+  "random_seed": 42,
+  "all_rows_duplicate_breakdown": {
+    "representative": 4693,
+    "near_dup_hamming_4": 2648,
+    "near_dup_hamming_2": 2380,
+    "exact_phash_dup": 710,
+    "exact_sha256_dup": 1
+  },
+  "total_independent_clusters_all_43": 4693,
+  "cross_class_collisions_le4": [
+    {
+      "dist": 4,
+      "mad_0_255": 6.37,
+      "excluded_as_ambiguous": false,
+      "class_a": "Anabaena",
+      "src_a": "Anabaena (338).png",
+      "cluster_a": "Anabaena::C0027",
+      "class_b": "Closterium gracile",
+      "src_b": "Closterium gracile (110).png",
+      "cluster_b": "Closterium gracile::C0003"
+    },
+    {
+      "dist": 2,
+      "mad_0_255": 7.06,
+      "excluded_as_ambiguous": false,
+      "class_a": "Anabaena",
+      "src_a": "Anabaena (391).png",
+      "cluster_a": "Anabaena::C0054",
+      "class_b": "Nitzschia acicularis",
+      "src_b": "Nitzschia acicularis (319).png",
+      "cluster_b": "Nitzschia acicularis::C0054"
+    },
+    {
+      "dist": 4,
+      "mad_0_255": 11.75,
+      "excluded_as_ambiguous": false,
+      "class_a": "Anabaena",
+      "src_a": "Anabaena (393).png",
+      "cluster_a": "Anabaena::C0055",
+      "class_b": "Closterium gracile",
+      "src_b": "Closterium gracile (147).png",
+      "cluster_b": "Closterium gracile::C0009"
+    },
+    {
+      "dist": 4,
+      "mad_0_255": 11.78,
+      "excluded_as_ambiguous": false,
+      "class_a": "Anabaena",
+      "src_a": "Anabaena (393).png",
+      "cluster_a": "Anabaena::C0055",
+      "class_b": "Closterium gracile",
+      "src_b": "Closterium gracile (212).png",
+      "cluster_b": "Closterium gracile::C0020"
+    },
+    {
+      "dist": 4,
+      "mad_0_255": 10.72,
+      "excluded_as_ambiguous": false,
+      "class_a": "Anabaena",
+      "src_a": "Anabaena (397).png",
+      "cluster_a": "Anabaena::C0057",
+      "class_b": "Navicula",
+      "src_b": "Navicula sp (152).png",
+      "cluster_b": "Navicula::C0015"
+    },
+    {
+      "dist": 2,
+      "mad_0_255": 8.15,
+      "excluded_as_ambiguous": false,
+      "class_a": "Arthrospira platensis",
+      "src_a": "Arthrospira platensis (491).png",
+      "cluster_a": "Arthrospira platensis::C0062",
+      "class_b": "Nitzschia acicularis",
+      "src_b": "Nitzschia acicularis (268).png",
+      "cluster_b": "Nitzschia acicularis::C0047"
+    },
+    {
+      "dist": 2,
+      "mad_0_255": 5.97,
+      "excluded_as_ambiguous": false,
+      "class_a": "Arthrospira platensis",
+      "src_a": "Arthrospira platensis (498).png",
+      "cluster_a": "Arthrospira platensis::C0064",
+      "class_b": "Nitzschia acicularis",
+      "src_b": "Nitzschia acicularis (121).png",
+      "cluster_b": "Nitzschia acicularis::C0012"
+    },
+    {
+      "dist": 4,
+      "mad_0_255": 39.73,
+      "excluded_as_ambiguous": false,
+      "class_a": "Aulacoseira",
+      "src_a": "Aulacoseira (220).png",
+      "cluster_a": "Aulacoseira::C0026",
+      "class_b": "Scenedesmus",
+      "src_b": "Scenedesmus sp (192).png",
+      "cluster_b": "Scenedesmus::C0071"
+    },
+    {
+      "dist": 4,
+      "mad_0_255": 2.15,
+      "excluded_as_ambiguous": true,
+      "class_a": "Aulacoseira",
+      "src_a": "Aulacoseira (247).png",
+      "cluster_a": "Aulacoseira::C0043",
+      "class_b": "Guinardia flaccida",
+      "src_b": "Guinardia flaccida (507).png",
+      "cluster_b": "Guinardia flaccida::C0127"
+    },
+    {
+      "dist": 2,
+      "mad_0_255": 4.43,
+      "excluded_as_ambiguous": true,
+      "class_a": "Aulacoseira",
+      "src_a": "Aulacoseira (501).png",
+      "cluster_a": "Aulacoseira::C0132",
+      "class_b": "Closterium gracile",
+      "src_b": "Closterium gracile (100).png",
+      "cluster_b": "Closterium gracile::C0001"
+    },
+    {
+      "dist": 4,
+      "mad_0_255": 3.22,
+      "excluded_as_ambiguous": true,
+      "class_a": "Aulacoseira",
+      "src_a": "Aulacoseira (501).png",
+      "cluster_a": "Aulacoseira::C0132",
+      "class_b": "Closterium gracile",
+      "src_b": "Closterium gracile (146).png",
+      "cluster_b": "Closterium gracile::C0008"
+    },
+    {
+      "dist": 2,
+      "mad_0_255": 3.84,
+      "excluded_as_ambiguous": true,
+      "class_a": "Closterium gracile",
+      "src_a": "Closterium gracile (146).png",
+      "cluster_a": "Closterium gracile::C0008",
+      "class_b": "Gyrosigma",
+      "src_b": "Gyrosigma sp (132).png",
+      "cluster_b": "Gyrosigma::C0016"
+    },
+    {
+      "dist": 4,
+      "mad_0_255": 7.52,
+      "excluded_as_ambiguous": false,
+      "class_a": "Closterium gracile",
+      "src_a": "Closterium gracile (154).png",
+      "cluster_a": "Closterium gracile::C0010",
+      "class_b": "Nitzschia closterium",
+      "src_b": "Nitzschia closterium (120).png",
+      "cluster_b": "Nitzschia closterium::C0012"
+    },
+    {
+      "dist": 4,
+      "mad_0_255": 7.79,
+      "excluded_as_ambiguous": false,
+      "class_a": "Closterium gracile",
+      "src_a": "Closterium gracile (162).png",
+      "cluster_a": "Closterium gracile::C0013",
+      "class_b": "Gyrosigma",
+      "src_b": "Gyrosigma sp (141).png",
+      "cluster_b": "Gyrosigma::C0019"
+    },
+    {
+      "dist": 2,
+      "mad_0_255": 6.38,
+      "excluded_as_ambiguous": false,
+      "class_a": "Closterium gracile",
+      "src_a": "Closterium gracile (162).png",
+      "cluster_a": "Closterium gracile::C0013",
+      "class_b": "Gyrosigma",
+      "src_b": "Gyrosigma sp (142).png",
+      "cluster_b": "Gyrosigma::C0020"
+    },
+    {
+      "dist": 4,
+      "mad_0_255": 4.14,
+      "excluded_as_ambiguous": true,
+      "class_a": "Closterium gracile",
+      "src_a": "Closterium gracile (171).png",
+      "cluster_a": "Closterium gracile::C0016",
+      "class_b": "Gyrosigma",
+      "src_b": "Gyrosigma sp (132).png",
+      "cluster_b": "Gyrosigma::C0016"
+    },
+    {
+      "dist": 4,
+      "mad_0_255": 7.2,
+      "excluded_as_ambiguous": false,
+      "class_a": "Closterium gracile",
+      "src_a": "Closterium gracile (173).png",
+      "cluster_a": "Closterium gracile::C0017",
+      "class_b": "Gyrosigma",
+      "src_b": "Gyrosigma sp (161).png",
+      "cluster_b": "Gyrosigma::C0025"
+    },
+    {
+      "dist": 4,
+      "mad_0_255": 8.78,
+      "excluded_as_ambiguous": false,
+      "class_a": "Closterium gracile",
+      "src_a": "Closterium gracile (220).png",
+      "cluster_a": "Closterium gracile::C0021",
+      "class_b": "Gyrosigma",
+      "src_b": "Gyrosigma sp (151).png",
+      "cluster_b": "Gyrosigma::C0022"
+    },
+    {
+      "dist": 4,
+      "mad_0_255": 14.0,
+      "excluded_as_ambiguous": false,
+      "class_a": "Merismopedia",
+      "src_a": "20231221091936011.png",
+      "cluster_a": "Merismopedia::C0098",
+      "class_b": "Scenedesmus",
+      "src_b": "Scenedesmus sp (256).png",
+      "cluster_b": "Scenedesmus::C0127"
+    },
+    {
+      "dist": 4,
+      "mad_0_255": 11.76,
+      "excluded_as_ambiguous": false,
+      "class_a": "Nitzschia acicularis",
+      "src_a": "Nitzschia acicularis (123).png",
+      "cluster_a": "Nitzschia acicularis::C0013",
+      "class_b": "Nitzschia closterium",
+      "src_b": "Nitzschia closterium (114).png",
+      "cluster_b": "Nitzschia closterium::C0007"
+    },
+    {
+      "dist": 2,
+      "mad_0_255": 9.05,
+      "excluded_as_ambiguous": false,
+      "class_a": "Nitzschia acicularis",
+      "src_a": "Nitzschia acicularis (131).png",
+      "cluster_a": "Nitzschia acicularis::C0017",
+      "class_b": "Nitzschia closterium",
+      "src_b": "Nitzschia closterium (146).png",
+      "cluster_b": "Nitzschia closterium::C0028"
+    },
+    {
+      "dist": 4,
+      "mad_0_255": 14.83,
+      "excluded_as_ambiguous": false,
+      "class_a": "Nitzschia acicularis",
+      "src_a": "Nitzschia acicularis (132).png",
+      "cluster_a": "Nitzschia acicularis::C0018",
+      "class_b": "Nitzschia closterium",
+      "src_b": "Nitzschia closterium (112).png",
+      "cluster_b": "Nitzschia closterium::C0006"
+    },
+    {
+      "dist": 4,
+      "mad_0_255": 60.5,
+      "excluded_as_ambiguous": false,
+      "class_a": "Nitzschia acicularis",
+      "src_a": "Nitzschia acicularis (151).png",
+      "cluster_a": "Nitzschia acicularis::C0024",
+      "class_b": "Staurastrum",
+      "src_b": "Staurastrum sp (504).png",
+      "cluster_b": "Staurastrum::C0250"
+    },
+    {
+      "dist": 2,
+      "mad_0_255": 14.7,
+      "excluded_as_ambiguous": false,
+      "class_a": "Nitzschia acicularis",
+      "src_a": "Nitzschia acicularis (168).png",
+      "cluster_a": "Nitzschia acicularis::C0027",
+      "class_b": "Nitzschia closterium",
+      "src_b": "Nitzschia closterium (140).png",
+      "cluster_b": "Nitzschia closterium::C0026"
+    },
+    {
+      "dist": 4,
+      "mad_0_255": 16.52,
+      "excluded_as_ambiguous": false,
+      "class_a": "Nitzschia acicularis",
+      "src_a": "Nitzschia acicularis (182).png",
+      "cluster_a": "Nitzschia acicularis::C0031",
+      "class_b": "Nitzschia closterium",
+      "src_b": "Nitzschia closterium (112).png",
+      "cluster_b": "Nitzschia closterium::C0006"
+    },
+    {
+      "dist": 4,
+      "mad_0_255": 46.35,
+      "excluded_as_ambiguous": false,
+      "class_a": "Rhizosolenia",
+      "src_a": "Rhizosolenia sp (446).png",
+      "cluster_a": "Rhizosolenia::C0079",
+      "class_b": "Staurastrum",
+      "src_b": "Staurastrum sp (423).png",
+      "cluster_b": "Staurastrum::C0204"
+    }
+  ],
+  "candidate_replacement_evaluation": {
+    "Ulnaria ulna": {
+      "original_images": 251,
+      "independent_groups_usable": 7,
+      "taxonomic_level": "species"
+    },
+    "Thalassionema nitzschiodes": {
+      "original_images": 221,
+      "independent_groups_usable": 16,
+      "taxonomic_level": "species"
+    },
+    "Coscinodiscus": {
+      "original_images": 170,
+      "independent_groups_usable": 77,
+      "taxonomic_level": "genus"
+    },
+    "Gyrosigma": {
+      "original_images": 168,
+      "independent_groups_usable": 55,
+      "taxonomic_level": "genus"
+    },
+    "Diploneis": {
+      "original_images": 154,
+      "independent_groups_usable": 65,
+      "taxonomic_level": "genus"
+    },
+    "Nitzschia closterium": {
+      "original_images": 125,
+      "independent_groups_usable": 83,
+      "taxonomic_level": "species"
+    },
+    "Actinastrum": {
+      "original_images": 119,
+      "independent_groups_usable": 64,
+      "taxonomic_level": "genus"
+    },
+    "Sphaerocystis sp": {
+      "original_images": 106,
+      "independent_groups_usable": 62,
+      "taxonomic_level": "genus"
+    },
+    "Aphanocapsa": {
+      "original_images": 167,
+      "independent_groups_usable": 1,
+      "taxonomic_level": "genus"
+    }
+  },
+  "final_20_classes": [
+    "Anabaena",
+    "Arthrospira platensis",
+    "Asterionellopsis glacialis",
+    "Aulacoseira",
+    "Chaetoceros",
+    "Closterium gracile",
+    "Coscinodiscus",
+    "Cosmarium",
+    "Guinardia flaccida",
+    "Gyrosigma",
+    "Melosira",
+    "Merismopedia",
+    "Micrasterias",
+    "Navicula",
+    "Nitzschia acicularis",
+    "Pediastrum",
+    "Peridinium",
+    "Rhizosolenia",
+    "Scenedesmus",
+    "Staurastrum"
+  ],
+  "final_20_taxonomy_breakdown": {
+    "genus": 15,
+    "species": 5
+  },
+  "final_20_original_images": 8628,
+  "final_20_usable_independent_images": 3961,
+  "final_20_split_totals": {
+    "train": {
+      "count": 2830,
+      "pct": 71.45
+    },
+    "val": {
+      "count": 566,
+      "pct": 14.29
+    },
+    "test": {
+      "count": 565,
+      "pct": 14.26
+    }
+  },
+  "final_20_class_table": [
+    {
+      "label": "Anabaena",
+      "taxonomic_level": "genus",
+      "original_images": 245,
+      "exact_and_near_dup_removed": 135,
+      "cross_class_ambiguous_groups_removed": 0,
+      "usable_independent_groups": 110
+    },
+    {
+      "label": "Arthrospira platensis",
+      "taxonomic_level": "species",
+      "original_images": 467,
+      "exact_and_near_dup_removed": 387,
+      "cross_class_ambiguous_groups_removed": 0,
+      "usable_independent_groups": 80
+    },
+    {
+      "label": "Asterionellopsis glacialis",
+      "taxonomic_level": "species",
+      "original_images": 441,
+      "exact_and_near_dup_removed": 161,
+      "cross_class_ambiguous_groups_removed": 0,
+      "usable_independent_groups": 280
+    },
+    {
+      "label": "Aulacoseira",
+      "taxonomic_level": "genus",
+      "original_images": 657,
+      "exact_and_near_dup_removed": 444,
+      "cross_class_ambiguous_groups_removed": 2,
+      "usable_independent_groups": 211
+    },
+    {
+      "label": "Chaetoceros",
+      "taxonomic_level": "genus",
+      "original_images": 519,
+      "exact_and_near_dup_removed": 156,
+      "cross_class_ambiguous_groups_removed": 0,
+      "usable_independent_groups": 363
+    },
+    {
+      "label": "Closterium gracile",
+      "taxonomic_level": "species",
+      "original_images": 206,
+      "exact_and_near_dup_removed": 168,
+      "cross_class_ambiguous_groups_removed": 3,
+      "usable_independent_groups": 35
+    },
+    {
+      "label": "Coscinodiscus",
+      "taxonomic_level": "genus",
+      "original_images": 170,
+      "exact_and_near_dup_removed": 93,
+      "cross_class_ambiguous_groups_removed": 0,
+      "usable_independent_groups": 77
+    },
+    {
+      "label": "Cosmarium",
+      "taxonomic_level": "genus",
+      "original_images": 480,
+      "exact_and_near_dup_removed": 288,
+      "cross_class_ambiguous_groups_removed": 0,
+      "usable_independent_groups": 192
+    },
+    {
+      "label": "Guinardia flaccida",
+      "taxonomic_level": "species",
+      "original_images": 402,
+      "exact_and_near_dup_removed": 241,
+      "cross_class_ambiguous_groups_removed": 1,
+      "usable_independent_groups": 160
+    },
+    {
+      "label": "Gyrosigma",
+      "taxonomic_level": "genus",
+      "original_images": 168,
+      "exact_and_near_dup_removed": 112,
+      "cross_class_ambiguous_groups_removed": 1,
+      "usable_independent_groups": 55
+    },
+    {
+      "label": "Melosira",
+      "taxonomic_level": "genus",
+      "original_images": 254,
+      "exact_and_near_dup_removed": 94,
+      "cross_class_ambiguous_groups_removed": 0,
+      "usable_independent_groups": 160
+    },
+    {
+      "label": "Merismopedia",
+      "taxonomic_level": "genus",
+      "original_images": 419,
+      "exact_and_near_dup_removed": 173,
+      "cross_class_ambiguous_groups_removed": 0,
+      "usable_independent_groups": 246
+    },
+    {
+      "label": "Micrasterias",
+      "taxonomic_level": "genus",
+      "original_images": 265,
+      "exact_and_near_dup_removed": 164,
+      "cross_class_ambiguous_groups_removed": 0,
+      "usable_independent_groups": 101
+    },
+    {
+      "label": "Navicula",
+      "taxonomic_level": "genus",
+      "original_images": 489,
+      "exact_and_near_dup_removed": 349,
+      "cross_class_ambiguous_groups_removed": 0,
+      "usable_independent_groups": 140
+    },
+    {
+      "label": "Nitzschia acicularis",
+      "taxonomic_level": "species",
+      "original_images": 314,
+      "exact_and_near_dup_removed": 253,
+      "cross_class_ambiguous_groups_removed": 0,
+      "usable_independent_groups": 61
+    },
+    {
+      "label": "Pediastrum",
+      "taxonomic_level": "genus",
+      "original_images": 920,
+      "exact_and_near_dup_removed": 375,
+      "cross_class_ambiguous_groups_removed": 0,
+      "usable_independent_groups": 545
+    },
+    {
+      "label": "Peridinium",
+      "taxonomic_level": "genus",
+      "original_images": 192,
+      "exact_and_near_dup_removed": 75,
+      "cross_class_ambiguous_groups_removed": 0,
+      "usable_independent_groups": 117
+    },
+    {
+      "label": "Rhizosolenia",
+      "taxonomic_level": "genus",
+      "original_images": 863,
+      "exact_and_near_dup_removed": 632,
+      "cross_class_ambiguous_groups_removed": 0,
+      "usable_independent_groups": 231
+    },
+    {
+      "label": "Scenedesmus",
+      "taxonomic_level": "genus",
+      "original_images": 711,
+      "exact_and_near_dup_removed": 188,
+      "cross_class_ambiguous_groups_removed": 0,
+      "usable_independent_groups": 523
+    },
+    {
+      "label": "Staurastrum",
+      "taxonomic_level": "genus",
+      "original_images": 446,
+      "exact_and_near_dup_removed": 172,
+      "cross_class_ambiguous_groups_removed": 0,
+      "usable_independent_groups": 274
+    }
+  ],
+  "final_20_per_class_split": {
+    "Anabaena": {
+      "train": 80,
+      "val": 15,
+      "test": 15,
+      "total": 110
+    },
+    "Arthrospira platensis": {
+      "train": 56,
+      "val": 12,
+      "test": 12,
+      "total": 80
+    },
+    "Asterionellopsis glacialis": {
+      "train": 200,
+      "val": 40,
+      "test": 40,
+      "total": 280
+    },
+    "Aulacoseira": {
+      "train": 151,
+      "val": 30,
+      "test": 30,
+      "total": 211
+    },
+    "Chaetoceros": {
+      "train": 259,
+      "val": 52,
+      "test": 52,
+      "total": 363
+    },
+    "Closterium gracile": {
+      "train": 25,
+      "val": 5,
+      "test": 5,
+      "total": 35
+    },
+    "Coscinodiscus": {
+      "train": 55,
+      "val": 11,
+      "test": 11,
+      "total": 77
+    },
+    "Cosmarium": {
+      "train": 138,
+      "val": 27,
+      "test": 27,
+      "total": 192
+    },
+    "Guinardia flaccida": {
+      "train": 114,
+      "val": 23,
+      "test": 23,
+      "total": 160
+    },
+    "Gyrosigma": {
+      "train": 39,
+      "val": 8,
+      "test": 8,
+      "total": 55
+    },
+    "Melosira": {
+      "train": 114,
+      "val": 23,
+      "test": 23,
+      "total": 160
+    },
+    "Merismopedia": {
+      "train": 176,
+      "val": 35,
+      "test": 35,
+      "total": 246
+    },
+    "Micrasterias": {
+      "train": 73,
+      "val": 14,
+      "test": 14,
+      "total": 101
+    },
+    "Navicula": {
+      "train": 100,
+      "val": 20,
+      "test": 20,
+      "total": 140
+    },
+    "Nitzschia acicularis": {
+      "train": 43,
+      "val": 9,
+      "test": 9,
+      "total": 61
+    },
+    "Pediastrum": {
+      "train": 389,
+      "val": 78,
+      "test": 78,
+      "total": 545
+    },
+    "Peridinium": {
+      "train": 83,
+      "val": 17,
+      "test": 17,
+      "total": 117
+    },
+    "Rhizosolenia": {
+      "train": 165,
+      "val": 33,
+      "test": 33,
+      "total": 231
+    },
+    "Scenedesmus": {
+      "train": 375,
+      "val": 74,
+      "test": 74,
+      "total": 523
+    },
+    "Staurastrum": {
+      "train": 195,
+      "val": 40,
+      "test": 39,
+      "total": 274
+    }
+  },
+  "hamming_1_to_4_visual_mad_checks": [
+    {
+      "dist": 2,
+      "label": "Actinastrum",
+      "src_a": "Actinastrum sp (126).png",
+      "src_b": "Actinastrum sp (129).png",
+      "mad_0_255": 18.03
+    },
+    {
+      "dist": 4,
+      "label": "Actinastrum",
+      "src_a": "Actinastrum sp (10).png",
+      "src_b": "Actinastrum sp (11).png",
+      "mad_0_255": 12.86
+    },
+    {
+      "dist": 4,
+      "label": "Actinastrum",
+      "src_a": "Actinastrum sp (10).png",
+      "src_b": "Actinastrum sp (13).png",
+      "mad_0_255": 9.67
+    },
+    {
+      "dist": 4,
+      "label": "Actinastrum",
+      "src_a": "Actinastrum sp (12).png",
+      "src_b": "Actinastrum sp (14).png",
+      "mad_0_255": 14.26
+    },
+    {
+      "dist": 4,
+      "label": "Actinastrum",
+      "src_a": "Actinastrum sp (10).png",
+      "src_b": "Actinastrum sp (16).png",
+      "mad_0_255": 11.89
+    },
+    {
+      "dist": 4,
+      "label": "Actinastrum",
+      "src_a": "Actinastrum sp (12).png",
+      "src_b": "Actinastrum sp (17).png",
+      "mad_0_255": 11.24
+    }
+  ],
+  "all_43_independent_cluster_table": [
+    {
+      "label": "Pediastrum",
+      "taxonomic_level": "genus",
+      "orig": 920,
+      "usable_clusters": 545
+    },
+    {
+      "label": "Scenedesmus",
+      "taxonomic_level": "genus",
+      "orig": 711,
+      "usable_clusters": 523
+    },
+    {
+      "label": "Chaetoceros",
+      "taxonomic_level": "genus",
+      "orig": 519,
+      "usable_clusters": 363
+    },
+    {
+      "label": "Asterionellopsis glacialis",
+      "taxonomic_level": "species",
+      "orig": 441,
+      "usable_clusters": 280
+    },
+    {
+      "label": "Staurastrum",
+      "taxonomic_level": "genus",
+      "orig": 446,
+      "usable_clusters": 274
+    },
+    {
+      "label": "Merismopedia",
+      "taxonomic_level": "genus",
+      "orig": 419,
+      "usable_clusters": 246
+    },
+    {
+      "label": "Rhizosolenia",
+      "taxonomic_level": "genus",
+      "orig": 863,
+      "usable_clusters": 231
+    },
+    {
+      "label": "Aulacoseira",
+      "taxonomic_level": "genus",
+      "orig": 657,
+      "usable_clusters": 211
+    },
+    {
+      "label": "Cosmarium",
+      "taxonomic_level": "genus",
+      "orig": 480,
+      "usable_clusters": 192
+    },
+    {
+      "label": "Guinardia flaccida",
+      "taxonomic_level": "species",
+      "orig": 402,
+      "usable_clusters": 160
+    },
+    {
+      "label": "Melosira",
+      "taxonomic_level": "genus",
+      "orig": 254,
+      "usable_clusters": 160
+    },
+    {
+      "label": "Navicula",
+      "taxonomic_level": "genus",
+      "orig": 489,
+      "usable_clusters": 140
+    },
+    {
+      "label": "Peridinium",
+      "taxonomic_level": "genus",
+      "orig": 192,
+      "usable_clusters": 117
+    },
+    {
+      "label": "Anabaena",
+      "taxonomic_level": "genus",
+      "orig": 245,
+      "usable_clusters": 110
+    },
+    {
+      "label": "Micrasterias",
+      "taxonomic_level": "genus",
+      "orig": 265,
+      "usable_clusters": 101
+    },
+    {
+      "label": "Nitzschia closterium",
+      "taxonomic_level": "species",
+      "orig": 125,
+      "usable_clusters": 83
+    },
+    {
+      "label": "Arthrospira platensis",
+      "taxonomic_level": "species",
+      "orig": 467,
+      "usable_clusters": 80
+    },
+    {
+      "label": "Coscinodiscus",
+      "taxonomic_level": "genus",
+      "orig": 170,
+      "usable_clusters": 77
+    },
+    {
+      "label": "Phacus",
+      "taxonomic_level": "genus",
+      "orig": 82,
+      "usable_clusters": 72
+    },
+    {
+      "label": "Diploneis",
+      "taxonomic_level": "genus",
+      "orig": 154,
+      "usable_clusters": 65
+    },
+    {
+      "label": "Actinastrum",
+      "taxonomic_level": "genus",
+      "orig": 119,
+      "usable_clusters": 64
+    },
+    {
+      "label": "Sphaerocystis sp",
+      "taxonomic_level": "genus",
+      "orig": 106,
+      "usable_clusters": 62
+    },
+    {
+      "label": "Nitzschia acicularis",
+      "taxonomic_level": "species",
+      "orig": 314,
+      "usable_clusters": 61
+    },
+    {
+      "label": "Gyrosigma",
+      "taxonomic_level": "genus",
+      "orig": 168,
+      "usable_clusters": 55
+    },
+    {
+      "label": "Tetraeadron",
+      "taxonomic_level": "genus",
+      "orig": 58,
+      "usable_clusters": 53
+    },
+    {
+      "label": "Cerataulina pelagica",
+      "taxonomic_level": "species",
+      "orig": 70,
+      "usable_clusters": 50
+    },
+    {
+      "label": "Isthmochloron",
+      "taxonomic_level": "genus",
+      "orig": 66,
+      "usable_clusters": 39
+    },
+    {
+      "label": "Closterium gracile",
+      "taxonomic_level": "species",
+      "orig": 206,
+      "usable_clusters": 35
+    },
+    {
+      "label": "Sorastrum americanum",
+      "taxonomic_level": "species",
+      "orig": 37,
+      "usable_clusters": 33
+    },
+    {
+      "label": "Coelastrum",
+      "taxonomic_level": "genus",
+      "orig": 47,
+      "usable_clusters": 30
+    },
+    {
+      "label": "Eucampia",
+      "taxonomic_level": "genus",
+      "orig": 75,
+      "usable_clusters": 25
+    },
+    {
+      "label": "Dictyosphaerium sp",
+      "taxonomic_level": "genus",
+      "orig": 31,
+      "usable_clusters": 23
+    },
+    {
+      "label": "Pinnularia",
+      "taxonomic_level": "genus",
+      "orig": 29,
+      "usable_clusters": 23
+    },
+    {
+      "label": "Prorocentrum gracile",
+      "taxonomic_level": "species",
+      "orig": 40,
+      "usable_clusters": 20
+    },
+    {
+      "label": "Bacteriastrum",
+      "taxonomic_level": "genus",
+      "orig": 31,
+      "usable_clusters": 19
+    },
+    {
+      "label": "Synedra acus",
+      "taxonomic_level": "species",
+      "orig": 41,
+      "usable_clusters": 16
+    },
+    {
+      "label": "Thalassionema nitzschiodes",
+      "taxonomic_level": "species",
+      "orig": 221,
+      "usable_clusters": 16
+    },
+    {
+      "label": "Ulnaria acus",
+      "taxonomic_level": "species",
+      "orig": 42,
+      "usable_clusters": 13
+    },
+    {
+      "label": "Ulnaria ulna",
+      "taxonomic_level": "species",
+      "orig": 251,
+      "usable_clusters": 7
+    },
+    {
+      "label": "Westella botryoides",
+      "taxonomic_level": "species",
+      "orig": 6,
+      "usable_clusters": 5
+    },
+    {
+      "label": "Pseudo nitzschia",
+      "taxonomic_level": "species",
+      "orig": 4,
+      "usable_clusters": 4
+    },
+    {
+      "label": "Xanthadium faciculatum",
+      "taxonomic_level": "species",
+      "orig": 2,
+      "usable_clusters": 2
+    },
+    {
+      "label": "Aphanocapsa",
+      "taxonomic_level": "genus",
+      "orig": 167,
+      "usable_clusters": 1
+    }
+  ],
+  "unknown_pool": {
+    "num_excluded_classes": 23,
+    "totals_by_split": {
+      "unknown_test": 368,
+      "unknown_val": 356,
+      "unknown_aphanocapsa_flagged": 1
+    },
+    "min_hamming_distance_to_known_20": 2,
+    "per_class_counts_by_split": {
+      "Actinastrum": {
+        "unknown_aphanocapsa_flagged": 0,
+        "unknown_test": 32,
+        "unknown_val": 32
+      },
+      "Aphanocapsa": {
+        "unknown_aphanocapsa_flagged": 1,
+        "unknown_test": 0,
+        "unknown_val": 0
+      },
+      "Bacteriastrum": {
+        "unknown_aphanocapsa_flagged": 0,
+        "unknown_test": 10,
+        "unknown_val": 9
+      },
+      "Cerataulina pelagica": {
+        "unknown_aphanocapsa_flagged": 0,
+        "unknown_test": 25,
+        "unknown_val": 25
+      },
+      "Coelastrum": {
+        "unknown_aphanocapsa_flagged": 0,
+        "unknown_test": 15,
+        "unknown_val": 15
+      },
+      "Dictyosphaerium sp": {
+        "unknown_aphanocapsa_flagged": 0,
+        "unknown_test": 12,
+        "unknown_val": 11
+      },
+      "Diploneis": {
+        "unknown_aphanocapsa_flagged": 0,
+        "unknown_test": 33,
+        "unknown_val": 32
+      },
+      "Eucampia": {
+        "unknown_aphanocapsa_flagged": 0,
+        "unknown_test": 13,
+        "unknown_val": 12
+      },
+      "Isthmochloron": {
+        "unknown_aphanocapsa_flagged": 0,
+        "unknown_test": 20,
+        "unknown_val": 19
+      },
+      "Nitzschia closterium": {
+        "unknown_aphanocapsa_flagged": 0,
+        "unknown_test": 42,
+        "unknown_val": 41
+      },
+      "Phacus": {
+        "unknown_aphanocapsa_flagged": 0,
+        "unknown_test": 36,
+        "unknown_val": 36
+      },
+      "Pinnularia": {
+        "unknown_aphanocapsa_flagged": 0,
+        "unknown_test": 12,
+        "unknown_val": 11
+      },
+      "Prorocentrum gracile": {
+        "unknown_aphanocapsa_flagged": 0,
+        "unknown_test": 10,
+        "unknown_val": 10
+      },
+      "Pseudo nitzschia": {
+        "unknown_aphanocapsa_flagged": 0,
+        "unknown_test": 2,
+        "unknown_val": 2
+      },
+      "Sorastrum americanum": {
+        "unknown_aphanocapsa_flagged": 0,
+        "unknown_test": 17,
+        "unknown_val": 16
+      },
+      "Sphaerocystis sp": {
+        "unknown_aphanocapsa_flagged": 0,
+        "unknown_test": 31,
+        "unknown_val": 31
+      },
+      "Synedra acus": {
+        "unknown_aphanocapsa_flagged": 0,
+        "unknown_test": 8,
+        "unknown_val": 8
+      },
+      "Tetraeadron": {
+        "unknown_aphanocapsa_flagged": 0,
+        "unknown_test": 27,
+        "unknown_val": 26
+      },
+      "Thalassionema nitzschiodes": {
+        "unknown_aphanocapsa_flagged": 0,
+        "unknown_test": 8,
+        "unknown_val": 8
+      },
+      "Ulnaria acus": {
+        "unknown_aphanocapsa_flagged": 0,
+        "unknown_test": 7,
+        "unknown_val": 6
+      },
+      "Ulnaria ulna": {
+        "unknown_aphanocapsa_flagged": 0,
+        "unknown_test": 4,
+        "unknown_val": 3
+      },
+      "Westella botryoides": {
+        "unknown_aphanocapsa_flagged": 0,
+        "unknown_test": 3,
+        "unknown_val": 2
+      },
+      "Xanthadium faciculatum": {
+        "unknown_aphanocapsa_flagged": 0,
+        "unknown_test": 1,
+        "unknown_val": 1
+      }
+    }
+  },
+  "caveat_cross_class_note": "Ambiguous cross-class Hamming<=4 clusters are excluded from BOTH known and unknown modeling sets and logged in bloombio_duplicate_and_exclusion_log.csv."
+}

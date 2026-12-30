@@ -1,0 +1,198 @@
+{
+  "dataset": "bloombio/phytoplankton-microscopy",
+  "revision_sha": "37d4c9ae30ba698c8edca4825409daa23586bd4b",
+  "doi": "10.57967/hf/9967",
+  "licence": "CC BY 4.0",
+  "taxonomy_scope": "Mixed genus- and species-level phytoplankton classification (20 taxa: 15 genus, 5 species \u2014 NOT pure species-level)",
+  "num_classes": 20,
+  "low_support_classes_lt_100": [
+    "Arthrospira platensis",
+    "Coscinodiscus",
+    "Nitzschia acicularis",
+    "Gyrosigma",
+    "Closterium gracile"
+  ],
+  "classes": [
+    {
+      "index": 0,
+      "label": "Anabaena",
+      "slug": "anabaena",
+      "taxonomic_level": "genus",
+      "is_low_support": false,
+      "group": "Cyanobacteria",
+      "hab_note": "Potentially toxigenic bloom-forming genus"
+    },
+    {
+      "index": 1,
+      "label": "Arthrospira platensis",
+      "slug": "arthrospira_platensis",
+      "taxonomic_level": "species",
+      "is_low_support": true,
+      "group": "Cyanobacteria",
+      "hab_note": "Non-toxic filamentous cyanobacteria (Spirulina)"
+    },
+    {
+      "index": 2,
+      "label": "Asterionellopsis glacialis",
+      "slug": "asterionellopsis_glacialis",
+      "taxonomic_level": "species",
+      "is_low_support": false,
+      "group": "Phytoplankton",
+      "hab_note": "Generally benign / non-cyanotoxin taxon"
+    },
+    {
+      "index": 3,
+      "label": "Aulacoseira",
+      "slug": "aulacoseira",
+      "taxonomic_level": "genus",
+      "is_low_support": false,
+      "group": "Phytoplankton",
+      "hab_note": "Generally benign / non-cyanotoxin taxon"
+    },
+    {
+      "index": 4,
+      "label": "Chaetoceros",
+      "slug": "chaetoceros",
+      "taxonomic_level": "genus",
+      "is_low_support": false,
+      "group": "Phytoplankton",
+      "hab_note": "Generally benign / non-cyanotoxin taxon"
+    },
+    {
+      "index": 5,
+      "label": "Closterium gracile",
+      "slug": "closterium_gracile",
+      "taxonomic_level": "species",
+      "is_low_support": true,
+      "group": "Phytoplankton",
+      "hab_note": "Generally benign / non-cyanotoxin taxon"
+    },
+    {
+      "index": 6,
+      "label": "Coscinodiscus",
+      "slug": "coscinodiscus",
+      "taxonomic_level": "genus",
+      "is_low_support": true,
+      "group": "Phytoplankton",
+      "hab_note": "Generally benign / non-cyanotoxin taxon"
+    },
+    {
+      "index": 7,
+      "label": "Cosmarium",
+      "slug": "cosmarium",
+      "taxonomic_level": "genus",
+      "is_low_support": false,
+      "group": "Phytoplankton",
+      "hab_note": "Generally benign / non-cyanotoxin taxon"
+    },
+    {
+      "index": 8,
+      "label": "Guinardia flaccida",
+      "slug": "guinardia_flaccida",
+      "taxonomic_level": "species",
+      "is_low_support": false,
+      "group": "Phytoplankton",
+      "hab_note": "Generally benign / non-cyanotoxin taxon"
+    },
+    {
+      "index": 9,
+      "label": "Gyrosigma",
+      "slug": "gyrosigma",
+      "taxonomic_level": "genus",
+      "is_low_support": true,
+      "group": "Phytoplankton",
+      "hab_note": "Generally benign / non-cyanotoxin taxon"
+    },
+    {
+      "index": 10,
+      "label": "Melosira",
+      "slug": "melosira",
+      "taxonomic_level": "genus",
+      "is_low_support": false,
+      "group": "Phytoplankton",
+      "hab_note": "Generally benign / non-cyanotoxin taxon"
+    },
+    {
+      "index": 11,
+      "label": "Merismopedia",
+      "slug": "merismopedia",
+      "taxonomic_level": "genus",
+      "is_low_support": false,
+      "group": "Cyanobacteria",
+      "hab_note": "Colonial cyanobacteria (potential bloom indicator)"
+    },
+    {
+      "index": 12,
+      "label": "Micrasterias",
+      "slug": "micrasterias",
+      "taxonomic_level": "genus",
+      "is_low_support": false,
+      "group": "Phytoplankton",
+      "hab_note": "Generally benign / non-cyanotoxin taxon"
+    },
+    {
+      "index": 13,
+      "label": "Navicula",
+      "slug": "navicula",
+      "taxonomic_level": "genus",
+      "is_low_support": false,
+      "group": "Phytoplankton",
+      "hab_note": "Generally benign / non-cyanotoxin taxon"
+    },
+    {
+      "index": 14,
+      "label": "Nitzschia acicularis",
+      "slug": "nitzschia_acicularis",
+      "taxonomic_level": "species",
+      "is_low_support": true,
+      "group": "Phytoplankton",
+      "hab_note": "Generally benign / non-cyanotoxin taxon"
+    },
+    {
+      "index": 15,
+      "label": "Pediastrum",
+      "slug": "pediastrum",
+      "taxonomic_level": "genus",
+      "is_low_support": false,
+      "group": "Phytoplankton",
+      "hab_note": "Generally benign / non-cyanotoxin taxon"
+    },
+    {
+      "index": 16,
+      "label": "Peridinium",
+      "slug": "peridinium",
+      "taxonomic_level": "genus",
+      "is_low_support": false,
+      "group": "Dinoflagellate",
+      "hab_note": "Bloom-associated freshwater dinoflagellate"
+    },
+    {
+      "index": 17,
+      "label": "Rhizosolenia",
+      "slug": "rhizosolenia",
+      "taxonomic_level": "genus",
+      "is_low_support": false,
+      "group": "Phytoplankton",
+      "hab_note": "Generally benign / non-cyanotoxin taxon"
+    },
+    {
+      "index": 18,
+      "label": "Scenedesmus",
+      "slug": "scenedesmus",
+      "taxonomic_level": "genus",
+      "is_low_support": false,
+      "group": "Phytoplankton",
+      "hab_note": "Generally benign / non-cyanotoxin taxon"
+    },
+    {
+      "index": 19,
+      "label": "Staurastrum",
+      "slug": "staurastrum",
+      "taxonomic_level": "genus",
+      "is_low_support": false,
+      "group": "Phytoplankton",
+      "hab_note": "Generally benign / non-cyanotoxin taxon"
+    }
+  ],
+  "excluded_known_gap_note": "Microcystis is absent from Bloombio; Aphanocapsa (1 cluster), Ulnaria ulna (7), Thalassionema nitzschiodes (16), and Pseudo nitzschia (4) are held strictly inside unknown_pool."
+}

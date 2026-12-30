@@ -1,0 +1,961 @@
+{
+  "task": "HAB Biomass-Proxy Risk Classification (Surface samples only)",
+  "trained_at_utc": "2026-12-29T06:34:59.797520+00:00",
+  "random_seed": 42,
+  "excluded_forbidden_leakage_columns": [
+    "chla_proxy_risk",
+    "dissolved_microcystin",
+    "dissolved_microcystin_raw",
+    "extracted_chla",
+    "extracted_chla_raw",
+    "extracted_phycocyanin",
+    "extracted_phycocyanin_raw",
+    "particulate_microcystin",
+    "particulate_microcystin_raw"
+  ],
+  "sample_counts": {
+    "surface_total": 1447,
+    "excluded_missing_chla_label": 1,
+    "train_2012_2018": 883,
+    "val_2019_2020": 253,
+    "test_2021_2022": 310
+  },
+  "class_labels": [
+    "Low",
+    "Moderate",
+    "High"
+  ],
+  "proxy_thresholds_ug_L": {
+    "Low": "<12",
+    "Moderate": "12 to <50",
+    "High": ">=50"
+  },
+  "selected_model": {
+    "artifact_file": "hab_classifier_best.joblib",
+    "model_name": "RandomForest",
+    "feature_set": "C_enriched",
+    "feature_names": [
+      "ctd_temp",
+      "ctd_dissolved_oxygen",
+      "nitrate_nitrite",
+      "soluble_reactive_p",
+      "total_p",
+      "ammonia",
+      "ctd_specific_conductivity",
+      "turbidity",
+      "secchi_depth",
+      "molar_din_srp_ratio"
+    ],
+    "feature_units": {
+      "ctd_temp": "\u00b0C",
+      "ctd_dissolved_oxygen": "mg/L",
+      "nitrate_nitrite": "mg N/L",
+      "soluble_reactive_p": "\u00b5g P/L",
+      "total_p": "\u00b5g P/L",
+      "ammonia": "\u00b5g N/L",
+      "ctd_specific_conductivity": "\u00b5S/cm",
+      "turbidity": "NTU",
+      "secchi_depth": "m",
+      "molar_din_srp_ratio": "mol N / mol P"
+    },
+    "selection_criterion": "Highest Validation (2019\u20132020) Macro-F1; tie-break High-Risk Recall",
+    "val_metrics": {
+      "accuracy": 0.7391,
+      "macro_f1": 0.7012,
+      "high_risk_recall": 0.4634,
+      "high_risk_precision": 0.7308,
+      "per_class": {
+        "Low": {
+          "precision": 0.7895,
+          "recall": 0.7895,
+          "f1": 0.7895,
+          "support": 95
+        },
+        "Moderate": {
+          "precision": 0.7045,
+          "recall": 0.7949,
+          "f1": 0.747,
+          "support": 117
+        },
+        "High": {
+          "precision": 0.7308,
+          "recall": 0.4634,
+          "f1": 0.5672,
+          "support": 41
+        }
+      },
+      "confusion_matrix": [
+        [
+          75,
+          17,
+          3
+        ],
+        [
+          20,
+          93,
+          4
+        ],
+        [
+          0,
+          22,
+          19
+        ]
+      ],
+      "sample_count": 253
+    },
+    "test_metrics": {
+      "accuracy": 0.7065,
+      "macro_f1": 0.6924,
+      "high_risk_recall": 0.5082,
+      "high_risk_precision": 0.8611,
+      "per_class": {
+        "Low": {
+          "precision": 0.7113,
+          "recall": 0.8487,
+          "f1": 0.7739,
+          "support": 119
+        },
+        "Moderate": {
+          "precision": 0.6591,
+          "recall": 0.6692,
+          "f1": 0.6641,
+          "support": 130
+        },
+        "High": {
+          "precision": 0.8611,
+          "recall": 0.5082,
+          "f1": 0.6392,
+          "support": 61
+        }
+      },
+      "confusion_matrix": [
+        [
+          101,
+          16,
+          2
+        ],
+        [
+          40,
+          87,
+          3
+        ],
+        [
+          1,
+          29,
+          31
+        ]
+      ],
+      "sample_count": 310
+    },
+    "feature_importances": [
+      {
+        "feature": "turbidity",
+        "importance": 0.1861
+      },
+      {
+        "feature": "total_p",
+        "importance": 0.1766
+      },
+      {
+        "feature": "ammonia",
+        "importance": 0.1679
+      },
+      {
+        "feature": "soluble_reactive_p",
+        "importance": 0.1069
+      },
+      {
+        "feature": "secchi_depth",
+        "importance": 0.0827
+      },
+      {
+        "feature": "ctd_temp",
+        "importance": 0.076
+      },
+      {
+        "feature": "nitrate_nitrite",
+        "importance": 0.0596
+      },
+      {
+        "feature": "molar_din_srp_ratio",
+        "importance": 0.0557
+      },
+      {
+        "feature": "ctd_dissolved_oxygen",
+        "importance": 0.0502
+      },
+      {
+        "feature": "ctd_specific_conductivity",
+        "importance": 0.0382
+      }
+    ],
+    "test_microcystin_crosscheck": {
+      "Low": {
+        "n_predicted_with_mc": 142,
+        "n_mc_gt_1_ug_L": 2,
+        "pct_mc_gt_1_ug_L": 1.4
+      },
+      "Moderate": {
+        "n_predicted_with_mc": 131,
+        "n_mc_gt_1_ug_L": 44,
+        "pct_mc_gt_1_ug_L": 33.6
+      },
+      "High": {
+        "n_predicted_with_mc": 36,
+        "n_mc_gt_1_ug_L": 23,
+        "pct_mc_gt_1_ug_L": 63.9
+      }
+    }
+  },
+  "core_reference_model": {
+    "artifact_file": "hab_classifier_core.joblib",
+    "model_name": "LogisticRegression",
+    "feature_set": "A_core",
+    "feature_names": [
+      "ctd_temp",
+      "ctd_dissolved_oxygen",
+      "nitrate_nitrite",
+      "soluble_reactive_p"
+    ],
+    "val_metrics": {
+      "accuracy": 0.5455,
+      "macro_f1": 0.4836,
+      "high_risk_recall": 0.2195,
+      "high_risk_precision": 0.225,
+      "per_class": {
+        "Low": {
+          "precision": 0.7681,
+          "recall": 0.5579,
+          "f1": 0.6463,
+          "support": 95
+        },
+        "Moderate": {
+          "precision": 0.5278,
+          "recall": 0.6496,
+          "f1": 0.5824,
+          "support": 117
+        },
+        "High": {
+          "precision": 0.225,
+          "recall": 0.2195,
+          "f1": 0.2222,
+          "support": 41
+        }
+      },
+      "confusion_matrix": [
+        [
+          53,
+          38,
+          4
+        ],
+        [
+          14,
+          76,
+          27
+        ],
+        [
+          2,
+          30,
+          9
+        ]
+      ],
+      "sample_count": 253
+    },
+    "test_metrics": {
+      "accuracy": 0.4129,
+      "macro_f1": 0.4076,
+      "high_risk_recall": 0.4754,
+      "high_risk_precision": 0.3021,
+      "per_class": {
+        "Low": {
+          "precision": 0.4943,
+          "recall": 0.3613,
+          "f1": 0.4175,
+          "support": 119
+        },
+        "Moderate": {
+          "precision": 0.4409,
+          "recall": 0.4308,
+          "f1": 0.4358,
+          "support": 130
+        },
+        "High": {
+          "precision": 0.3021,
+          "recall": 0.4754,
+          "f1": 0.3694,
+          "support": 61
+        }
+      },
+      "confusion_matrix": [
+        [
+          43,
+          49,
+          27
+        ],
+        [
+          34,
+          56,
+          40
+        ],
+        [
+          10,
+          22,
+          29
+        ]
+      ],
+      "sample_count": 310
+    }
+  },
+  "validation_comparison_all_9": [
+    {
+      "feature_set": "A_core",
+      "features": [
+        "ctd_temp",
+        "ctd_dissolved_oxygen",
+        "nitrate_nitrite",
+        "soluble_reactive_p"
+      ],
+      "model": "LogisticRegression",
+      "val_metrics": {
+        "accuracy": 0.5455,
+        "macro_f1": 0.4836,
+        "high_risk_recall": 0.2195,
+        "high_risk_precision": 0.225,
+        "per_class": {
+          "Low": {
+            "precision": 0.7681,
+            "recall": 0.5579,
+            "f1": 0.6463,
+            "support": 95
+          },
+          "Moderate": {
+            "precision": 0.5278,
+            "recall": 0.6496,
+            "f1": 0.5824,
+            "support": 117
+          },
+          "High": {
+            "precision": 0.225,
+            "recall": 0.2195,
+            "f1": 0.2222,
+            "support": 41
+          }
+        },
+        "confusion_matrix": [
+          [
+            53,
+            38,
+            4
+          ],
+          [
+            14,
+            76,
+            27
+          ],
+          [
+            2,
+            30,
+            9
+          ]
+        ],
+        "sample_count": 253
+      }
+    },
+    {
+      "feature_set": "A_core",
+      "features": [
+        "ctd_temp",
+        "ctd_dissolved_oxygen",
+        "nitrate_nitrite",
+        "soluble_reactive_p"
+      ],
+      "model": "RandomForest",
+      "val_metrics": {
+        "accuracy": 0.5534,
+        "macro_f1": 0.4609,
+        "high_risk_recall": 0.122,
+        "high_risk_precision": 0.1852,
+        "per_class": {
+          "Low": {
+            "precision": 0.6667,
+            "recall": 0.5895,
+            "f1": 0.6257,
+            "support": 95
+          },
+          "Moderate": {
+            "precision": 0.5563,
+            "recall": 0.6752,
+            "f1": 0.61,
+            "support": 117
+          },
+          "High": {
+            "precision": 0.1852,
+            "recall": 0.122,
+            "f1": 0.1471,
+            "support": 41
+          }
+        },
+        "confusion_matrix": [
+          [
+            56,
+            34,
+            5
+          ],
+          [
+            21,
+            79,
+            17
+          ],
+          [
+            7,
+            29,
+            5
+          ]
+        ],
+        "sample_count": 253
+      }
+    },
+    {
+      "feature_set": "A_core",
+      "features": [
+        "ctd_temp",
+        "ctd_dissolved_oxygen",
+        "nitrate_nitrite",
+        "soluble_reactive_p"
+      ],
+      "model": "XGBoost",
+      "val_metrics": {
+        "accuracy": 0.5455,
+        "macro_f1": 0.4695,
+        "high_risk_recall": 0.1707,
+        "high_risk_precision": 0.2059,
+        "per_class": {
+          "Low": {
+            "precision": 0.6383,
+            "recall": 0.6316,
+            "f1": 0.6349,
+            "support": 95
+          },
+          "Moderate": {
+            "precision": 0.568,
+            "recall": 0.6068,
+            "f1": 0.5868,
+            "support": 117
+          },
+          "High": {
+            "precision": 0.2059,
+            "recall": 0.1707,
+            "f1": 0.1867,
+            "support": 41
+          }
+        },
+        "confusion_matrix": [
+          [
+            60,
+            29,
+            6
+          ],
+          [
+            25,
+            71,
+            21
+          ],
+          [
+            9,
+            25,
+            7
+          ]
+        ],
+        "sample_count": 253
+      }
+    },
+    {
+      "feature_set": "B_core_seasonal",
+      "features": [
+        "ctd_temp",
+        "ctd_dissolved_oxygen",
+        "nitrate_nitrite",
+        "soluble_reactive_p",
+        "month_sin",
+        "month_cos"
+      ],
+      "model": "LogisticRegression",
+      "val_metrics": {
+        "accuracy": 0.4822,
+        "macro_f1": 0.4294,
+        "high_risk_recall": 0.2439,
+        "high_risk_precision": 0.1887,
+        "per_class": {
+          "Low": {
+            "precision": 0.6557,
+            "recall": 0.4211,
+            "f1": 0.5128,
+            "support": 95
+          },
+          "Moderate": {
+            "precision": 0.518,
+            "recall": 0.6154,
+            "f1": 0.5625,
+            "support": 117
+          },
+          "High": {
+            "precision": 0.1887,
+            "recall": 0.2439,
+            "f1": 0.2128,
+            "support": 41
+          }
+        },
+        "confusion_matrix": [
+          [
+            40,
+            38,
+            17
+          ],
+          [
+            19,
+            72,
+            26
+          ],
+          [
+            2,
+            29,
+            10
+          ]
+        ],
+        "sample_count": 253
+      }
+    },
+    {
+      "feature_set": "B_core_seasonal",
+      "features": [
+        "ctd_temp",
+        "ctd_dissolved_oxygen",
+        "nitrate_nitrite",
+        "soluble_reactive_p",
+        "month_sin",
+        "month_cos"
+      ],
+      "model": "RandomForest",
+      "val_metrics": {
+        "accuracy": 0.5573,
+        "macro_f1": 0.4956,
+        "high_risk_recall": 0.2439,
+        "high_risk_precision": 0.2703,
+        "per_class": {
+          "Low": {
+            "precision": 0.6421,
+            "recall": 0.6421,
+            "f1": 0.6421,
+            "support": 95
+          },
+          "Moderate": {
+            "precision": 0.5785,
+            "recall": 0.5983,
+            "f1": 0.5882,
+            "support": 117
+          },
+          "High": {
+            "precision": 0.2703,
+            "recall": 0.2439,
+            "f1": 0.2564,
+            "support": 41
+          }
+        },
+        "confusion_matrix": [
+          [
+            61,
+            26,
+            8
+          ],
+          [
+            28,
+            70,
+            19
+          ],
+          [
+            6,
+            25,
+            10
+          ]
+        ],
+        "sample_count": 253
+      }
+    },
+    {
+      "feature_set": "B_core_seasonal",
+      "features": [
+        "ctd_temp",
+        "ctd_dissolved_oxygen",
+        "nitrate_nitrite",
+        "soluble_reactive_p",
+        "month_sin",
+        "month_cos"
+      ],
+      "model": "XGBoost",
+      "val_metrics": {
+        "accuracy": 0.5375,
+        "macro_f1": 0.469,
+        "high_risk_recall": 0.1951,
+        "high_risk_precision": 0.2222,
+        "per_class": {
+          "Low": {
+            "precision": 0.6139,
+            "recall": 0.6526,
+            "f1": 0.6327,
+            "support": 95
+          },
+          "Moderate": {
+            "precision": 0.569,
+            "recall": 0.5641,
+            "f1": 0.5665,
+            "support": 117
+          },
+          "High": {
+            "precision": 0.2222,
+            "recall": 0.1951,
+            "f1": 0.2078,
+            "support": 41
+          }
+        },
+        "confusion_matrix": [
+          [
+            62,
+            24,
+            9
+          ],
+          [
+            32,
+            66,
+            19
+          ],
+          [
+            7,
+            26,
+            8
+          ]
+        ],
+        "sample_count": 253
+      }
+    },
+    {
+      "feature_set": "C_enriched",
+      "features": [
+        "ctd_temp",
+        "ctd_dissolved_oxygen",
+        "nitrate_nitrite",
+        "soluble_reactive_p",
+        "total_p",
+        "ammonia",
+        "ctd_specific_conductivity",
+        "turbidity",
+        "secchi_depth",
+        "molar_din_srp_ratio"
+      ],
+      "model": "LogisticRegression",
+      "val_metrics": {
+        "accuracy": 0.6957,
+        "macro_f1": 0.6657,
+        "high_risk_recall": 0.5122,
+        "high_risk_precision": 0.5833,
+        "per_class": {
+          "Low": {
+            "precision": 0.7379,
+            "recall": 0.8,
+            "f1": 0.7677,
+            "support": 95
+          },
+          "Moderate": {
+            "precision": 0.693,
+            "recall": 0.6752,
+            "f1": 0.684,
+            "support": 117
+          },
+          "High": {
+            "precision": 0.5833,
+            "recall": 0.5122,
+            "f1": 0.5455,
+            "support": 41
+          }
+        },
+        "confusion_matrix": [
+          [
+            76,
+            15,
+            4
+          ],
+          [
+            27,
+            79,
+            11
+          ],
+          [
+            0,
+            20,
+            21
+          ]
+        ],
+        "sample_count": 253
+      }
+    },
+    {
+      "feature_set": "C_enriched",
+      "features": [
+        "ctd_temp",
+        "ctd_dissolved_oxygen",
+        "nitrate_nitrite",
+        "soluble_reactive_p",
+        "total_p",
+        "ammonia",
+        "ctd_specific_conductivity",
+        "turbidity",
+        "secchi_depth",
+        "molar_din_srp_ratio"
+      ],
+      "model": "RandomForest",
+      "val_metrics": {
+        "accuracy": 0.7391,
+        "macro_f1": 0.7012,
+        "high_risk_recall": 0.4634,
+        "high_risk_precision": 0.7308,
+        "per_class": {
+          "Low": {
+            "precision": 0.7895,
+            "recall": 0.7895,
+            "f1": 0.7895,
+            "support": 95
+          },
+          "Moderate": {
+            "precision": 0.7045,
+            "recall": 0.7949,
+            "f1": 0.747,
+            "support": 117
+          },
+          "High": {
+            "precision": 0.7308,
+            "recall": 0.4634,
+            "f1": 0.5672,
+            "support": 41
+          }
+        },
+        "confusion_matrix": [
+          [
+            75,
+            17,
+            3
+          ],
+          [
+            20,
+            93,
+            4
+          ],
+          [
+            0,
+            22,
+            19
+          ]
+        ],
+        "sample_count": 253
+      }
+    },
+    {
+      "feature_set": "C_enriched",
+      "features": [
+        "ctd_temp",
+        "ctd_dissolved_oxygen",
+        "nitrate_nitrite",
+        "soluble_reactive_p",
+        "total_p",
+        "ammonia",
+        "ctd_specific_conductivity",
+        "turbidity",
+        "secchi_depth",
+        "molar_din_srp_ratio"
+      ],
+      "model": "XGBoost",
+      "val_metrics": {
+        "accuracy": 0.668,
+        "macro_f1": 0.6461,
+        "high_risk_recall": 0.4634,
+        "high_risk_precision": 0.7308,
+        "per_class": {
+          "Low": {
+            "precision": 0.6729,
+            "recall": 0.7579,
+            "f1": 0.7129,
+            "support": 95
+          },
+          "Moderate": {
+            "precision": 0.65,
+            "recall": 0.6667,
+            "f1": 0.6582,
+            "support": 117
+          },
+          "High": {
+            "precision": 0.7308,
+            "recall": 0.4634,
+            "f1": 0.5672,
+            "support": 41
+          }
+        },
+        "confusion_matrix": [
+          [
+            72,
+            20,
+            3
+          ],
+          [
+            35,
+            78,
+            4
+          ],
+          [
+            0,
+            22,
+            19
+          ]
+        ],
+        "sample_count": 253
+      }
+    }
+  ],
+  "bdl_sensitivity_val": {
+    "zero": {
+      "accuracy": 0.7391,
+      "macro_f1": 0.7012,
+      "high_risk_recall": 0.4634,
+      "high_risk_precision": 0.7308,
+      "per_class": {
+        "Low": {
+          "precision": 0.7895,
+          "recall": 0.7895,
+          "f1": 0.7895,
+          "support": 95
+        },
+        "Moderate": {
+          "precision": 0.7045,
+          "recall": 0.7949,
+          "f1": 0.747,
+          "support": 117
+        },
+        "High": {
+          "precision": 0.7308,
+          "recall": 0.4634,
+          "f1": 0.5672,
+          "support": 41
+        }
+      },
+      "confusion_matrix": [
+        [
+          75,
+          17,
+          3
+        ],
+        [
+          20,
+          93,
+          4
+        ],
+        [
+          0,
+          22,
+          19
+        ]
+      ],
+      "sample_count": 253
+    },
+    "half_dl": {
+      "accuracy": 0.7391,
+      "macro_f1": 0.7012,
+      "high_risk_recall": 0.4634,
+      "high_risk_precision": 0.7308,
+      "per_class": {
+        "Low": {
+          "precision": 0.7895,
+          "recall": 0.7895,
+          "f1": 0.7895,
+          "support": 95
+        },
+        "Moderate": {
+          "precision": 0.7045,
+          "recall": 0.7949,
+          "f1": 0.747,
+          "support": 117
+        },
+        "High": {
+          "precision": 0.7308,
+          "recall": 0.4634,
+          "f1": 0.5672,
+          "support": 41
+        }
+      },
+      "confusion_matrix": [
+        [
+          75,
+          17,
+          3
+        ],
+        [
+          20,
+          93,
+          4
+        ],
+        [
+          0,
+          22,
+          19
+        ]
+      ],
+      "sample_count": 253
+    },
+    "full_dl": {
+      "accuracy": 0.7431,
+      "macro_f1": 0.6992,
+      "high_risk_recall": 0.439,
+      "high_risk_precision": 0.72,
+      "per_class": {
+        "Low": {
+          "precision": 0.8,
+          "recall": 0.8,
+          "f1": 0.8,
+          "support": 95
+        },
+        "Moderate": {
+          "precision": 0.7068,
+          "recall": 0.8034,
+          "f1": 0.752,
+          "support": 117
+        },
+        "High": {
+          "precision": 0.72,
+          "recall": 0.439,
+          "f1": 0.5455,
+          "support": 41
+        }
+      },
+      "confusion_matrix": [
+        [
+          76,
+          16,
+          3
+        ],
+        [
+          19,
+          94,
+          4
+        ],
+        [
+          0,
+          23,
+          18
+        ]
+      ],
+      "sample_count": 253
+    }
+  },
+  "limitations": [
+    "pH is absent from official NOAA GLERL/CIGLR discrete field-sampling CSVs (2012\u20132022) and was not fabricated.",
+    "Target labels reflect chlorophyll-a biomass proxy categories, not confirmed toxin presence.",
+    "Set C includes total_p, turbidity, and secchi_depth, which are optical/total measurements physically correlated with suspended algal cells.",
+    "Model trained on Western Lake Erie surface waters (Apr\u2013Nov); generalization to other lakes or Scum mats is unvalidated."
+  ]
+}

@@ -1,0 +1,462 @@
+{
+  "dataset": {
+    "repo_id": "bloombio/phytoplankton-microscopy",
+    "config": "classification",
+    "revision_sha": "37d4c9ae30ba698c8edca4825409daa23586bd4b",
+    "doi": "10.57967/hf/9967",
+    "authors": [
+      "Fiifi Baidoo",
+      "Phyllis Amamoo"
+    ],
+    "licence": "CC BY 4.0",
+    "parquet_shards": {
+      "test-00000-of-00002.parquet": 792,
+      "test-00001-of-00002.parquet": 792,
+      "train-00000-of-00007.parquet": 1041,
+      "train-00001-of-00007.parquet": 1041,
+      "train-00002-of-00007.parquet": 1040,
+      "train-00003-of-00007.parquet": 1040,
+      "train-00004-of-00007.parquet": 1040,
+      "train-00005-of-00007.parquet": 1040,
+      "train-00006-of-00007.parquet": 1040,
+      "validation-00000-of-00002.parquet": 783,
+      "validation-00001-of-00002.parquet": 783
+    }
+  },
+  "counts": {
+    "total_rows_loaded": 10432,
+    "hf_split_counts": {
+      "train": 7282,
+      "test": 1584,
+      "validation": 1566
+    },
+    "unique_classes": 43,
+    "taxonomic_level_class_counts": {
+      "genus": 27,
+      "species": 16
+    },
+    "sum_top_20_classes": 8762,
+    "sum_21_classes_raw": 8929,
+    "sum_21_classes_dedup": 8927,
+    "out_of_scope_classes_count": 22,
+    "out_of_scope_images_dedup": 1503
+  },
+  "image_integrity": {
+    "corrupt_count": 0,
+    "corrupt_samples": [],
+    "formats": {
+      "PNG": 10432
+    },
+    "modes": {
+      "RGB": 10432
+    },
+    "top_resolutions": {
+      "512x512": 10432
+    }
+  },
+  "duplicate_and_leakage_audit_original_hf_split": {
+    "unique_source_files": 10432,
+    "source_files_in_multiple_hf_splits": 0,
+    "source_files_in_all_3_hf_splits": 0,
+    "exact_sha256_duplicate_extra_rows": 2,
+    "exact_sha256_cross_hf_split_hashes": 1,
+    "exact_phash_duplicate_extra_rows": 2187,
+    "exact_phash_cross_hf_split_hashes": 480
+  },
+  "proposed_21_class_match": {
+    "matched_count": 21,
+    "missing_from_proposed_names": [],
+    "target_21_labels": [
+      "Anabaena",
+      "Aphanocapsa",
+      "Arthrospira platensis",
+      "Asterionellopsis glacialis",
+      "Aulacoseira",
+      "Chaetoceros",
+      "Closterium gracile",
+      "Cosmarium",
+      "Guinardia flaccida",
+      "Melosira",
+      "Merismopedia",
+      "Micrasterias",
+      "Navicula",
+      "Nitzschia acicularis",
+      "Pediastrum",
+      "Peridinium",
+      "Rhizosolenia",
+      "Scenedesmus",
+      "Staurastrum",
+      "Thalassionema nitzschiodes",
+      "Ulnaria ulna"
+    ],
+    "min_source_groups_in_21": {
+      "label": "Aphanocapsa",
+      "groups": 165
+    },
+    "aphanocapsa_stats": {
+      "label": "Aphanocapsa",
+      "images": {
+        "train": 119,
+        "val": 23,
+        "test": 23,
+        "total": 165
+      },
+      "source_groups": {
+        "train": 119,
+        "val": 23,
+        "test": 23,
+        "total_groups": 165
+      }
+    }
+  },
+  "grouped_split_verification_21_classes": {
+    "method": "StratifiedGroupKFold(n_splits=7, shuffle=True, random_state=42) grouped by source_file; folds 0-4=train, 5=val, 6=test",
+    "split_totals": {
+      "train": {
+        "images": 6377,
+        "pct": 71.43,
+        "unique_source_files": 6377
+      },
+      "val": {
+        "images": 1275,
+        "pct": 14.28,
+        "unique_source_files": 1275
+      },
+      "test": {
+        "images": 1275,
+        "pct": 14.28,
+        "unique_source_files": 1275
+      }
+    },
+    "source_file_leakage_across_new_splits": 0,
+    "exact_sha256_leakage_across_new_splits": 0,
+    "exact_phash_collisions_across_new_splits": 405,
+    "underrepresented_classes": [],
+    "per_class_images": {
+      "Anabaena": {
+        "train": 175,
+        "val": 35,
+        "test": 35,
+        "total": 245
+      },
+      "Aphanocapsa": {
+        "train": 119,
+        "val": 23,
+        "test": 23,
+        "total": 165
+      },
+      "Arthrospira platensis": {
+        "train": 333,
+        "val": 67,
+        "test": 67,
+        "total": 467
+      },
+      "Asterionellopsis glacialis": {
+        "train": 315,
+        "val": 63,
+        "test": 63,
+        "total": 441
+      },
+      "Aulacoseira": {
+        "train": 470,
+        "val": 93,
+        "test": 94,
+        "total": 657
+      },
+      "Chaetoceros": {
+        "train": 371,
+        "val": 74,
+        "test": 74,
+        "total": 519
+      },
+      "Closterium gracile": {
+        "train": 146,
+        "val": 30,
+        "test": 30,
+        "total": 206
+      },
+      "Cosmarium": {
+        "train": 343,
+        "val": 69,
+        "test": 68,
+        "total": 480
+      },
+      "Guinardia flaccida": {
+        "train": 287,
+        "val": 57,
+        "test": 58,
+        "total": 402
+      },
+      "Melosira": {
+        "train": 182,
+        "val": 36,
+        "test": 36,
+        "total": 254
+      },
+      "Merismopedia": {
+        "train": 300,
+        "val": 59,
+        "test": 60,
+        "total": 419
+      },
+      "Micrasterias": {
+        "train": 189,
+        "val": 38,
+        "test": 38,
+        "total": 265
+      },
+      "Navicula": {
+        "train": 350,
+        "val": 70,
+        "test": 69,
+        "total": 489
+      },
+      "Nitzschia acicularis": {
+        "train": 224,
+        "val": 45,
+        "test": 45,
+        "total": 314
+      },
+      "Pediastrum": {
+        "train": 656,
+        "val": 132,
+        "test": 132,
+        "total": 920
+      },
+      "Peridinium": {
+        "train": 138,
+        "val": 27,
+        "test": 27,
+        "total": 192
+      },
+      "Rhizosolenia": {
+        "train": 616,
+        "val": 124,
+        "test": 123,
+        "total": 863
+      },
+      "Scenedesmus": {
+        "train": 509,
+        "val": 101,
+        "test": 101,
+        "total": 711
+      },
+      "Staurastrum": {
+        "train": 318,
+        "val": 64,
+        "test": 64,
+        "total": 446
+      },
+      "Thalassionema nitzschiodes": {
+        "train": 157,
+        "val": 32,
+        "test": 32,
+        "total": 221
+      },
+      "Ulnaria ulna": {
+        "train": 179,
+        "val": 36,
+        "test": 36,
+        "total": 251
+      }
+    },
+    "per_class_source_groups": {
+      "Anabaena": {
+        "train": 175,
+        "val": 35,
+        "test": 35,
+        "total_groups": 245
+      },
+      "Aphanocapsa": {
+        "train": 119,
+        "val": 23,
+        "test": 23,
+        "total_groups": 165
+      },
+      "Arthrospira platensis": {
+        "train": 333,
+        "val": 67,
+        "test": 67,
+        "total_groups": 467
+      },
+      "Asterionellopsis glacialis": {
+        "train": 315,
+        "val": 63,
+        "test": 63,
+        "total_groups": 441
+      },
+      "Aulacoseira": {
+        "train": 470,
+        "val": 93,
+        "test": 94,
+        "total_groups": 657
+      },
+      "Chaetoceros": {
+        "train": 371,
+        "val": 74,
+        "test": 74,
+        "total_groups": 519
+      },
+      "Closterium gracile": {
+        "train": 146,
+        "val": 30,
+        "test": 30,
+        "total_groups": 206
+      },
+      "Cosmarium": {
+        "train": 343,
+        "val": 69,
+        "test": 68,
+        "total_groups": 480
+      },
+      "Guinardia flaccida": {
+        "train": 287,
+        "val": 57,
+        "test": 58,
+        "total_groups": 402
+      },
+      "Melosira": {
+        "train": 182,
+        "val": 36,
+        "test": 36,
+        "total_groups": 254
+      },
+      "Merismopedia": {
+        "train": 300,
+        "val": 59,
+        "test": 60,
+        "total_groups": 419
+      },
+      "Micrasterias": {
+        "train": 189,
+        "val": 38,
+        "test": 38,
+        "total_groups": 265
+      },
+      "Navicula": {
+        "train": 350,
+        "val": 70,
+        "test": 69,
+        "total_groups": 489
+      },
+      "Nitzschia acicularis": {
+        "train": 224,
+        "val": 45,
+        "test": 45,
+        "total_groups": 314
+      },
+      "Pediastrum": {
+        "train": 656,
+        "val": 132,
+        "test": 132,
+        "total_groups": 920
+      },
+      "Peridinium": {
+        "train": 138,
+        "val": 27,
+        "test": 27,
+        "total_groups": 192
+      },
+      "Rhizosolenia": {
+        "train": 616,
+        "val": 124,
+        "test": 123,
+        "total_groups": 863
+      },
+      "Scenedesmus": {
+        "train": 509,
+        "val": 101,
+        "test": 101,
+        "total_groups": 711
+      },
+      "Staurastrum": {
+        "train": 318,
+        "val": 64,
+        "test": 64,
+        "total_groups": 446
+      },
+      "Thalassionema nitzschiodes": {
+        "train": 157,
+        "val": 32,
+        "test": 32,
+        "total_groups": 221
+      },
+      "Ulnaria ulna": {
+        "train": 179,
+        "val": 36,
+        "test": 36,
+        "total_groups": 251
+      }
+    }
+  },
+  "all_43_class_counts": {
+    "Pediastrum": 920,
+    "Rhizosolenia": 863,
+    "Scenedesmus": 711,
+    "Aulacoseira": 657,
+    "Chaetoceros": 519,
+    "Navicula": 489,
+    "Cosmarium": 480,
+    "Arthrospira platensis": 467,
+    "Staurastrum": 446,
+    "Asterionellopsis glacialis": 441,
+    "Merismopedia": 419,
+    "Guinardia flaccida": 402,
+    "Nitzschia acicularis": 314,
+    "Micrasterias": 265,
+    "Melosira": 254,
+    "Ulnaria ulna": 251,
+    "Anabaena": 245,
+    "Thalassionema nitzschiodes": 221,
+    "Closterium gracile": 206,
+    "Peridinium": 192,
+    "Coscinodiscus": 170,
+    "Gyrosigma": 168,
+    "Aphanocapsa": 167,
+    "Diploneis": 154,
+    "Nitzschia closterium": 125,
+    "Actinastrum": 119,
+    "Sphaerocystis sp": 106,
+    "Phacus": 82,
+    "Eucampia": 75,
+    "Cerataulina pelagica": 70,
+    "Isthmochloron": 66,
+    "Tetraeadron": 58,
+    "Coelastrum": 47,
+    "Ulnaria acus": 42,
+    "Synedra acus": 41,
+    "Prorocentrum gracile": 40,
+    "Sorastrum americanum": 37,
+    "Bacteriastrum": 31,
+    "Dictyosphaerium sp": 31,
+    "Pinnularia": 29,
+    "Westella botryoides": 6,
+    "Pseudo nitzschia": 4,
+    "Xanthadium faciculatum": 2
+  },
+  "out_of_scope_unknown_pool_counts_dedup": {
+    "Coscinodiscus": 170,
+    "Gyrosigma": 168,
+    "Diploneis": 154,
+    "Nitzschia closterium": 125,
+    "Actinastrum": 119,
+    "Sphaerocystis sp": 106,
+    "Phacus": 82,
+    "Eucampia": 75,
+    "Cerataulina pelagica": 70,
+    "Isthmochloron": 66,
+    "Tetraeadron": 58,
+    "Coelastrum": 47,
+    "Ulnaria acus": 42,
+    "Synedra acus": 41,
+    "Prorocentrum gracile": 40,
+    "Sorastrum americanum": 37,
+    "Dictyosphaerium sp": 31,
+    "Bacteriastrum": 31,
+    "Pinnularia": 29,
+    "Westella botryoides": 6,
+    "Pseudo nitzschia": 4,
+    "Xanthadium faciculatum": 2
+  },
+  "manifest_csv": "backend\\data\\processed\\bloombio_classification_manifest.csv"
+}
